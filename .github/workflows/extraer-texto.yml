@@ -1,0 +1,65 @@
+name: Extraer texto de contratos
+
+on:
+  workflow_dispatch:
+    inputs:
+      lote: { description: "Archivo de lote en lotes/", default: "piloto.csv" }
+      trabajos: { description: "Trabajos en paralelo (máx. 20)", default: "13" }
+  push:
+    branches: [main]
+    paths: ['lotes/piloto.csv']
+
+permissions:
+  contents: write
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.m.outputs.matriz }}
+      total: ${{ steps.m.outputs.total }}
+    steps:
+      - id: m
+        run: |
+          N=${{ github.event.inputs.trabajos || '13' }}
+          echo "total=$N" >> $GITHUB_OUTPUT
+          echo "matriz=$(python3 -c "import json;print(json.dumps(list(range($N))))")" >> $GITHUB_OUTPUT
+
+  extraer:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        k: ${{ fromJson(needs.preparar.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar poppler y tesseract (español)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-spa >/dev/null
+      - name: Extraer
+        run: python3 scripts/extraer_texto.py "lotes/${{ github.event.inputs.lote || 'piloto.csv' }}" ${{ matrix.k }} ${{ needs.preparar.outputs.total }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "salida-${{ matrix.k }}", path: salida, retention-days: 7 }
+
+  consolidar:
+    needs: extraer
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: partes, pattern: "salida-*" }
+      - name: Juntar y guardar en el repo
+        run: |
+          mkdir -p textos bitacora
+          cp -n partes/*/textos/* textos/ 2>/dev/null || true
+          L="${{ github.event.inputs.lote || 'piloto.csv' }}"; L="${L%.csv}"
+          { echo "id,numeroContrato,mb,paginas,paginas_ocr,segundos,estado"; cat partes/*/bitacora/*.csv; } > "bitacora/$L.csv"
+          cat "bitacora/$L.csv"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add textos bitacora
+          git commit -m "Texto extraído: lote $L" || echo "Sin cambios"
+          git pull --rebase -q && git push
