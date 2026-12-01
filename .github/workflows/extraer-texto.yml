@@ -7,7 +7,7 @@ on:
       trabajos: { description: "Trabajos en paralelo (máx. 20)", default: "13" }
   push:
     branches: [main]
-    paths: ['lotes/piloto.csv']
+    paths: ['lotes/ACTUAL']
 
 permissions:
   contents: write
@@ -18,10 +18,14 @@ jobs:
     outputs:
       matriz: ${{ steps.m.outputs.matriz }}
       total: ${{ steps.m.outputs.total }}
+      lote: ${{ steps.m.outputs.lote }}
     steps:
+      - uses: actions/checkout@v4
       - id: m
         run: |
-          N=${{ github.event.inputs.trabajos || '13' }}
+          N=${{ github.event.inputs.trabajos || '20' }}
+          L="${{ github.event.inputs.lote }}"; [ -z "$L" ] && L=$(cat lotes/ACTUAL)
+          echo "lote=$L" >> $GITHUB_OUTPUT
           echo "total=$N" >> $GITHUB_OUTPUT
           echo "matriz=$(python3 -c "import json;print(json.dumps(list(range($N))))")" >> $GITHUB_OUTPUT
 
@@ -39,12 +43,12 @@ jobs:
       - name: Instalar poppler y tesseract (español)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-spa >/dev/null
       - name: Extraer
-        run: python3 scripts/extraer_texto.py "lotes/${{ github.event.inputs.lote || 'piloto.csv' }}" ${{ matrix.k }} ${{ needs.preparar.outputs.total }}
+        run: python3 scripts/extraer_texto.py "lotes/${{ needs.preparar.outputs.lote }}" ${{ matrix.k }} ${{ needs.preparar.outputs.total }}
       - uses: actions/upload-artifact@v4
         with: { name: "salida-${{ matrix.k }}", path: salida, retention-days: 7 }
 
   consolidar:
-    needs: extraer
+    needs: [preparar, extraer]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -55,8 +59,8 @@ jobs:
         run: |
           mkdir -p textos bitacora
           cp -n partes/*/textos/* textos/ 2>/dev/null || true
-          L="${{ github.event.inputs.lote || 'piloto.csv' }}"; L="${L%.csv}"
-          { echo "id,numeroContrato,mb,paginas,paginas_ocr,segundos,estado"; cat partes/*/bitacora/*.csv; } > "bitacora/$L.csv"
+          L="${{ needs.preparar.outputs.lote }}"; L="${L%.csv}"
+          { [ -f "bitacora/$L.csv" ] && cat "bitacora/$L.csv" || echo "id,numeroContrato,mb,paginas,paginas_ocr,segundos,estado"; cat partes/*/bitacora/*.csv 2>/dev/null; } > /tmp/b.csv && mv /tmp/b.csv "bitacora/$L.csv"
           cat "bitacora/$L.csv"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

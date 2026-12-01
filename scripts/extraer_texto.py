@@ -3,26 +3,34 @@
 Uso: python scripts/extraer_texto.py LOTE.csv INDICE_TRABAJO TOTAL_TRABAJOS
 Salida: salida/textos/<numeroContrato>.jsonl.gz (una línea por página) y salida/bitacora/<n>.csv
 """
-import csv, gzip, json, os, subprocess, sys, tempfile, time, urllib.parse, urllib.request
+import csv, gzip, json, os, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 UA = {"User-Agent": "Mozilla/5.0 CIAN-datos"}
 MIN_CHARS = 80  # menos texto que esto en una página => se le pasa OCR
+MAX_PAGINAS_OCR = int(os.environ.get("MAX_PAGINAS_OCR", "300"))  # tope de páginas con OCR por contrato
+MAX_MIN_CONTRATO = int(os.environ.get("MAX_MIN_CONTRATO", "40"))  # tope de minutos por contrato
+OCR_ENV = {**os.environ, "OMP_THREAD_LIMIT": "1"}  # cada tesseract usa 1 núcleo; el paralelismo lo da el pool
 
 def url_segura(u):
     p = urllib.parse.urlsplit(u)
     return urllib.parse.urlunsplit(p._replace(path=urllib.parse.quote(urllib.parse.unquote(p.path))))
 
 def bajar(url, destino):
+    ultimo = "?"
     for i in range(4):
         try:
             with urllib.request.urlopen(urllib.request.Request(url_segura(url), headers=UA), timeout=300) as r, open(destino, "wb") as f:
                 while (b := r.read(1 << 20)): f.write(b)
             return
+        except urllib.error.HTTPError as e:
+            ultimo = f"HTTP {e.code}"
+            if e.code in (403, 404, 410): break  # no tiene caso reintentar
         except Exception as e:
-            print("  reintento", i + 1, e); time.sleep(10 * (i + 1))
-    raise RuntimeError("descarga fallida")
+            ultimo = f"{type(e).__name__}: {e}"
+        print("  reintento", i + 1, ultimo, flush=True); time.sleep(10 * (i + 1))
+    raise RuntimeError(f"descarga fallida ({ultimo})")
 
 def paginas(pdf):
     out = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout
@@ -35,7 +43,7 @@ def texto_capa(pdf, p):
 def ocr(pdf, p, tmp):
     base = os.path.join(tmp, f"p{p}")
     subprocess.run(["pdftoppm", "-f", str(p), "-l", str(p), "-r", "200", "-gray", "-png", "-singlefile", pdf, base], check=True)
-    t = subprocess.run(["tesseract", base + ".png", "-", "-l", "spa", "--psm", "3"], capture_output=True, text=True).stdout
+    t = subprocess.run(["tesseract", base + ".png", "-", "-l", "spa", "--psm", "3"], capture_output=True, text=True, env=OCR_ENV, timeout=300).stdout
     os.remove(base + ".png")
     return t
 
@@ -46,16 +54,28 @@ def procesar(fila, outdir):
         bajar(fila["hipervContrato"], pdf)
         mb = os.path.getsize(pdf) / 2**20
         n = paginas(pdf)
+        # 1) capa de texto en todas las páginas (rápido)
+        res = {p: texto_capa(pdf, p) for p in range(1, n + 1)}
+        sin_texto = [p for p, t in res.items() if len(t.strip()) < MIN_CHARS]
+        a_ocr = sin_texto[:MAX_PAGINAS_OCR]
+        limite = t0 + MAX_MIN_CONTRATO * 60
         def una(p):
-            t = texto_capa(pdf, p)
-            if len(t.strip()) >= MIN_CHARS: return {"pagina": p, "metodo": "capa", "texto": t}
-            return {"pagina": p, "metodo": "ocr", "texto": ocr(pdf, p, tmp)}
+            if time.time() > limite: return p, None  # se acabó el tiempo del contrato
+            try: return p, ocr(pdf, p, tmp)
+            except Exception: return p, None
+        # 2) OCR en paralelo solo de las páginas sin texto
+        hechas = {}
         with ThreadPoolExecutor(os.cpu_count() or 2) as ex:
-            res = list(ex.map(una, range(1, n + 1)))
+            for p, t in ex.map(una, a_ocr):
+                if t is not None: hechas[p] = t
+        res = [{"pagina": p, "metodo": "ocr" if p in hechas else ("capa" if p not in sin_texto else "pendiente"),
+                "texto": hechas.get(p, res[p])} for p in range(1, n + 1)]
     with gzip.open(outdir / "textos" / f"{num}.jsonl.gz", "wt", encoding="utf-8") as f:
         for r in res: f.write(json.dumps({"contrato": num, **r}, ensure_ascii=False) + "\n")
     n_ocr = sum(r["metodo"] == "ocr" for r in res)
-    return [fila["id"], num, f"{mb:.1f}", n, n_ocr, f"{time.time() - t0:.0f}", "ok"]
+    n_pend = sum(r["metodo"] == "pendiente" for r in res)
+    estado = "ok" if n_pend == 0 else f"parcial: {n_pend} páginas sin OCR"
+    return [fila["id"], num, f"{mb:.1f}", n, n_ocr, f"{time.time() - t0:.0f}", estado]
 
 def main():
     lote, k, total = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
@@ -64,6 +84,8 @@ def main():
     with open(outdir / "bitacora" / f"{k}.csv", "w", newline="", encoding="utf-8") as fb:
         w = csv.writer(fb)
         for f in filas:
+            if (outdir.parent / "textos" / f"{f['numeroContrato']}.jsonl.gz").exists():
+                print("Ya procesado, se omite:", f["numeroContrato"], flush=True); continue
             print("Contrato", f["numeroContrato"], flush=True)
             try: w.writerow(procesar(f, outdir))
             except Exception as e: w.writerow([f["id"], f["numeroContrato"], "", "", "", "", f"error: {e}"])
