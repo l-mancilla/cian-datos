@@ -1,0 +1,518 @@
+entidad_id,tipo,nombre,campo,asignacion_o_contrato,clase,estado,utm_x,utm_y,fuente_coordenadas,validacion
+asignacion:A01703MCAMPOKAB,asignacion,A-0170-3M - Campo Kab,,,Marina,Aguas Territoriales,,,,catalogo_asignaciones
+ducto:OLEODUCTODE12DEBATERIAPOTRERODELLLANOACABNARANJOS,ducto,Oleoducto de 12” de Batería Potrero del Llano a CAB Naranjos,,,,,,,,sin_validar
+instalacion:BATERIAALAZAN,instalacion,Batería Alazan,,,,,,,,sin_validar
+instalacion:BATERIAARENQUE,instalacion,Batería Arenque,,,,,,,,sin_validar
+instalacion:BATERIAPOTRERO,instalacion,Batería Potrero,,,,,,,,sin_validar
+instalacion:BATERIAPOTREROLLANO18,instalacion,Batería Potrero Llano-18,,,,,,,,sin_validar
+instalacion:BATERIAPOTREROLLANO4,instalacion,Batería Potrero Llano-4,,,,,,,,sin_validar
+instalacion:BATERIATEMAPACHEENTRONQUEOLEODUCTO,instalacion,Batería Temapache Entronque Oleoducto,,,,,,,,sin_validar
+instalacion:BATERIATEMAPACHE123TEMAPACHE,instalacion,Batería Temapache-123 Temapache,,,,,,,,sin_validar
+instalacion:BATERIATEMAPACHE126TEMAPACHE,instalacion,Batería Temapache-126 Temapache,,,,,,,,sin_validar
+instalacion:BATERIATEMAPACHE210TEMAPACHE,instalacion,Batería Temapache-210 Temapache,,,,,,,,sin_validar
+instalacion:BATERIATIERRA,instalacion,Batería Tierra,,,,,,,,sin_validar
+instalacion:BATERIATIERRABLANCA,instalacion,Batería Tierra Blanca,,,,,,,,sin_validar
+instalacion:BATERIATIERRACHAPOPOTEBLAN,instalacion,Batería Tierra Chapopote Blan,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAABKATUNA,instalacion,Centro de Proceso Plataforma Abkatun-A,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAABKATUND,instalacion,Centro de Proceso Plataforma Abkatun-D,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAAKALB,instalacion,Centro de Proceso Plataforma Akal-B,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAAKALC,instalacion,Centro de Proceso Plataforma Akal-C,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAAKALG,instalacion,Centro de Proceso Plataforma Akal-G,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAAKALJ,instalacion,Centro de Proceso Plataforma Akal-J,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAAKALL,instalacion,Centro de Proceso Plataforma Akal-L,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMACAYOARCAS,instalacion,Centro de Proceso Plataforma Cayo Arcas,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAECO119,instalacion,Centro de Proceso Plataforma Eco-1 19,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAEKA,instalacion,Centro de Proceso Plataforma Ek-A,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAENLACELITORAL,instalacion,Centro de Proceso Plataforma Enlace Litoral,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAIXTOCA,instalacion,Centro de Proceso Plataforma Ixtoc-A,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAKUA,instalacion,Centro de Proceso Plataforma Ku-A,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAKUH,instalacion,Centro de Proceso Plataforma Ku-H,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAKUM,instalacion,Centro de Proceso Plataforma Ku-M,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAKUS,instalacion,Centro de Proceso Plataforma Ku-S,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMANOHOCHA,instalacion,Centro de Proceso Plataforma Nohoch-A,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAPOLA,instalacion,Centro de Proceso Plataforma Pol-A,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAREBOMBEOHABITACIONAL,instalacion,Centro de Proceso Plataforma Rebombeo Habitacional,,,,,,,,sin_validar
+instalacion:CENTRODEPROCESOPLATAFORMAZAAPC,instalacion,Centro de Proceso Plataforma Zaap-C,,,,,,,,sin_validar
+instalacion:ESTACIONDERECOLECCIONNEJO,instalacion,Estación de Recolección Nejo,,,,,,,,sin_validar
+instalacion:ESTACIONDERECOLECCIONNEJO1,instalacion,Estación de Recolección Nejo-1,,,,,,,,sin_validar
+instalacion:TERMINALMARITIMADOSBOCAS,instalacion,Terminal Marítima Dos Bocas,,,,,,,,sin_validar
+plataforma:ABKATUNA,plataforma,ABKATUN-A,ABKATUN,A-0001-CAMPO ABKATUN,,,,,,campo_valido
+plataforma:ABKATUNAENLACE,plataforma,ABKATUN-A ENLACE,ABKATUN,A-0001-CAMPO ABKATUN,,,,,,campo_valido
+plataforma:ABKATUNC,plataforma,ABKATUN-C,ABKATUN,A-0001-CAMPO ABKATUN,,,,,,campo_valido
+plataforma:ABKATUND,plataforma,ABKATUN-D,ABKATUN,A-0001-CAMPO ABKATUN,,,,,,campo_valido
+plataforma:ABKATUNF,plataforma,ABKATUN-F,ABKATUN,A-0001-CAMPO ABKATUN,,,,,,campo_valido
+plataforma:ABKATUNG,plataforma,ABKATUN-G,ABKATUN,A-0001-CAMPO ABKATUN,,,,,,campo_valido
+plataforma:ABKATUNH,plataforma,ABKATUN-H,ABKATUN,A-0001-CAMPO ABKATUN,,,,,,campo_valido
+plataforma:AKALB,plataforma,AKAL-B,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALBN,plataforma,AKAL-BN,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALC,plataforma,AKAL-C,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALC4,plataforma,AKAL-C4,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALC6,plataforma,AKAL-C6,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALC7,plataforma,AKAL-C7,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALC8,plataforma,AKAL-C8,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALCI,plataforma,AKAL-CI,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALD,plataforma,AKAL-D,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALDB,plataforma,AKAL-DB,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALE,plataforma,AKAL-E,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALF,plataforma,AKAL-F,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALFO,plataforma,AKAL-FO,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALG,plataforma,AKAL-G,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALGP,plataforma,AKAL-GP,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALGR,plataforma,AKAL-GR,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALH,plataforma,AKAL-H,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALI,plataforma,AKAL-I,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALJ,plataforma,AKAL-J,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALJ4,plataforma,AKAL-J4,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALL,plataforma,AKAL-L,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALM,plataforma,AKAL-M,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALN,plataforma,AKAL-N,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALP,plataforma,AKAL-P,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALR,plataforma,AKAL-R,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALS,plataforma,AKAL-S,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALTI,plataforma,AKAL-TI,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALTM,plataforma,AKAL-TM,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AKALTQ,plataforma,AKAL-TQ,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+plataforma:AYATSILA,plataforma,AYATSIL-A,AYATSIL,A-0032-CAMPO AYATSIL,,,,,,campo_valido
+plataforma:AYINA,plataforma,AYIN-A,Ayín,,,,,,,campo_valido
+plataforma:BACABA,plataforma,BACAB-A,BACAB,A-0035-CAMPO BACAB,,,,,,campo_valido
+plataforma:BALAMTC,plataforma,BALAM-TC,BALAM,CNH-M1-EK-BALAM/2017,,,,,,campo_valido
+plataforma:BALAMTS,plataforma,BALAM-TS,BALAM,CNH-M1-EK-BALAM/2017,,,,,,campo_valido
+plataforma:BATABA,plataforma,BATAB-A,BATAB,A-0042-CAMPO BATAB,,,,,,campo_valido
+plataforma:BATABL4,plataforma,BATAB-L4,BATAB,A-0042-CAMPO BATAB,,,,,,campo_valido
+plataforma:CAANA,plataforma,CAAN-A,CAAN,A-0053-CAMPO CAAN,,,,,,campo_valido
+plataforma:CAANTA,plataforma,CAAN-TA,CAAN,A-0053-CAMPO CAAN,,,,,,campo_valido
+plataforma:CAANTC,plataforma,CAAN-TC,CAAN,A-0053-CAMPO CAAN,,,,,,campo_valido
+plataforma:CAMATLA,plataforma,CAMATL-A,CAMATL,AE-0148-UCHUKIL,,,,,,campo_valido
+plataforma:CHUCA,plataforma,CHUC-A,CHUC,A-0089-CAMPO CHUC,,,,,,campo_valido
+plataforma:CHUHUKA,plataforma,CHUHUK-A,CHUHUK,A-0090-CAMPO CHUHUK,,,,,,campo_valido
+plataforma:EKA,plataforma,EK-A,EK,CNH-M1-EK-BALAM/2017,,,,,,campo_valido
+plataforma:EKT,plataforma,EK-T,EK,CNH-M1-EK-BALAM/2017,,,,,,campo_valido
+plataforma:HOMOLA,plataforma,HOMOL-A,HOMOL,A-0151-CAMPO HOMOL,,,,,,campo_valido
+plataforma:IXTALA,plataforma,IXTAL-A,IXTAL,A-0160-CAMPO IXTAL,,,,,,campo_valido
+plataforma:IXTALB,plataforma,IXTAL-B,IXTAL,A-0160-CAMPO IXTAL,,,,,,campo_valido
+plataforma:IXTOCA,plataforma,IXTOC-A,IXTOC,A-0161-CAMPO IXTOC,,,,,,campo_valido
+plataforma:KUA,plataforma,KU-A,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:KUAI,plataforma,KU-AI,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:KUC,plataforma,KU-C,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:KUF,plataforma,KU-F,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:KUG,plataforma,KU-G,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:KUH,plataforma,KU-H,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:KUM,plataforma,KU-M,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:KUP,plataforma,KU-P,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:KUS,plataforma,KU-S,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:KUILA,plataforma,KUIL-A,KUIL,A-0184-CAMPO KUIL,,,,,,campo_valido
+plataforma:KUILB,plataforma,KUIL-B,KUIL,A-0184-CAMPO KUIL,,,,,,campo_valido
+plataforma:KUTZTA,plataforma,KUTZ-TA,Kutz,,,,,,,campo_valido
+plataforma:MALOOBA,plataforma,MALOOB-A,MALOOB,A-0203-CAMPO MALOOB,,,,,,campo_valido
+plataforma:MALOOBB,plataforma,MALOOB-B,MALOOB,A-0203-CAMPO MALOOB,,,,,,campo_valido
+plataforma:MALOOBC,plataforma,MALOOB-C,MALOOB,A-0203-CAMPO MALOOB,,,,,,campo_valido
+plataforma:MALOOBD,plataforma,MALOOB-D,MALOOB,A-0203-CAMPO MALOOB,,,,,,campo_valido
+plataforma:MALOOBI,plataforma,MALOOB-I,MALOOB,A-0203-CAMPO MALOOB,,,,,,campo_valido
+plataforma:MANIKA,plataforma,MANIK-A,MANIK,A-0205-CAMPO MANIK,,,,,,campo_valido
+plataforma:MAYA,plataforma,MAY-A,MAY,A-0210-CAMPO MAY,,,,,,campo_valido
+plataforma:MAYB,plataforma,MAY-B,MAY,A-0210-CAMPO MAY,,,,,,campo_valido
+plataforma:MAYC,plataforma,MAY-C,MAY,A-0210-CAMPO MAY,,,,,,campo_valido
+plataforma:NOHOCHA,plataforma,NOHOCH-A,NOHOCH,A-0237-CAMPO NOHOCH,,,,,,campo_valido
+plataforma:NOHOCHAENLACE,plataforma,NOHOCH-A ENLACE,NOHOCH,A-0237-CAMPO NOHOCH,,,,,,campo_valido
+plataforma:OCHTA,plataforma,OCH-TA,OCH,A-0242-CAMPO OCH,,,,,,campo_valido
+plataforma:ONELA,plataforma,ONEL-A,ONEL,A-0245-CAMPO ONEL,,,,,,campo_valido
+plataforma:POLA,plataforma,POL-A,POL,A-0278-CAMPO POL,,,,,,campo_valido
+plataforma:POLD,plataforma,POL-D,POL,A-0278-CAMPO POL,,,,,,campo_valido
+plataforma:POLP,plataforma,POL-P,POL,A-0278-CAMPO POL,,,,,,campo_valido
+plataforma:POLTF,plataforma,POL-TF,POL,A-0278-CAMPO POL,,,,,,campo_valido
+plataforma:PPKUA,plataforma,PP-KU-A,KU,A-0183-CAMPO KU,,,,,,campo_valido
+plataforma:PPMALOOBA,plataforma,PP-MALOOB-A,MALOOB,A-0203-CAMPO MALOOB,,,,,,campo_valido
+plataforma:PPMALOOBD,plataforma,PP-MALOOB-D,MALOOB,A-0203-CAMPO MALOOB,,,,,,campo_valido
+plataforma:PPTEKELA,plataforma,PP-TEKEL-A,TEKEL,A-0327-CAMPO TEKEL,,,,,,campo_valido
+plataforma:SIHILA,plataforma,SIHIL-A,SIHIL,A-0308-CAMPO SIHIL,,,,,,campo_valido
+plataforma:SINAND,plataforma,SINAN-D,SINAN,A-0309-CAMPO SINAN,,,,,,campo_valido
+plataforma:TARATUNICHTE,plataforma,TARATUNICH-TE,TARATUNICH,A-0324-CAMPO TARATUNICH,,,,,,campo_valido
+plataforma:TARATUNICHTF,plataforma,TARATUNICH-TF,TARATUNICH,A-0324-CAMPO TARATUNICH,,,,,,campo_valido
+plataforma:TSIMINA,plataforma,TSIMIN-A,TSIMIN,A-0352-CAMPO TSIMIN,,,,,,campo_valido
+plataforma:TSIMINC,plataforma,TSIMIN-C,TSIMIN,A-0352-CAMPO TSIMIN,,,,,,campo_valido
+plataforma:TUMA,plataforma,TUM-A,TUM,AE-0124-LLAVE,,,,,,campo_valido
+plataforma:TUMUTA,plataforma,TUMUT-A,Tumut,,,,,,,campo_valido
+plataforma:UECHA,plataforma,UECH-A,UECH,A-0358-CAMPO UECH,,,,,,campo_valido
+plataforma:UECHTB,plataforma,UECH-TB,UECH,A-0358-CAMPO UECH,,,,,,campo_valido
+plataforma:XANABA,plataforma,XANAB-A,XANAB,A-0369-CAMPO XANAB,,,,,,campo_valido
+plataforma:XUXA,plataforma,XUX-A,XUX,A-0371-CAMPO XUX,,,,,,campo_valido
+plataforma:ZAAPC,plataforma,ZAAP-C,ZAAP,A-0375-CAMPO ZAAP,,,,,,campo_valido
+plataforma:ZAAPD,plataforma,ZAAP-D,ZAAP,A-0375-CAMPO ZAAP,,,,,,campo_valido
+plataforma:ZAAPP,plataforma,ZAAP-P,ZAAP,A-0375-CAMPO ZAAP,,,,,,campo_valido
+plataforma:ZAAPS,plataforma,ZAAP-S,ZAAP,A-0375-CAMPO ZAAP,,,,,,campo_valido
+pozo:ABKATUN0,pozo,ABKATUN-0,ABKATUN,A-0001-CAMPO ABKATUN,,,,,,campo_valido
+pozo:ABKATUN8,pozo,ABKATUN-8,ABKATUN,A-0001-CAMPO ABKATUN,,,,,,campo_valido
+pozo:AKAL0,pozo,AKAL-0,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+pozo:AKAL08,pozo,AKAL-08,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+pozo:AKAL1,pozo,AKAL-1,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+pozo:AKAL11,pozo,AKAL-11,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+pozo:AKAL14,pozo,AKAL-14,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+pozo:AKAL6,pozo,AKAL-6,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+pozo:AKAL8,pozo,AKAL-8,AKAL,A-0008-CAMPO AKAL,,,,,,campo_valido
+pozo:ALAZAN126,pozo,ALAZAN-126,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN128,pozo,ALAZAN-128,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN131,pozo,ALAZAN-131,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN134,pozo,ALAZAN-134,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN137,pozo,ALAZAN-137,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN143,pozo,ALAZAN-143,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN166,pozo,ALAZAN-166,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN170,pozo,ALAZAN-170,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN174,pozo,ALAZAN-174,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN188,pozo,ALAZAN-188,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN2,pozo,ALAZAN-2,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN207,pozo,ALAZAN-207,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN3,pozo,ALAZAN-3,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN31,pozo,ALAZAN-31,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALAZAN4,pozo,ALAZAN-4,ALAZAN,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:ALTAMIRA1001,pozo,ALTAMIRA-1001,ALTAMIRA,AE-0389-ALTAMIRA,,,586317.35,2489634.07,424102854 p.104,campo_valido
+pozo:ALTAMIRA1002D,pozo,ALTAMIRA-1002D,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1002H,pozo,ALTAMIRA-1002H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,produccion_sep2026
+pozo:ALTAMIRA1003H,pozo,ALTAMIRA-1003H,ALTAMIRA,AE-0389-ALTAMIRA,,,582508.95,2485395.26,424102854 p.104,campo_valido
+pozo:ALTAMIRA1004H,pozo,ALTAMIRA-1004H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1005H,pozo,ALTAMIRA-1005H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1006H,pozo,ALTAMIRA-1006H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1008DH,pozo,ALTAMIRA-1008DH,ALTAMIRA,AE-0389-ALTAMIRA,,,585595.95,2488118.27,424102854 p.104,campo_valido
+pozo:ALTAMIRA1009H,pozo,ALTAMIRA-1009H,ALTAMIRA,AE-0389-ALTAMIRA,,,585424.95,2482968.26,424102854 p.104,campo_valido
+pozo:ALTAMIRA1010DH,pozo,ALTAMIRA-1010DH,ALTAMIRA,AE-0389-ALTAMIRA,,,585335.95,2490616.27,424102854 p.104,campo_valido
+pozo:ALTAMIRA1010H,pozo,ALTAMIRA-1010H,ALTAMIRA,AE-0389-ALTAMIRA,,,585330.95,2490616.27,424102854 p.104,campo_valido
+pozo:ALTAMIRA1011,pozo,ALTAMIRA-1011,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1012,pozo,ALTAMIRA-1012,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1013H,pozo,ALTAMIRA-1013H,ALTAMIRA,AE-0389-ALTAMIRA,,,581848.95,2488435.27,424102854 p.104,campo_valido
+pozo:ALTAMIRA1014,pozo,ALTAMIRA-1014,ALTAMIRA,AE-0389-ALTAMIRA,,,575748.94,2491617.27,424102854 p.104,campo_valido
+pozo:ALTAMIRA1015H,pozo,ALTAMIRA-1015H,ALTAMIRA,AE-0389-ALTAMIRA,,,585579.95,2484052.26,424102854 p.104,campo_valido
+pozo:ALTAMIRA1016H,pozo,ALTAMIRA-1016H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1017H,pozo,ALTAMIRA-1017H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1018,pozo,ALTAMIRA-1018,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1019H,pozo,ALTAMIRA-1019H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA102,pozo,ALTAMIRA-102,ALTAMIRA,AE-0389-ALTAMIRA,,,588412.46,2490643.27,424102854 p.104,campo_valido
+pozo:ALTAMIRA1020H,pozo,ALTAMIRA-1020H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,produccion_sep2026
+pozo:ALTAMIRA1021H,pozo,ALTAMIRA-1021H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1022H,pozo,ALTAMIRA-1022H,ALTAMIRA,AE-0389-ALTAMIRA,,,581191.94,2489452.27,424102854 p.104,campo_valido
+pozo:ALTAMIRA1023H,pozo,ALTAMIRA-1023H,ALTAMIRA,AE-0389-ALTAMIRA,,,582523.95,2490340.27,424102854 p.104,campo_valido
+pozo:ALTAMIRA1024H,pozo,ALTAMIRA-1024H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1025H,pozo,ALTAMIRA-1025H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1026H,pozo,ALTAMIRA-1026H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1027H,pozo,ALTAMIRA-1027H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,produccion_sep2026
+pozo:ALTAMIRA1028H,pozo,ALTAMIRA-1028H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1029H,pozo,ALTAMIRA-1029H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1030H,pozo,ALTAMIRA-1030H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1031H,pozo,ALTAMIRA-1031H,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1032,pozo,ALTAMIRA-1032,ALTAMIRA,AE-0389-ALTAMIRA,,,585183.95,2481374.26,424102854 p.104,campo_valido
+pozo:ALTAMIRA1033,pozo,ALTAMIRA-1033,ALTAMIRA,AE-0389-ALTAMIRA,,,581463.94,2493927.28,424102854 p.104,campo_valido
+pozo:ALTAMIRA1034,pozo,ALTAMIRA-1034,ALTAMIRA,AE-0389-ALTAMIRA,,,579299.94,2493843.28,424102854 p.104,campo_valido
+pozo:ALTAMIRA1035,pozo,ALTAMIRA-1035,ALTAMIRA,AE-0389-ALTAMIRA,,,583164.95,2493630.28,424102854 p.104,campo_valido
+pozo:ALTAMIRA1036,pozo,ALTAMIRA-1036,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1037,pozo,ALTAMIRA-1037,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1038,pozo,ALTAMIRA-1038,ALTAMIRA,AE-0389-ALTAMIRA,,,580515.94,2488470.27,424102854 p.104,campo_valido
+pozo:ALTAMIRA1039,pozo,ALTAMIRA-1039,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1040,pozo,ALTAMIRA-1040,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1041,pozo,ALTAMIRA-1041,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1042,pozo,ALTAMIRA-1042,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1043,pozo,ALTAMIRA-1043,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1044,pozo,ALTAMIRA-1044,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1045,pozo,ALTAMIRA-1045,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1046,pozo,ALTAMIRA-1046,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1047,pozo,ALTAMIRA-1047,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1048,pozo,ALTAMIRA-1048,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1049,pozo,ALTAMIRA-1049,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,produccion_sep2026
+pozo:ALTAMIRA1050,pozo,ALTAMIRA-1050,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,produccion_sep2026
+pozo:ALTAMIRA1051,pozo,ALTAMIRA-1051,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1053,pozo,ALTAMIRA-1053,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1054,pozo,ALTAMIRA-1054,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA1056,pozo,ALTAMIRA-1056,ALTAMIRA,AE-0389-ALTAMIRA,,,583493,2480710,424102854 p.104,campo_valido
+pozo:ALTAMIRA30,pozo,ALTAMIRA-30,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,campo_valido
+pozo:ALTAMIRA313,pozo,ALTAMIRA-313,ALTAMIRA,AE-0389-ALTAMIRA,,,585926.25,2487318.77,424102854 p.105,campo_valido
+pozo:ALTAMIRA86,pozo,ALTAMIRA-86,ALTAMIRA,AE-0389-ALTAMIRA,,,586560.85,2488199.07,424102854 p.105,campo_valido
+pozo:ALTAMIRA87,pozo,ALTAMIRA-87,ALTAMIRA,AE-0389-ALTAMIRA,,,586644.65,2487962.57,424102854 p.105,campo_valido
+pozo:ALTAMIRA91,pozo,ALTAMIRA-91,ALTAMIRA,AE-0389-ALTAMIRA,,,,,,produccion_sep2026
+pozo:ALTAMIRA92,pozo,ALTAMIRA-92,ALTAMIRA,AE-0389-ALTAMIRA,,,586705.35,2487486.27,424102854 p.104,campo_valido
+pozo:ARENQUE1,pozo,ARENQUE-1,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE10,pozo,ARENQUE-10,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE101,pozo,ARENQUE-101,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE102,pozo,ARENQUE-102,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE103,pozo,ARENQUE-103,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE104,pozo,ARENQUE-104,ARENQUE,AE-0390-ARENQUE,,,651274.9,2461786.98,424102883 p.101,campo_valido
+pozo:ARENQUE12,pozo,ARENQUE-12,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE13,pozo,ARENQUE-13,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE13A,pozo,ARENQUE-13A,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE14,pozo,ARENQUE-14,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE15,pozo,ARENQUE-15,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE16,pozo,ARENQUE-16,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE17,pozo,ARENQUE-17,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE18,pozo,ARENQUE-18,ARENQUE,AE-0390-ARENQUE,,,652705.21,2464549.5,424102883 p.101,produccion_sep2026
+pozo:ARENQUE2,pozo,ARENQUE-2,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE20,pozo,ARENQUE-20,ARENQUE,AE-0390-ARENQUE,,,651269.11,2461788.14,424102883 p.101,campo_valido
+pozo:ARENQUE22,pozo,ARENQUE-22,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE23,pozo,ARENQUE-23,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE24,pozo,ARENQUE-24,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE26,pozo,ARENQUE-26,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE28,pozo,ARENQUE-28,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE30,pozo,ARENQUE-30,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE31,pozo,ARENQUE-31,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE33,pozo,ARENQUE-33,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE37,pozo,ARENQUE-37,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE4,pozo,ARENQUE-4,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE41,pozo,ARENQUE-41,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE42,pozo,ARENQUE-42,ARENQUE,AE-0390-ARENQUE,,,,,,produccion_sep2026
+pozo:ARENQUE46,pozo,ARENQUE-46,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE48,pozo,ARENQUE-48,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE5,pozo,ARENQUE-5,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE50,pozo,ARENQUE-50,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE54,pozo,ARENQUE-54,ARENQUE,AE-0390-ARENQUE,,,651272.17,2461791.93,424102883 p.101,campo_valido
+pozo:ARENQUE56,pozo,ARENQUE-56,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE58,pozo,ARENQUE-58,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE6,pozo,ARENQUE-6,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE7,pozo,ARENQUE-7,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:ARENQUE9,pozo,ARENQUE-9,ARENQUE,AE-0390-ARENQUE,,,,,,campo_valido
+pozo:BALAM1,pozo,BALAM-1,BALAM,CNH-M1-EK-BALAM/2017,,,,,,campo_valido
+pozo:CENTURION1,pozo,CENTURION-1,CENTURION,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:CENTURION3,pozo,CENTURION-3,CENTURION,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:CERROVIEJO1,pozo,CERRO VIEJO-1,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO10,pozo,CERRO VIEJO-10,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO101,pozo,CERRO VIEJO-101,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO102,pozo,CERRO VIEJO-102,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO103,pozo,CERRO VIEJO-103,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO104,pozo,CERRO VIEJO-104,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO105,pozo,CERRO VIEJO-105,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO106,pozo,CERRO VIEJO-106,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO107,pozo,CERRO VIEJO-107,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO108,pozo,CERRO VIEJO-108,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO109,pozo,CERRO VIEJO-109,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO110,pozo,CERRO VIEJO-110,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO111,pozo,CERRO VIEJO-111,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO112,pozo,CERRO VIEJO-112,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO114,pozo,CERRO VIEJO-114,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO115,pozo,CERRO VIEJO-115,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO117,pozo,CERRO VIEJO-117,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO118,pozo,CERRO VIEJO-118,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO119,pozo,CERRO VIEJO-119,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO12,pozo,CERRO VIEJO-12,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO121,pozo,CERRO VIEJO-121,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO122,pozo,CERRO VIEJO-122,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO14,pozo,CERRO VIEJO-14,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO15,pozo,CERRO VIEJO-15,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO16,pozo,CERRO VIEJO-16,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO17,pozo,CERRO VIEJO-17,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO18,pozo,CERRO VIEJO-18,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO19,pozo,CERRO VIEJO-19,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO2,pozo,CERRO VIEJO-2,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO21,pozo,CERRO VIEJO-21,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO22,pozo,CERRO VIEJO-22,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO24,pozo,CERRO VIEJO-24,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO26,pozo,CERRO VIEJO-26,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO28,pozo,CERRO VIEJO-28,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO29,pozo,CERRO VIEJO-29,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO3,pozo,CERRO VIEJO-3,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO30A,pozo,CERRO VIEJO-30A,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO32,pozo,CERRO VIEJO-32,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO33,pozo,CERRO VIEJO-33,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO35,pozo,CERRO VIEJO-35,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO36,pozo,CERRO VIEJO-36,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO37,pozo,CERRO VIEJO-37,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO38,pozo,CERRO VIEJO-38,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO4,pozo,CERRO VIEJO-4,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO40,pozo,CERRO VIEJO-40,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO402,pozo,CERRO VIEJO-402,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO403,pozo,CERRO VIEJO-403,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:CERROVIEJO404,pozo,CERRO VIEJO-404,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO405,pozo,CERRO VIEJO-405,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO406,pozo,CERRO VIEJO-406,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:CERROVIEJO41,pozo,CERRO VIEJO-41,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO43,pozo,CERRO VIEJO-43,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO44,pozo,CERRO VIEJO-44,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO45,pozo,CERRO VIEJO-45,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO48,pozo,CERRO VIEJO-48,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO49,pozo,CERRO VIEJO-49,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO5,pozo,CERRO VIEJO-5,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO52,pozo,CERRO VIEJO-52,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:CERROVIEJO56A,pozo,CERRO VIEJO-56A,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO57,pozo,CERRO VIEJO-57,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO58,pozo,CERRO VIEJO-58,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO6,pozo,CERRO VIEJO-6,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO60,pozo,CERRO VIEJO-60,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO61,pozo,CERRO VIEJO-61,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO62,pozo,CERRO VIEJO-62,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO63,pozo,CERRO VIEJO-63,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO64,pozo,CERRO VIEJO-64,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO66,pozo,CERRO VIEJO-66,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO68,pozo,CERRO VIEJO-68,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO70,pozo,CERRO VIEJO-70,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO8,pozo,CERRO VIEJO-8,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO85,pozo,CERRO VIEJO-85,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CERROVIEJO9,pozo,CERRO VIEJO-9,CERRO VIEJO,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:CHE1,pozo,CHE-1,CHE,A-0082-CAMPO CHE,,,,,,produccion_sep2026
+pozo:CHUC1,pozo,CHUC-1,CHUC,A-0089-CAMPO CHUC,,,,,,campo_valido
+pozo:CHUC8,pozo,CHUC-8,CHUC,A-0089-CAMPO CHUC,,,,,,campo_valido
+pozo:CITAM101,pozo,CITAM-101,Citam,,,,,,,campo_valido
+pozo:EK16,pozo,EK-16,EK,CNH-M1-EK-BALAM/2017,,,,,,campo_valido
+pozo:ESPEJO12,pozo,ESPEJO-12,Espejo,,,,,,,campo_valido
+pozo:ETKAL101,pozo,ETKAL-101,ETKAL,A-0130-CAMPO ETKAL,,,,,,produccion_sep2026
+pozo:HORCONES10,pozo,HORCONES-10,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES103,pozo,HORCONES-103,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES104,pozo,HORCONES-104,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES105,pozo,HORCONES-105,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES108,pozo,HORCONES-108,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES109,pozo,HORCONES-109,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES110,pozo,HORCONES-110,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES111,pozo,HORCONES-111,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES15,pozo,HORCONES-15,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES18,pozo,HORCONES-18,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES1D,pozo,HORCONES-1D,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES2,pozo,HORCONES-2,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES215,pozo,HORCONES-215,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES24,pozo,HORCONES-24,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES5,pozo,HORCONES-5,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES5D,pozo,HORCONES-5D,HORCONES,A-0106-CAMPO COYOTES,,,,,,campo_valido
+pozo:HORCONES6,pozo,HORCONES-6,POTRERO DEL LLANO HORCONES,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:JUREL1,pozo,JUREL-1,Jurel,,,,,,,campo_valido
+pozo:JUREL2,pozo,JUREL-2,Jurel,,,,,,,campo_valido
+pozo:KAX1,pozo,KAX-1,KAX,A-0176-CAMPO KAX,,,,,,campo_valido
+pozo:KU1,pozo,KU-1,KU,A-0183-CAMPO KU,,,,,,campo_valido
+pozo:KU5,pozo,KU-5,KU,A-0183-CAMPO KU,,,,,,campo_valido
+pozo:LOBINA1,pozo,LOBINA-1,Lobina,,,,,,,campo_valido
+pozo:LOBINA101,pozo,LOBINA-101,Lobina,,,,,,,campo_valido
+pozo:LOBINA17,pozo,LOBINA-17,Lobina,,,,656442.11,2452081.75,424102883 p.101,campo_valido
+pozo:LOBINA301,pozo,LOBINA-301,Lobina,,,,,,,campo_valido
+pozo:LOBINA4,pozo,LOBINA-4,Lobina,,,,,,,campo_valido
+pozo:MALOOB237,pozo,MALOOB-237,MALOOB,A-0203-CAMPO MALOOB,,,,,,campo_valido
+pozo:MALOOB466,pozo,MALOOB-466,MALOOB,A-0203-CAMPO MALOOB,,,,,,produccion_sep2026
+pozo:MARQUES1,pozo,MARQUES-1,Marqués,,,,,,,campo_valido
+pozo:MAY1,pozo,MAY-1,MAY,A-0210-CAMPO MAY,,,,,,produccion_sep2026
+pozo:MAY8,pozo,MAY-8,MAY,A-0210-CAMPO MAY,,,,,,campo_valido
+pozo:MIAHUAPAN4,pozo,MIAHUAPAN-4,MIAHUAPAN,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:MIAHUAPAN5,pozo,MIAHUAPAN-5,MIAHUAPAN,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:NEJO1,pozo,NEJO-1,NEJO,A-0234-CAMPO NEJO,,,,,,produccion_sep2026
+pozo:NEJO1001,pozo,NEJO-1001,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO101,pozo,NEJO-101,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO103,pozo,NEJO-103,NEJO,A-0234-CAMPO NEJO,,,,,,produccion_sep2026
+pozo:NEJO109,pozo,NEJO-109,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO11,pozo,NEJO-11,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO115,pozo,NEJO-115,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO127,pozo,NEJO-127,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO134,pozo,NEJO-134,NEJO,A-0234-CAMPO NEJO,,,,,,produccion_sep2026
+pozo:NEJO14,pozo,NEJO-14,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO17,pozo,NEJO-17,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO18,pozo,NEJO-18,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO2,pozo,NEJO-2,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO20,pozo,NEJO-20,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO201,pozo,NEJO-201,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO26,pozo,NEJO-26,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO3,pozo,NEJO-3,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO4,pozo,NEJO-4,NEJO,A-0234-CAMPO NEJO,,,,,,produccion_sep2026
+pozo:NEJO5,pozo,NEJO-5,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO69,pozo,NEJO-69,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO7,pozo,NEJO-7,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO75,pozo,NEJO-75,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO8,pozo,NEJO-8,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO95,pozo,NEJO-95,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NEJO96,pozo,NEJO-96,NEJO,A-0234-CAMPO NEJO,,,,,,campo_valido
+pozo:NOHOCH6,pozo,NOHOCH-6,NOHOCH,A-0237-CAMPO NOHOCH,,,,,,campo_valido
+pozo:OCH18,pozo,OCH-18,OCH,A-0242-CAMPO OCH,,,,,,campo_valido
+pozo:SINAN101,pozo,SINAN-101,SINAN,A-0309-CAMPO SINAN,,,,,,campo_valido
+pozo:SINAN201,pozo,SINAN-201,SINAN,A-0309-CAMPO SINAN,,,,,,campo_valido
+pozo:TARATUNICH201,pozo,TARATUNICH-201,TARATUNICH,A-0324-CAMPO TARATUNICH,,,,,,campo_valido
+pozo:TARATUNICH20I,pozo,TARATUNICH-20I,TARATUNICH,A-0324-CAMPO TARATUNICH,,,,,,campo_valido
+pozo:TEJADA1,pozo,TEJADA-1,TEJADA,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:TEJADA11,pozo,TEJADA-11,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA12,pozo,TEJADA-12,TEJADA,AE-0386-MIAHUAPAN,,,650954.75,2202054.04,424104805 p.84,produccion_sep2026
+pozo:TEJADA13,pozo,TEJADA-13,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA14,pozo,TEJADA-14,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA146,pozo,TEJADA-146,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA2,pozo,TEJADA-2,TEJADA,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:TEJADA21,pozo,TEJADA-21,TEJADA,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:TEJADA22,pozo,TEJADA-22,TEJADA,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:TEJADA23,pozo,TEJADA-23,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA24,pozo,TEJADA-24,TEJADA,AE-0386-MIAHUAPAN,,,851342.19,2281927.20,424104805 p.84,campo_valido
+pozo:TEJADA25,pozo,TEJADA-25,TEJADA,AE-0386-MIAHUAPAN,,,652360.08,2782341,424104805 p.84,campo_valido
+pozo:TEJADA3,pozo,TEJADA-3,TEJADA,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:TEJADA31,pozo,TEJADA-31,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA32,pozo,TEJADA-32,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA4,pozo,TEJADA-4,TEJADA,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:TEJADA41,pozo,TEJADA-41,TEJADA,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:TEJADA43,pozo,TEJADA-43,TEJADA,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:TEJADA5,pozo,TEJADA-5,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA51,pozo,TEJADA-51,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA51A,pozo,TEJADA-51A,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA52,pozo,TEJADA-52,TEJADA,AE-0386-MIAHUAPAN,,,850485.025,2283552.488,424104805 p.84,produccion_sep2026
+pozo:TEJADA6,pozo,TEJADA-6,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA61,pozo,TEJADA-61,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEJADA63,pozo,TEJADA-63,TEJADA,AE-0386-MIAHUAPAN,,,052803.448,2281590,424104805 p.84,campo_valido
+pozo:TEJADA85,pozo,TEJADA-85,TEJADA,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:TEKEL104,pozo,TEKEL-104,TEKEL,A-0327-CAMPO TEKEL,,,,,,produccion_sep2026
+pozo:TEMAPACHE101,pozo,TEMAPACHE-101,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE102,pozo,TEMAPACHE-102,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE103,pozo,TEMAPACHE-103,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE104,pozo,TEMAPACHE-104,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE106,pozo,TEMAPACHE-106,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE107,pozo,TEMAPACHE-107,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE108,pozo,TEMAPACHE-108,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE109,pozo,TEMAPACHE-109,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE110,pozo,TEMAPACHE-110,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE111,pozo,TEMAPACHE-111,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE112,pozo,TEMAPACHE-112,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE113,pozo,TEMAPACHE-113,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE114,pozo,TEMAPACHE-114,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE118,pozo,TEMAPACHE-118,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE119,pozo,TEMAPACHE-119,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE121,pozo,TEMAPACHE-121,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE122,pozo,TEMAPACHE-122,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE123,pozo,TEMAPACHE-123,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE124,pozo,TEMAPACHE-124,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE125,pozo,TEMAPACHE-125,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE126,pozo,TEMAPACHE-126,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE127,pozo,TEMAPACHE-127,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE128,pozo,TEMAPACHE-128,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:TEMAPACHE129,pozo,TEMAPACHE-129,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE130,pozo,TEMAPACHE-130,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE134,pozo,TEMAPACHE-134,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE135,pozo,TEMAPACHE-135,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE201,pozo,TEMAPACHE-201,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE202,pozo,TEMAPACHE-202,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE203,pozo,TEMAPACHE-203,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:TEMAPACHE204,pozo,TEMAPACHE-204,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE205,pozo,TEMAPACHE-205,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:TEMAPACHE206,pozo,TEMAPACHE-206,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:TEMAPACHE207,pozo,TEMAPACHE-207,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE208,pozo,TEMAPACHE-208,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:TEMAPACHE209,pozo,TEMAPACHE-209,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE210,pozo,TEMAPACHE-210,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE211,pozo,TEMAPACHE-211,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE212,pozo,TEMAPACHE-212,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE213,pozo,TEMAPACHE-213,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE214,pozo,TEMAPACHE-214,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE215,pozo,TEMAPACHE-215,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE216,pozo,TEMAPACHE-216,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE217H,pozo,TEMAPACHE-217H,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,produccion_sep2026
+pozo:TEMAPACHE218H,pozo,TEMAPACHE-218H,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE219,pozo,TEMAPACHE-219,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE3,pozo,TEMAPACHE-3,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE305,pozo,TEMAPACHE-305,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TEMAPACHE4,pozo,TEMAPACHE-4,TEMAPACHE,AE-0394-TIERRA BLANCA,,,,,,campo_valido
+pozo:TSIMIN0,pozo,TSIMIN-0,TSIMIN,A-0352-CAMPO TSIMIN,,,,,,campo_valido
+pozo:TSIMIN8,pozo,TSIMIN-8,TSIMIN,A-0352-CAMPO TSIMIN,,,,,,campo_valido
+pozo:UECH1,pozo,UECH-1,UECH,A-0358-CAMPO UECH,,,,,,campo_valido
+pozo:VARAALTA1,pozo,VARA ALTA-1,Vara Alta,,,,,,,campo_valido
+pozo:VARAALTA2,pozo,VARA ALTA-2,Vara Alta,,,,,,,campo_valido
+pozo:VARAALTA3,pozo,VARA ALTA-3,Vara Alta,,,,,,,campo_valido
+pozo:VARAALTA4,pozo,VARA ALTA-4,Vara Alta,,,,,,,campo_valido
+pozo:VARAALTA5,pozo,VARA ALTA-5,Vara Alta,,,,,,,campo_valido
+pozo:VARAALTA6,pozo,VARA ALTA-6,Vara Alta,,,,,,,campo_valido
+pozo:XANAB8,pozo,XANAB-8,XANAB,A-0369-CAMPO XANAB,,,,,,campo_valido
+pozo:XUX8,pozo,XUX-8,XUX,A-0371-CAMPO XUX,,,,,,campo_valido
+pozo:ZAPOTALILLO10,pozo,ZAPOTALILLO-10,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO11,pozo,ZAPOTALILLO-11,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO12,pozo,ZAPOTALILLO-12,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO13,pozo,ZAPOTALILLO-13,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO14,pozo,ZAPOTALILLO-14,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO15,pozo,ZAPOTALILLO-15,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
+pozo:ZAPOTALILLO16,pozo,ZAPOTALILLO-16,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO18,pozo,ZAPOTALILLO-18,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,949484.703,2283546.827,424104805 p.84,campo_valido
+pozo:ZAPOTALILLO19,pozo,ZAPOTALILLO-19,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO2,pozo,ZAPOTALILLO-2,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO20,pozo,ZAPOTALILLO-20,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO21,pozo,ZAPOTALILLO-21,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO23,pozo,ZAPOTALILLO-23,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO24,pozo,ZAPOTALILLO-24,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO5,pozo,ZAPOTALILLO-5,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,campo_valido
+pozo:ZAPOTALILLO8,pozo,ZAPOTALILLO-8,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,649273.183,2280645.172,424104805 p.84,campo_valido
+pozo:ZAPOTALILLO9,pozo,ZAPOTALILLO-9,ZAPOTALILLO,AE-0386-MIAHUAPAN,,,,,,produccion_sep2026
