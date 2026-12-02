@@ -2,7 +2,12 @@
 
 Prueba primero la API CKAN de datos.gob.mx; si no responde, busca ligas a archivos
 (.csv, .xlsx, .zip) en la página HTML de cada conjunto de datos.
-Salida: catalogos/<conjunto>/<archivo> (comprimido .gz si es grande) y catalogos/RESUMEN.md
+Salida: catalogos/sener/<archivo> con el nombre original de la URL (comprimido .gz si es grande),
+la misma carpeta y nombres que usa scripts/extraer_entidades.py, y la bitácora del intento en
+catalogos/DESCARGA.md. Un archivo solo se escribe si se bajó bien; catalogos/RESUMEN.md no se toca.
+
+Ojo: desde GitHub Actions el servidor de archivos (repodatos.atdt.gob.mx) responde 403. Si pasa,
+bajar los CSV desde el navegador a catalogos/sener/ y actualizar catalogos/RESUMEN.md a mano.
 """
 import csv, gzip, io, json, re, shutil, sys, urllib.parse, urllib.request, zipfile
 from pathlib import Path
@@ -18,7 +23,8 @@ BUSQUEDAS = {
     "produccion_pozo": "produccion hidrocarburos pozo 2026",
     "coordenadas_pozos": "coordenadas pozos terminados 2026",
 }
-OUT = Path("catalogos"); OUT.mkdir(exist_ok=True)
+OUT = Path("catalogos/sener"); OUT.mkdir(parents=True, exist_ok=True)
+BITACORA = Path("catalogos/DESCARGA.md")
 LOG = []
 
 def get(url, binario=False, timeout=120):
@@ -97,14 +103,15 @@ def main():
         for nombre, url in recursos[:6]:
             try:
                 data = get(url, binario=True, timeout=600)
-                guardado = guardar(OUT / clave, re.sub(r"[^\w.\-]", "_", nombre), data)
-                partes.append(f"### {nombre}\n\n{len(data)/2**20:.1f} MB → `catalogos/{clave}/{guardado}`\n\n{resumen_tabla(nombre, data)}")
+                archivo = re.sub(r"[^\w.\-]", "_", urllib.parse.unquote(urllib.parse.urlsplit(url).path.split("/")[-1]) or nombre)
+                guardado = guardar(OUT, archivo, data)
+                partes.append(f"### {nombre}\n\n{len(data)/2**20:.1f} MB → `{OUT}/{guardado}`\n\n{resumen_tabla(archivo, data)}")
             except Exception as e:
                 partes.append(f"### {nombre}\n\nError al bajar {url}: {type(e).__name__}: {str(e)[:200]}")
         secciones.append("\n\n".join(partes))
-    (OUT / "RESUMEN.md").write_text("# Catálogos de SENER (datos.gob.mx)\n\n## Bitácora\n" + "\n".join(LOG)
-                                    + "\n\n" + "\n\n".join(secciones) + "\n", encoding="utf-8")
-    print((OUT / "RESUMEN.md").read_text(encoding="utf-8")[:20000])
+    BITACORA.write_text("# Último intento de descarga de catálogos de SENER\n\n## Bitácora\n" + "\n".join(LOG)
+                        + "\n\n" + "\n\n".join(secciones) + "\n", encoding="utf-8")
+    print(BITACORA.read_text(encoding="utf-8")[:20000])
 
 if __name__ == "__main__":
     main()

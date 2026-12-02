@@ -2,6 +2,10 @@
 
 Uso: python scripts/extraer_texto.py LOTE.csv INDICE_TRABAJO TOTAL_TRABAJOS
 Salida: salida/textos/<numeroContrato>.jsonl.gz (una línea por página) y salida/bitacora/<n>.csv
+
+Si el contrato ya está en textos/ sin páginas "pendiente", se omite. Si tiene páginas
+pendientes (por el tope de OCR o de tiempo), se completa: solo se les pasa OCR a esas páginas
+y se conservan las demás tal cual.
 """
 import csv, gzip, json, os, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -47,31 +51,50 @@ def ocr(pdf, p, tmp):
     os.remove(base + ".png")
     return t
 
-def procesar(fila, outdir):
+def leer_previo(ruta):
+    """Páginas ya extraídas de un contrato ({pagina: registro}), o None si no existe."""
+    if not ruta.exists(): return None
+    with gzip.open(ruta, "rt", encoding="utf-8") as f:
+        return {r["pagina"]: r for r in map(json.loads, f)}
+
+def procesar(fila, outdir, previo=None):
     num = fila["numeroContrato"]; t0 = time.time()
     with tempfile.TemporaryDirectory() as tmp:
         pdf = os.path.join(tmp, "c.pdf")
         bajar(fila["hipervContrato"], pdf)
         mb = os.path.getsize(pdf) / 2**20
         n = paginas(pdf)
-        # 1) capa de texto en todas las páginas (rápido)
-        res = {p: texto_capa(pdf, p) for p in range(1, n + 1)}
-        sin_texto = [p for p, t in res.items() if len(t.strip()) < MIN_CHARS]
-        a_ocr = sin_texto[:MAX_PAGINAS_OCR]
+        if previo:
+            if len(previo) != n: raise RuntimeError(f"el PDF cambió: {n} páginas, antes {len(previo)}")
+            # completar: se conserva lo ya extraído y solo se reintentan las páginas pendientes
+            res = {p: r["texto"] for p, r in previo.items()}
+            ya_ocr = {p for p, r in previo.items() if r["metodo"] == "ocr"}
+            sin_texto = sorted(p for p, r in previo.items() if r["metodo"] != "capa")
+            a_ocr = [p for p in sin_texto if p not in ya_ocr][:MAX_PAGINAS_OCR]
+        else:
+            # 1) capa de texto en todas las páginas (rápido)
+            res = {p: texto_capa(pdf, p) for p in range(1, n + 1)}
+            ya_ocr = set()
+            sin_texto = [p for p, t in res.items() if len(t.strip()) < MIN_CHARS]
+            a_ocr = sin_texto[:MAX_PAGINAS_OCR]
         limite = t0 + MAX_MIN_CONTRATO * 60
         def una(p):
             if time.time() > limite: return p, None  # se acabó el tiempo del contrato
             try: return p, ocr(pdf, p, tmp)
             except Exception: return p, None
         # 2) OCR en paralelo solo de las páginas sin texto
-        hechas = {}
+        hechas = {p: res[p] for p in ya_ocr}
         with ThreadPoolExecutor(os.cpu_count() or 2) as ex:
             for p, t in ex.map(una, a_ocr):
                 if t is not None: hechas[p] = t
         res = [{"pagina": p, "metodo": "ocr" if p in hechas else ("capa" if p not in sin_texto else "pendiente"),
                 "texto": hechas.get(p, res[p])} for p in range(1, n + 1)]
-    with gzip.open(outdir / "textos" / f"{num}.jsonl.gz", "wt", encoding="utf-8") as f:
+    # se escribe a un temporal y se renombra: si el trabajo se corta a la mitad no queda un .gz roto
+    destino = outdir / "textos" / f"{num}.jsonl.gz"
+    tmp_gz = destino.with_suffix(".tmp")
+    with gzip.open(tmp_gz, "wt", encoding="utf-8") as f:
         for r in res: f.write(json.dumps({"contrato": num, **r}, ensure_ascii=False) + "\n")
+    os.replace(tmp_gz, destino)
     n_ocr = sum(r["metodo"] == "ocr" for r in res)
     n_pend = sum(r["metodo"] == "pendiente" for r in res)
     estado = "ok" if n_pend == 0 else f"parcial: {n_pend} páginas sin OCR"
@@ -84,10 +107,12 @@ def main():
     with open(outdir / "bitacora" / f"{k}.csv", "w", newline="", encoding="utf-8") as fb:
         w = csv.writer(fb)
         for f in filas:
-            if (outdir.parent / "textos" / f"{f['numeroContrato']}.jsonl.gz").exists():
+            previo = leer_previo(Path("textos") / f"{f['numeroContrato']}.jsonl.gz")
+            pendientes = sum(r["metodo"] == "pendiente" for r in previo.values()) if previo else 0
+            if previo and not pendientes:
                 print("Ya procesado, se omite:", f["numeroContrato"], flush=True); continue
-            print("Contrato", f["numeroContrato"], flush=True)
-            try: w.writerow(procesar(f, outdir))
+            print("Contrato", f["numeroContrato"], f"(completar {pendientes} páginas pendientes)" if previo else "", flush=True)
+            try: w.writerow(procesar(f, outdir, previo))
             except Exception as e: w.writerow([f["id"], f["numeroContrato"], "", "", "", "", f"error: {e}"])
             fb.flush()
 

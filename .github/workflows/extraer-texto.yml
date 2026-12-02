@@ -43,9 +43,12 @@ jobs:
       - name: Instalar poppler y tesseract (español)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-spa >/dev/null
       - name: Extraer
+        # tope del paso menor al del trabajo, para que siempre quede tiempo de guardar lo ya hecho
+        timeout-minutes: 285
         run: python3 scripts/extraer_texto.py "lotes/${{ needs.preparar.outputs.lote }}" ${{ matrix.k }} ${{ needs.preparar.outputs.total }}
       - uses: actions/upload-artifact@v4
-        with: { name: "salida-${{ matrix.k }}", path: salida, retention-days: 7 }
+        if: always()
+        with: { name: "salida-${{ matrix.k }}", path: salida, retention-days: 7, if-no-files-found: ignore }
 
   consolidar:
     needs: [preparar, extraer]
@@ -58,9 +61,24 @@ jobs:
       - name: Juntar y guardar en el repo
         run: |
           mkdir -p textos bitacora
-          cp -n partes/*/textos/* textos/ 2>/dev/null || true
+          # se sobrescribe: un trabajo solo entrega contratos nuevos o completados (nunca .tmp a medias)
+          cp partes/*/textos/*.jsonl.gz textos/ 2>/dev/null || true
           L="${{ needs.preparar.outputs.lote }}"; L="${L%.csv}"
-          { [ -f "bitacora/$L.csv" ] && cat "bitacora/$L.csv" || echo "id,numeroContrato,mb,paginas,paginas_ocr,segundos,estado"; cat partes/*/bitacora/*.csv 2>/dev/null; } > /tmp/b.csv && mv /tmp/b.csv "bitacora/$L.csv"
+          # bitácora: una fila por contrato; la corrida más reciente reemplaza a la anterior
+          python3 - "bitacora/$L.csv" partes/*/bitacora/*.csv <<'PY'
+          import csv, sys
+          from pathlib import Path
+          dest, nuevas = Path(sys.argv[1]), sys.argv[2:]
+          cab = ["id", "numeroContrato", "mb", "paginas", "paginas_ocr", "segundos", "estado"]
+          filas = {}
+          if dest.exists():
+              for r in list(csv.reader(open(dest, encoding="utf-8")))[1:]: filas[r[1]] = r
+          for f in (f for f in nuevas if Path(f).exists()):  # sin partes, el glob queda literal
+              for r in csv.reader(open(f, encoding="utf-8")):
+                  if r: filas[r[1]] = r
+          with open(dest, "w", newline="", encoding="utf-8") as fh:
+              w = csv.writer(fh); w.writerow(cab); w.writerows(filas.values())
+          PY
           cat "bitacora/$L.csv"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

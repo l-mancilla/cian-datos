@@ -1,10 +1,9 @@
 name: Catálogos de SENER
 
+# Solo manual: desde GitHub Actions, repodatos.atdt.gob.mx responde 403 (dic. 2026), así que los
+# CSV de catalogos/sener se bajaron desde el navegador. Correrlo no borra ni reemplaza nada si falla.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['scripts/catalogos_sener.py', '.github/workflows/catalogos-sener.yml']
 
 permissions:
   contents: write

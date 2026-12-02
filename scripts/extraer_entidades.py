@@ -20,9 +20,19 @@ def sin_acentos(s): return unicodedata.normalize("NFKD", s).encode("ascii", "ign
 def clave(s): return re.sub(r"[^A-Z0-9]", "", sin_acentos(s).upper())
 
 CAT = Path("catalogos/sener")
-prod = list(csv.DictReader(open(CAT / "dgmpb_produccion_nacional_sep.csv", encoding="utf-8-sig")))
-res = list(csv.DictReader(open(CAT / "3_DGRH_reservas_campo.csv", encoding="utf-8-sig")))
-asig = list(csv.DictReader(open(CAT / "titulos_asignacion_desarrollo_propio_oct26.csv", encoding="utf-8-sig")))
+
+def catalogo(patron):
+    """Lee el único CSV de catalogos/sener que coincide con el patrón (el mes cambia en cada
+    actualización de SENER). Si hay varios, hay que dejar solo el vigente."""
+    hallados = sorted(CAT.glob(patron))
+    if len(hallados) != 1:
+        raise SystemExit(f"Se esperaba un archivo {CAT}/{patron} y hay {len(hallados)}: {[h.name for h in hallados]}")
+    print("catálogo:", hallados[0].name)
+    return list(csv.DictReader(open(hallados[0], encoding="utf-8-sig")))
+
+prod = catalogo("dgmpb_produccion_nacional_*.csv")
+res = catalogo("3_DGRH_reservas_campo*.csv")
+asig = catalogo("titulos_asignacion_desarrollo_propio*.csv")
 
 POZOS = {clave(r["nombre_pozo"]): r for r in prod}
 CAMPOS = {}
