@@ -3,7 +3,7 @@
 Uso: python scripts/archivar_contratos.py lotes/<lote>.csv <k> <total>
   Procesa los contratos cuyo índice i cumple i % total == k (igual que extraer_texto.py).
 Requiere rclone con un remoto configurado (variable REMOTO, por omisión gdrive:CIAN-fuentes/contratos).
-Cada PDF queda como <numeroContrato>.pdf. Lo que ya está en Drive se salta, así que se puede volver a lanzar.
+Cada archivo queda como <numeroContrato>.pdf (o .zip, si así se publicó). Lo que ya está en Drive se salta, así que se puede volver a lanzar.
 Bitácora: salida/archivo/<k>.csv con número, bytes, sha256 y estado (el sha256 permite comprobar después
 que la copia corresponde al documento que Pemex publicó en esa fecha).
 """
@@ -28,7 +28,8 @@ def main():
     bit = open(out / f"{k}.csv", "w", newline="", encoding="utf-8"); w = csv.writer(bit)
     hechos = errores = saltados = 0
     for f in filas:
-        nombre = f"{f['numeroContrato']}.pdf"
+        ext = ".zip" if f["hipervContrato"].lower().endswith(".zip") else ".pdf"
+        nombre = f"{f['numeroContrato']}{ext}"
         if nombre in ya: saltados += 1; continue
         t0 = time.time()
         with tempfile.TemporaryDirectory() as tmp:

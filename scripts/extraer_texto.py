@@ -7,7 +7,7 @@ Si el contrato ya está en textos/ sin páginas "pendiente", se omite. Si tiene 
 pendientes (por el tope de OCR o de tiempo), se completa: solo se les pasa OCR a esas páginas
 y se conservan las demás tal cual.
 """
-import csv, gzip, json, os, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
+import csv, gzip, json, os, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -37,17 +37,19 @@ def bajar(url, destino):
     raise RuntimeError(f"descarga fallida ({ultimo})")
 
 def paginas(pdf):
-    out = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout
-    return int(next(l.split()[-1] for l in out.splitlines() if l.startswith("Pages:")))
+    out = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True, errors="replace").stdout
+    n = next((l.split()[-1] for l in out.splitlines() if l.startswith("Pages:")), None)
+    if n is None: raise RuntimeError("no es un PDF legible (pdfinfo no da páginas)")
+    return int(n)
 
 def texto_capa(pdf, p):
     return subprocess.run(["pdftotext", "-layout", "-f", str(p), "-l", str(p), pdf, "-"],
-                          capture_output=True, text=True).stdout
+                          capture_output=True, text=True, errors="replace").stdout
 
 def ocr(pdf, p, tmp):
     base = os.path.join(tmp, f"p{p}")
     subprocess.run(["pdftoppm", "-f", str(p), "-l", str(p), "-r", "200", "-gray", "-png", "-singlefile", pdf, base], check=True)
-    t = subprocess.run(["tesseract", base + ".png", "-", "-l", "spa", "--psm", "3"], capture_output=True, text=True, env=OCR_ENV, timeout=300).stdout
+    t = subprocess.run(["tesseract", base + ".png", "-", "-l", "spa", "--psm", "3"], capture_output=True, text=True, errors="replace", env=OCR_ENV, timeout=300).stdout
     os.remove(base + ".png")
     return t
 
@@ -57,12 +59,32 @@ def leer_previo(ruta):
     with gzip.open(ruta, "rt", encoding="utf-8") as f:
         return {r["pagina"]: r for r in map(json.loads, f)}
 
+def pdf_de_zip(ruta, tmp):
+    """Algunos contratos se publican en ZIP: une sus PDF, en orden alfabético, en uno solo.
+    Los nombres internos no se usan como rutas (se escriben como z0.pdf, z1.pdf…)."""
+    with zipfile.ZipFile(ruta) as z:
+        miembros = sorted(m for m in z.namelist() if m.lower().endswith(".pdf") and not m.startswith("__MACOSX"))
+        if not miembros: raise RuntimeError("ZIP sin PDF")
+        partes = []
+        for i, m in enumerate(miembros):
+            destino = os.path.join(tmp, f"z{i}.pdf")
+            with z.open(m) as src, open(destino, "wb") as dst:
+                while (b := src.read(1 << 20)): dst.write(b)
+            partes.append(destino)
+    os.remove(ruta)
+    if len(partes) == 1: return partes[0]
+    unido = os.path.join(tmp, "unido.pdf")
+    subprocess.run(["pdfunite", *partes, unido], check=True, capture_output=True)
+    for x in partes: os.remove(x)
+    return unido
+
 def procesar(fila, outdir, previo=None):
     num = fila["numeroContrato"]; t0 = time.time()
     with tempfile.TemporaryDirectory() as tmp:
         pdf = os.path.join(tmp, "c.pdf")
         bajar(fila["hipervContrato"], pdf)
         mb = os.path.getsize(pdf) / 2**20
+        if zipfile.is_zipfile(pdf): pdf = pdf_de_zip(pdf, tmp)
         n = paginas(pdf)
         if previo:
             if len(previo) != n: raise RuntimeError(f"el PDF cambió: {n} páginas, antes {len(previo)}")
