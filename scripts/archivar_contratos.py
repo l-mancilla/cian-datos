@@ -3,7 +3,9 @@
 Uso: python scripts/archivar_contratos.py lotes/<lote>.csv <k> <total>
   Procesa los contratos cuyo índice i cumple i % total == k (igual que extraer_texto.py).
 Requiere rclone con un remoto configurado (variable REMOTO, por omisión gdrive:CIAN-fuentes/contratos).
-Cada archivo queda como <numeroContrato>.pdf (o .zip, si así se publicó). Lo que ya está en Drive se salta, así que se puede volver a lanzar.
+Cada archivo queda como <numeroContrato>.pdf (o .zip, si así se publicó). Se salta lo que ya está en Drive o lo que
+bitacora/archivo_<lote>.csv marca como ok: con el permiso drive.file un cliente OAuth nuevo no ve lo que subió el
+anterior, y sin la bitácora se volvería a subir todo al cambiar de cliente.
 Bitácora: salida/archivo/<k>.csv con número, bytes, sha256 y estado (el sha256 permite comprobar después
 que la copia corresponde al documento que Pemex publicó en esa fecha).
 """
@@ -24,13 +26,17 @@ def main():
     filas = [f for i, f in enumerate(csv.DictReader(open(lote, encoding="utf-8"))) if i % total == k]
     r = rclone("lsf", REMOTO, "--files-only")
     ya = set(r.stdout.split()) if r.returncode == 0 else set()   # la carpeta aún no existe: nada archivado
+    bit_repo = Path("bitacora") / f"archivo_{Path(lote).stem}.csv"
+    ok_repo = set()
+    if bit_repo.exists():
+        ok_repo = {r["numeroContrato"] for r in csv.DictReader(open(bit_repo, encoding="utf-8")) if r["estado"] == "ok"}
     out = Path("salida/archivo"); out.mkdir(parents=True, exist_ok=True)
     bit = open(out / f"{k}.csv", "w", newline="", encoding="utf-8"); w = csv.writer(bit)
     hechos = errores = saltados = 0
     for f in filas:
         ext = ".zip" if f["hipervContrato"].lower().endswith(".zip") else ".pdf"
         nombre = f"{f['numeroContrato']}{ext}"
-        if nombre in ya: saltados += 1; continue
+        if nombre in ya or f["numeroContrato"] in ok_repo: saltados += 1; continue
         t0 = time.time()
         with tempfile.TemporaryDirectory() as tmp:
             pdf = Path(tmp) / nombre
