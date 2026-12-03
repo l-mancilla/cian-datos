@@ -209,13 +209,16 @@ def ligar(proyectos):
         # 2) campos nombrados en el nombre o la descripción: nombres completos, del más largo al más corto,
         #    tachando lo ya usado ("Sitio Grande" no deja suelto "Grande")
         original = p["nombre"] + " · " + p["descripcion"]
-        texto = sin_acentos(original).upper().replace("-", " ")
+        # misma longitud que el original, carácter por carácter, para que las posiciones coincidan ("Ø" no desaparece)
+        texto = "".join(d if len(d := sin_acentos(c).upper()) == 1 else " " for c in original).replace("-", " ")
         for k in ORDEN:
             nombre = CAMPOS[k]
             patron = r"(?<![A-Z0-9])" + r"[ ]+".join(map(re.escape, sin_acentos(nombre).upper().replace("-", " ").split())) + r"(?![A-Z0-9])"
             for m in re.finditer(patron, texto):
                 antes = texto[max(0, m.start() - 30): m.start()]
                 if re.search(r"MUNICIPIOS? DE( [A-Z]+)*,? *$|ESTADOS? DE( [A-Z]+)*,? *$", antes): continue
+                if original[m.start()].islower(): continue        # "petrolero" no es el campo Petrolero
+                if re.match(r"-[A-ZÁÉÍÓÚÑ]{1,2}\d?(?![a-záéíóúñ])", original[m.end():]): continue   # Yaxché-C, Tsimin-A: plataforma
                 agrega("", nombre, "campo_en_texto", re.sub(r"\s+", " ", original[max(0, m.start() - 40): m.end() + 40]))
                 texto = texto[:m.start()] + "#" * (m.end() - m.start()) + texto[m.end():]
     return ligas
@@ -268,9 +271,9 @@ def main():
     for clave, p in sorted(proyectos.items()):
         d = (p["nombre"] + " " + p["descripcion"]).lower()
         if n_campos[clave] or any(l["clave"] == clave for l in ligas): motivo = ""
-        elif prog.get(clave, "").startswith(("K-027", "K-028", "K-030")) or re.search(r"adquisici|equipos? de perforaci|mantenimiento de", d): motivo = "equipo, mantenimiento o estudios"
+        elif prog.get(clave, "").startswith(("K-027", "K-028", "K-030")) or re.match(r"(proyecto de )?adquisici|programa de mantenimiento|pre ?inversi", p["nombre"].lower()): motivo = "equipo, mantenimiento o estudios"
         elif "área contractual" in d or "area contractual" in d: motivo = "área contractual (contrato de exploración y extracción)"
-        elif re.search(r"explorat|incorporaci[oó]n de reservas|fase ii", d): motivo = "exploración por área, sin campos nombrados"
+        elif re.search(r"explorat|incorporaci[oó]n de reservas", d): motivo = "exploración por área, sin campos nombrados"
         else: motivo = "la descripción no nombra campos"
         cat.append({"clave": clave, "nombre": p["nombre"], "descripcion": p["descripcion"], "campos_ligados": n_campos[clave], "motivo_sin_liga": motivo})
     escribir("inversion_proyectos.csv", cat)

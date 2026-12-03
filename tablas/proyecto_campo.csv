@@ -1,111 +1,110 @@
 clave,proyecto,asignacion,campo,metodo,evidencia
-001 02 001,Proyecto Aceite Terciario del Golfo,,AGUA NACIDA,campo_en_texto,"man-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
-001 02 001,Proyecto Aceite Terciario del Golfo,,COAPECHACA,campo_en_texto,"ocho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero"
-001 02 001,Proyecto Aceite Terciario del Golfo,,CORRALILLO,campo_en_texto,"edad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila"
-001 02 001,Proyecto Aceite Terciario del Golfo,,Tenexcuila,campo_en_texto,"n-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y"
-001 02 001,Proyecto Aceite Terciario del Golfo,,AMATITLAN,campo_en_texto,", Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-M"
-001 02 001,Proyecto Aceite Terciario del Golfo,,MIAHUAPAN,campo_en_texto,"lán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
-001 02 001,Proyecto Aceite Terciario del Golfo,,MIQUETLA,campo_en_texto,"a, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
-001 02 001,Proyecto Aceite Terciario del Golfo,,FURBERO,campo_en_texto,"oapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Naci"
-001 02 001,Proyecto Aceite Terciario del Golfo,,COYOTES,campo_en_texto,"ado. Se divide en ocho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo"
-001 02 001,Proyecto Aceite Terciario del Golfo,,SOLEDAD,campo_en_texto,"as asociado. Se divide en ocho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Co"
-001 02 001,Proyecto Aceite Terciario del Golfo,,HUMAPA,campo_en_texto,"Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
-001 02 001,Proyecto Aceite Terciario del Golfo,,TAJIN,campo_en_texto,"s: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio"
-001 02 001,Proyecto Aceite Terciario del Golfo,,COYOL,campo_en_texto,"Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
-001 02 001,Proyecto Aceite Terciario del Golfo,,Sitio,campo_en_texto,", Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coy"
+001 02 001,Proyecto Aceite Terciario del Golfo,,AGUA NACIDA,campo_en_texto,"an-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,COAPECHACA,campo_en_texto,"cho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero,"
+001 02 001,Proyecto Aceite Terciario del Golfo,,CORRALILLO,campo_en_texto,"dad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila,"
+001 02 001,Proyecto Aceite Terciario del Golfo,,Tenexcuila,campo_en_texto,"-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y "
+001 02 001,Proyecto Aceite Terciario del Golfo,,AMATITLAN,campo_en_texto," Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Mi"
+001 02 001,Proyecto Aceite Terciario del Golfo,,MIAHUAPAN,campo_en_texto,"án-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,MIQUETLA,campo_en_texto,", Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,FURBERO,campo_en_texto,"apechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacid"
+001 02 001,Proyecto Aceite Terciario del Golfo,,COYOTES,campo_en_texto,"do. Se divide en ocho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo,"
+001 02 001,Proyecto Aceite Terciario del Golfo,,SOLEDAD,campo_en_texto,"s asociado. Se divide en ocho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Cor"
+001 02 001,Proyecto Aceite Terciario del Golfo,,HUMAPA,campo_en_texto,"enexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,TAJIN,campo_en_texto,": Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-"
+001 02 001,Proyecto Aceite Terciario del Golfo,,COYOL,campo_en_texto,"itio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,Sitio,campo_en_texto," Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyo"
 018 01 016,Integral Jujo-Tecominoacán,,JUJO-TECOMINOACAN,campo_en_texto,Integral Jujo-Tecominoacán · Se localiza en los municipios de Card
-018 01 016,Integral Jujo-Tecominoacán,,JACINTO,campo_en_texto," etapa de explotación Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
-018 01 016,Integral Jujo-Tecominoacán,,Paredón,campo_en_texto," explotación Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
-018 01 016,Integral Jujo-Tecominoacán,,Tepeyil,campo_en_texto,"ión Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
-018 01 016,Integral Jujo-Tecominoacán,,Fénix,campo_en_texto,"ecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
+018 01 016,Integral Jujo-Tecominoacán,,JACINTO,campo_en_texto,"etapa de explotación Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
+018 01 016,Integral Jujo-Tecominoacán,,Paredón,campo_en_texto,"explotación Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
+018 01 016,Integral Jujo-Tecominoacán,,Tepeyil,campo_en_texto,"ón Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
+018 01 016,Integral Jujo-Tecominoacán,,Fénix,campo_en_texto,"cominoacan, Jacinto, Paredón, Tepeyil y Fénix."
 0218T4L0039,Proyecto Tamaulipas Constituciones,,TAMAULIPAS CONSTITUCIONES,campo_en_texto,Proyecto Tamaulipas Constituciones · Se localiza en los estados de Tamauli
-0218T4L0039,Proyecto Tamaulipas Constituciones,,ALTAMIRA,campo_en_texto,"En 2012 se licitaron los bloques Pánuco, Altamira y Ébano para ejecutarlos a través de C"
-0218T4L0039,Proyecto Tamaulipas Constituciones,,PANUCO,campo_en_texto,"tentes. En 2012 se licitaron los bloques Pánuco, Altamira y Ébano para ejecutarlos a t"
-0218T4L0039,Proyecto Tamaulipas Constituciones,,EBANO,campo_en_texto,"licitaron los bloques Pánuco, Altamira y Ébano para ejecutarlos a través de CIEP."
-039 98 039,Integral Ku-Maloob-Zaap,,AYATSIL,campo_en_texto,"los campos Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mantenimiento "
+0218T4L0039,Proyecto Tamaulipas Constituciones,,ALTAMIRA,campo_en_texto,"n 2012 se licitaron los bloques Pánuco, Altamira y Ébano para ejecutarlos a través de CI"
+0218T4L0039,Proyecto Tamaulipas Constituciones,,PANUCO,campo_en_texto,"entes. En 2012 se licitaron los bloques Pánuco, Altamira y Ébano para ejecutarlos a tr"
+0218T4L0039,Proyecto Tamaulipas Constituciones,,EBANO,campo_en_texto,"icitaron los bloques Pánuco, Altamira y Ébano para ejecutarlos a través de CIEP."
+039 98 039,Integral Ku-Maloob-Zaap,,AYATSIL,campo_en_texto,"os campos Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mantenimiento d"
 039 98 039,Integral Ku-Maloob-Zaap,,MALOOB,campo_en_texto,Integral Ku-Maloob-Zaap · Se ubica frente a los estados de
-039 98 039,Integral Ku-Maloob-Zaap,,BACAB,campo_en_texto,"co. Incluye los campos Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla "
-039 98 039,Integral Ku-Maloob-Zaap,,TEKEL,campo_en_texto,"s Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mantenimiento de pres"
+039 98 039,Integral Ku-Maloob-Zaap,,BACAB,campo_en_texto,"o. Incluye los campos Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla m"
+039 98 039,Integral Ku-Maloob-Zaap,,TEKEL,campo_en_texto," Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mantenimiento de presi"
 039 98 039,Integral Ku-Maloob-Zaap,,ZAAP,campo_en_texto,Integral Ku-Maloob-Zaap · Se ubica frente a los estados de Camp
-039 98 039,Integral Ku-Maloob-Zaap,,LUM,campo_en_texto,"luye los campos Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mante"
-039 98 039,Integral Ku-Maloob-Zaap,,Pit,campo_en_texto,"loob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mantenimiento de presión, d"
+039 98 039,Integral Ku-Maloob-Zaap,,LUM,campo_en_texto,"uye los campos Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla manten"
+039 98 039,Integral Ku-Maloob-Zaap,,Pit,campo_en_texto,"oob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mantenimiento de presión, de"
 039 98 039,Integral Ku-Maloob-Zaap,,KU,campo_en_texto,Integral Ku-Maloob-Zaap · Se ubica frente a los est
-069 98 069,Integral Complejo Antonio J. Bermudez,,CUNDUACAN,campo_en_texto,"nio J. Bermudez · Lo integran los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y"
-069 98 069,Integral Complejo Antonio J. Bermudez,,OXIACAQUE,campo_en_texto,"Lo integran los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estra"
-069 98 069,Integral Complejo Antonio J. Bermudez,,PLATANAL,campo_en_texto," los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrategia incl"
-069 98 069,Integral Complejo Antonio J. Bermudez,,SAMARIA,campo_en_texto,"s Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrategia incluye recup"
-069 98 069,Integral Complejo Antonio J. Bermudez,,Carrizo,campo_en_texto,"n, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrategia incluye recuperación se"
-069 98 069,Integral Complejo Antonio J. Bermudez,,IRIDE,campo_en_texto,"udez · Lo integran los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carriz"
+069 98 069,Integral Complejo Antonio J. Bermudez,,CUNDUACAN,campo_en_texto,"io J. Bermudez · Lo integran los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y "
+069 98 069,Integral Complejo Antonio J. Bermudez,,OXIACAQUE,campo_en_texto,"o integran los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrat"
+069 98 069,Integral Complejo Antonio J. Bermudez,,PLATANAL,campo_en_texto,"los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrategia inclu"
+069 98 069,Integral Complejo Antonio J. Bermudez,,SAMARIA,campo_en_texto," Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrategia incluye recupe"
+069 98 069,Integral Complejo Antonio J. Bermudez,,Carrizo,campo_en_texto,", Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrategia incluye recuperación sec"
+069 98 069,Integral Complejo Antonio J. Bermudez,,IRIDE,campo_en_texto,"dez · Lo integran los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo"
 0718TZZ0001,Integral Lakach,,Lakach,campo_en_texto,Integral Lakach · Proyecto marino en aguas profundas. L
-093 98 093,Integral Poza Rica,,TRES HERMANOS,campo_en_texto," de los campos integrados en tres áreas (Tres Hermanos, Poza Rica y Faja de Oro Terrestre), a"
+093 98 093,Integral Poza Rica,,TRES HERMANOS,campo_en_texto,"de los campos integrados en tres áreas (Tres Hermanos, Poza Rica y Faja de Oro Terrestre), as"
 093 98 093,Integral Poza Rica,,POZA RICA,campo_en_texto,Integral Poza Rica · Se localiza al Norte del Estado de Ve
-094 01 092,Integral Arenque,,Mejillón,campo_en_texto,"e, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla la perforación y terminació"
+094 01 092,Integral Arenque,,Mejillón,campo_en_texto,", Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla la perforación y terminación"
 094 01 092,Integral Arenque,,ARENQUE,campo_en_texto,"Integral Arenque · Los campos incluidos son: Arenque, Lo"
-094 01 092,Integral Arenque,,Marsopa,campo_en_texto,"on: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla la perforación y"
-094 01 092,Integral Arenque,,Lobina,campo_en_texto,"que · Los campos incluidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejilló"
-094 01 092,Integral Arenque,,Bagre,campo_en_texto,"os incluidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla "
-094 01 092,Integral Arenque,,Carpa,campo_en_texto,"uidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla la perf"
-094 01 092,Integral Arenque,,Atún,campo_en_texto,"s campos incluidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Con"
+094 01 092,Integral Arenque,,Marsopa,campo_en_texto,"n: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla la perforación y "
+094 01 092,Integral Arenque,,Lobina,campo_en_texto,"ue · Los campos incluidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón"
+094 01 092,Integral Arenque,,Bagre,campo_en_texto,"s incluidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla l"
+094 01 092,Integral Arenque,,Carpa,campo_en_texto,"idos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla la perfo"
+094 01 092,Integral Arenque,,Atún,campo_en_texto," campos incluidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Cont"
 095 01 093,Integral Ayin-Alux,,Alux,campo_en_texto,Integral Ayin-Alux · El Proyecto de Explotación Ayin-Alux 
 095 01 093,Integral Ayin-Alux,,Ayín,campo_en_texto,Integral Ayin-Alux · El Proyecto de Explotación Ayin-
-098 01 096,Integral Cactus Sitio-Grande,,ARROYO ZANAPA,campo_en_texto,"n y mantenimiento de pozos en los campos Arroyo Zanapa, Cactus, Cacho López, Juspí, Níspero, "
+098 01 096,Integral Cactus Sitio-Grande,,ARROYO ZANAPA,campo_en_texto," y mantenimiento de pozos en los campos Arroyo Zanapa, Cactus, Cacho López, Juspí, Níspero, R"
 098 01 096,Integral Cactus Sitio-Grande,,SITIO GRANDE,campo_en_texto,Integral Cactus Sitio-Grande · Está integrado por los proyectos Cact
-098 01 096,Integral Cactus Sitio-Grande,,Cacho López,campo_en_texto,"zos en los campos Arroyo Zanapa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Gra"
-098 01 096,Integral Cactus Sitio-Grande,,RIO NUEVO,campo_en_texto,"pa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Grande; así como optimizar las"
-098 01 096,Integral Cactus Sitio-Grande,,NISPERO,campo_en_texto,"royo Zanapa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Grande; así como op"
-098 01 096,Integral Cactus Sitio-Grande,,CARMITO,campo_en_texto,"o por los proyectos Cactus-Sitio Grande, Carmito-Artesa y San Manuel. Incluye actividad"
-098 01 096,Integral Cactus Sitio-Grande,,ARTESA,campo_en_texto,"s proyectos Cactus-Sitio Grande, Carmito-Artesa y San Manuel. Incluye actividades de p"
+098 01 096,Integral Cactus Sitio-Grande,,Cacho López,campo_en_texto,"os en los campos Arroyo Zanapa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Gran"
+098 01 096,Integral Cactus Sitio-Grande,,RIO NUEVO,campo_en_texto,"a, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Grande; así como optimizar las "
+098 01 096,Integral Cactus Sitio-Grande,,NISPERO,campo_en_texto,"oyo Zanapa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Grande; así como opt"
+098 01 096,Integral Cactus Sitio-Grande,,CARMITO,campo_en_texto," por los proyectos Cactus-Sitio Grande, Carmito-Artesa y San Manuel. Incluye actividade"
+098 01 096,Integral Cactus Sitio-Grande,,ARTESA,campo_en_texto," proyectos Cactus-Sitio Grande, Carmito-Artesa y San Manuel. Incluye actividades de pe"
 098 01 096,Integral Cactus Sitio-Grande,,CACTUS,campo_en_texto,Integral Cactus Sitio-Grande · Está integrado por los p
-098 01 096,Integral Cactus Sitio-Grande,,JUSPI,campo_en_texto,"mpos Arroyo Zanapa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Grande; as"
-101 01 099,Integral Chuc,,ABKATUN,campo_en_texto,"Integral Chuc · Lo integran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut"
-101 01 099,Integral Chuc,,POKOCH,campo_en_texto,", Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye explotación y "
-101 01 099,Integral Chuc,,CHUHUK,campo_en_texto," Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wa"
-101 01 099,Integral Chuc,,Kanaab,campo_en_texto,"ran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etk"
-101 01 099,Integral Chuc,,BATAB,campo_en_texto,"campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kui"
-101 01 099,Integral Chuc,,ETKAL,campo_en_texto,"anaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. In"
-101 01 099,Integral Chuc,,HOMOL,campo_en_texto,", Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoc"
-101 01 099,Integral Chuc,,Tumut,campo_en_texto,"Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel"
-101 01 099,Integral Chuc,,Wayil,campo_en_texto,"uhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye explotación y mantenimiento d"
-101 01 099,Integral Chuc,,CAAN,campo_en_texto," integran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chu"
+098 01 096,Integral Cactus Sitio-Grande,,JUSPI,campo_en_texto,"pos Arroyo Zanapa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Grande; así"
+101 01 099,Integral Chuc,,ABKATUN,campo_en_texto,"Integral Chuc · Lo integran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut,"
+101 01 099,Integral Chuc,,POKOCH,campo_en_texto," Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye explotación y m"
+101 01 099,Integral Chuc,,CHUHUK,campo_en_texto,"Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Way"
+101 01 099,Integral Chuc,,Kanaab,campo_en_texto,"an los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etka"
+101 01 099,Integral Chuc,,BATAB,campo_en_texto,"ampos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil"
+101 01 099,Integral Chuc,,ETKAL,campo_en_texto,"naab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Inc"
+101 01 099,Integral Chuc,,HOMOL,campo_en_texto," Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch"
+101 01 099,Integral Chuc,,Tumut,campo_en_texto,"bkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel,"
+101 01 099,Integral Chuc,,Wayil,campo_en_texto,"huk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye explotación y mantenimiento de"
+101 01 099,Integral Chuc,,CAAN,campo_en_texto,"integran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuh"
 101 01 099,Integral Chuc,,CHUC,campo_en_texto,"Integral Chuc · Lo integran los campos Abkatún, Chuc,"
-101 01 099,Integral Chuc,,KUIL,campo_en_texto,"Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye "
-101 01 099,Integral Chuc,,ONEL,campo_en_texto," Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye explot"
-101 01 099,Integral Chuc,,CHE,campo_en_texto," Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uc"
-101 01 099,Integral Chuc,,POL,campo_en_texto," · Lo integran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Ch"
+101 01 099,Integral Chuc,,KUIL,campo_en_texto,"atab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye e"
+101 01 099,Integral Chuc,,ONEL,campo_en_texto,"Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye explota"
+101 01 099,Integral Chuc,,CHE,campo_en_texto,"Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uch"
+101 01 099,Integral Chuc,,POL,campo_en_texto,"· Lo integran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che"
 109 01 107,Integral Yaxche,,YAXCHE,campo_en_texto,Integral Yaxche · Se localiza a 20 kilómetros al Noroes
-109 01 107,Integral Yaxche,,XANAB,campo_en_texto,". Está integrado por los campos Yaxche y Xanab, requiere de inversiones adicionales p"
-1218T4L0001,Adquisición de 2 Equipos Modulares de Perforación,,AYATSIL,campo_en_texto,para cubrir requerimientos en los campos Ayatsil-Tekel.
-1218T4L0001,Adquisición de 2 Equipos Modulares de Perforación,,TEKEL,campo_en_texto,rir requerimientos en los campos Ayatsil-Tekel.
+109 01 107,Integral Yaxche,,XANAB,campo_en_texto," Está integrado por los campos Yaxche y Xanab, requiere de inversiones adicionales pa"
+1218T4L0001,Adquisición de 2 Equipos Modulares de Perforación,,AYATSIL,campo_en_texto,ara cubrir requerimientos en los campos Ayatsil-Tekel.
+1218T4L0001,Adquisición de 2 Equipos Modulares de Perforación,,TEKEL,campo_en_texto,ir requerimientos en los campos Ayatsil-Tekel.
 1218T4L0017,Proyecto Tsimin Xux,,TSIMIN,campo_en_texto,Proyecto Tsimin Xux · Contribuir con el cumplimiento de
 1218T4L0017,Proyecto Tsimin Xux,,XUX,campo_en_texto,Proyecto Tsimin Xux · Contribuir con el cumplimiento de la 
-1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,CINCO PRESIDENTES,campo_en_texto,": de los principales Ogarrio, San Ramón, Cinco Presidentes, Rodador, Blasillo, Magallanes, Rabasa"
-1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,LOS SOLDADOS,campo_en_texto,"Blasillo, Magallanes, Rabasa, Guaricho y los Soldados. Los hidrocarburos que se producen son"
-1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,SAN RAMON,campo_en_texto,"n 44 campos: de los principales Ogarrio, San Ramón, Cinco Presidentes, Rodador, Blasillo,"
-1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,BLASILLO,campo_en_texto,", San Ramón, Cinco Presidentes, Rodador, Blasillo, Magallanes, Rabasa, Guaricho y los So"
-1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,GUARICHO,campo_en_texto,", Rodador, Blasillo, Magallanes, Rabasa, Guaricho y los Soldados. Los hidrocarburos que "
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,CINCO PRESIDENTES,campo_en_texto," de los principales Ogarrio, San Ramón, Cinco Presidentes, Rodador, Blasillo, Magallanes, Rabasa,"
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,SAN RAMON,campo_en_texto," 44 campos: de los principales Ogarrio, San Ramón, Cinco Presidentes, Rodador, Blasillo, "
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,BLASILLO,campo_en_texto," San Ramón, Cinco Presidentes, Rodador, Blasillo, Magallanes, Rabasa, Guaricho y los Sol"
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,GUARICHO,campo_en_texto," Rodador, Blasillo, Magallanes, Rabasa, Guaricho y los Soldados. Los hidrocarburos que s"
 1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,OGARRIO,campo_en_texto,Proyecto Ogarrio - Sánchez Magallanes · Lo integran 44 c
-1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,RODADOR,campo_en_texto,"s Ogarrio, San Ramón, Cinco Presidentes, Rodador, Blasillo, Magallanes, Rabasa, Guarich"
-1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,RABASA,campo_en_texto,"sidentes, Rodador, Blasillo, Magallanes, Rabasa, Guaricho y los Soldados. Los hidrocar"
-1218T4L0021,Proyecto Crudo Ligero Marino,,ICHALKIL,campo_en_texto," Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
-1218T4L0021,Proyecto Crudo Ligero Marino,,SINAN,campo_en_texto,"a desarrollo y explotación de 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Miso"
-1218T4L0021,Proyecto Crudo Ligero Marino,,Citam,campo_en_texto,"campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax"
-1218T4L0021,Proyecto Crudo Ligero Marino,,Mison,campo_en_texto," Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
-1218T4L0021,Proyecto Crudo Ligero Marino,,UECH,campo_en_texto,", Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
-1218T4L0021,Proyecto Crudo Ligero Marino,,KAB,campo_en_texto,"ión de 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och"
-1218T4L0021,Proyecto Crudo Ligero Marino,,KAX,campo_en_texto,"Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
-1218T4L0021,Proyecto Crudo Ligero Marino,,MAY,campo_en_texto,"rollo y explotación de 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Na"
-1218T4L0021,Proyecto Crudo Ligero Marino,,OCH,campo_en_texto,", Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
-1218T4L0021,Proyecto Crudo Ligero Marino,,YUM,campo_en_texto,"e 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uec"
-1218T4L0022,Proyecto Integral Cuenca de Macuspana,,JOSE COLOMO,campo_en_texto,"ceite ligero, siendo los más importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán."
-1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Hormiguero,campo_en_texto," importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su mayoría son campos e"
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,RODADOR,campo_en_texto," Ogarrio, San Ramón, Cinco Presidentes, Rodador, Blasillo, Magallanes, Rabasa, Guaricho"
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,RABASA,campo_en_texto,"identes, Rodador, Blasillo, Magallanes, Rabasa, Guaricho y los Soldados. Los hidrocarb"
+1218T4L0021,Proyecto Crudo Ligero Marino,,ICHALKIL,campo_en_texto,"Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,SINAN,campo_en_texto," desarrollo y explotación de 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison"
+1218T4L0021,Proyecto Crudo Ligero Marino,,Citam,campo_en_texto,"ampos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,Mison,campo_en_texto,"Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,UECH,campo_en_texto," Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,KAB,campo_en_texto,"ón de 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och,"
+1218T4L0021,Proyecto Crudo Ligero Marino,,KAX,campo_en_texto,"itam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,MAY,campo_en_texto,"ollo y explotación de 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal"
+1218T4L0021,Proyecto Crudo Ligero Marino,,OCH,campo_en_texto," Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,YUM,campo_en_texto," 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech"
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,JOSE COLOMO,campo_en_texto,"eite ligero, siendo los más importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. "
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Hormiguero,campo_en_texto,"importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su mayoría son campos en"
 1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Macuspana,campo_en_texto,"Proyecto Integral Cuenca de Macuspana · Campos de gas seco, gas asociado y ac"
-1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Tepetitán,campo_en_texto," José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su mayoría son campos en avanzado "
-1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Narváez,campo_en_texto,"o los más importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su mayoría "
-1218T4L0022,Proyecto Integral Cuenca de Macuspana,,COBO,campo_en_texto," siendo los más importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su"
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Tepetitán,campo_en_texto,"José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su mayoría son campos en avanzado e"
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Narváez,campo_en_texto," los más importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su mayoría s"
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,COBO,campo_en_texto,"siendo los más importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su "
 1218T4L0024,Proyecto Lankahuasa,,Lankahuasa,campo_en_texto,Proyecto Lankahuasa · Proyecto marino. Se localiza al norte
 1218T4L0026,Proyecto Ixtal-Manik,,IXTAL,campo_en_texto,Proyecto Ixtal-Manik · Está en la plataforma continent
 1218T4L0026,Proyecto Ixtal-Manik,,MANIK,campo_en_texto,Proyecto Ixtal-Manik · Está en la plataforma continental del
-1218T4L0027,Proyecto Costero Terrestre,,Ribereño,campo_en_texto,"oico, conformado por 2 campos: Costero y Ribereño."
+1218T4L0027,Proyecto Costero Terrestre,,Ribereño,campo_en_texto,"ico, conformado por 2 campos: Costero y Ribereño."
 1218T4L0027,Proyecto Costero Terrestre,,COSTERO,campo_en_texto,Proyecto Costero Terrestre · Se ubica en los municipios 
 51294,A-0338-M-Campo Tintal,A-0338-5M - Campo Tintal,TINTAL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
 51303,A-0282-M-Campo Puerto Ceiba,A-0282-4M - Campo Puerto Ceiba,PUERTO CEIBA,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
@@ -113,7 +112,6 @@ clave,proyecto,asignacion,campo,metodo,evidencia
 51316,A-0264-M-Campo Pareto,A-0264-4M - Campo Pareto,PARETO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
 51318,A-0356-M-Campo Tupilco,A-0356,TUPILCO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
 51321,A-0342 - Campo Tokal,A-0342-4M - Campo Tokal,TOKAL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
-52526,Uchukil Fase II,,Petrolero,campo_en_texto,lays establecidos y evaluar el potencial petrolero asociado a los plays Mesozoicos y Terc
 52717,CE Ek-Balam,,BALAM,campo_en_texto,CE Ek-Balam · Desarrollo y explotación de las reser
 52717,CE Ek-Balam,,EK,campo_en_texto,CE Ek-Balam · Desarrollo y explotación de las
 54090,A-0061 - Campo Caparroso-Pijije-Escuintle,A-0061,CAPARROSO-PIJIJE-ESCUINTLE,asignacion_en_nombre,campo en el nombre de la asignación
@@ -130,10 +128,6 @@ clave,proyecto,asignacion,campo,metodo,evidencia
 54400,CE Santuario-El Golpe,,SANTUARIO,campo_en_texto,CE Santuario-El Golpe · Continuar con la operación y
 54400,CE Santuario-El Golpe,,EL GOLPE,campo_en_texto,CE Santuario-El Golpe · Continuar con la operación y mantenim
 54585,CEE Misión,,MISION,campo_en_texto,CEE Misión · Continuar con la operación y mantenim
-54655,Holok Fase II,,Petrolero,campo_en_texto,"Holok Fase II · Evaluar el potencial petrolero de los plays Neógeno y Paleógeno, a tr"
-54780,Chalabil Fase II,,Petrolero,campo_en_texto,"Chalabil Fase II · Evaluar potencial petrolero de los plays Neógeno y Paleógeno, a tr"
-56954,Área Perdido Fase II,,Petrolero,campo_en_texto,o inferior Wilcox y evaluar el potencial petrolero en los plays hipotéticos Neógeno y Mes
-57010,Área Contractual 29 Cuencas del Sureste,,Talud,campo_en_texto,s en un sistema de canales y abanicos de talud y cuenca.
 57741,Campo Xikin,,XIKIN,campo_en_texto,Campo Xikin · Perforación y terminación 10 pozos de
 57870,CEE Ébano,,EBANO,campo_en_texto,CEE Ébano · Asociarse para acelerar el desarrollo
 58187,Campo Esah,,ESAH,campo_en_texto,Campo Esah · Realizar la recuperación del pozo exp
@@ -142,29 +136,16 @@ clave,proyecto,asignacion,campo,metodo,evidencia
 61550,Campo Cahua,,Cahua,campo_en_texto,Campo Cahua · Perforación y terminación de 3 pozos 
 61607,Campo Ixachi,,IXACHI,campo_en_texto,Campo Ixachi · Continuar explotando tres pozos explo
 61699,Campo Uchbal,,UCHBAL,campo_en_texto,Campo Uchbal · Perforación y terminación de cinco po
-61699,Campo Uchbal,,XIKIN,campo_en_texto,e la estructura ligera marina denominada Xikín-B perteneciente al Campo Xikín.
-61766,Campo Mulach,,YAXCHE,campo_en_texto,"cto de bombeo neumático de 8""""Ø x 10 km de Yaxché-C a Mulach-A."
+61699,Campo Uchbal,,XIKIN,campo_en_texto,nominada Xikín-B perteneciente al Campo Xikín.
 61766,Campo Mulach,,MULACH,campo_en_texto,Campo Mulach · Perforar y terminar 6 pozos de desarr
-61766,Campo Mulach,,XANAB,campo_en_texto," un oleogasoducto de 20""""Ø x 4.5 km hacia Xanab-D y construir e instalar un gasoducto"
 61767,Campo Manik NW,,MANIK NW,campo_en_texto,Campo Manik NW · Perforar y terminar 3 pozos de desarr
-61767,Campo Manik NW,,MANIK,campo_en_texto, pozos de desarrollo desde la Plataforma Manik-A.
 61835,Campo Cibix,,CIBIX,campo_en_texto,"Campo Cibix · Operar el pozo descubridor Cibix-1, p"
 61837,Campo Octli,,OCTLI,campo_en_texto,Campo Octli · Perforación y terminación de 5 pozos 
-61837,Campo Octli,,Cahua,campo_en_texto,"eogasoducto de 16"" Ø x 17 km de Octli-A a Cahua-A."
-61839,Campo Hok,,KOBAN,campo_en_texto,"oleogasoducto de 12""Øx 10 Km hacia la ELM Koban-A."
 61839,Campo Hok,,Hok,campo_en_texto,Campo Hok · Perforar y terminar cuatro pozos de d
 61840,Campo Teekit Profundo,,TEEKIT PROFUNDO,campo_en_texto,Campo Teekit Profundo · Perforar y terminar 4 pozos de desarr
-61840,Campo Teekit Profundo,,YAXCHE,campo_en_texto,"ar un gasoducto para BN de 8"" Ø x 23 km de Yaxché-C hacia Teekit-A."
-61840,Campo Teekit Profundo,,Teekit,campo_en_texto,"e instalar una Estructura Ligera Marina, Teekit-A; construir e instalar un oleogasoduc"
-61840,Campo Teekit Profundo,,XIKIN,campo_en_texto,"ucto de 12"" Ø x 26.2 km de Teekit-A hacia Xikín-B y construir e instalar un gasoducto"
 62123,Campo Tlacame,,TLACAME,campo_en_texto,Campo Tlacame · Perforar y terminar 5 pozos de desarr
-62123,Campo Tlacame,,MULACH,campo_en_texto,"gas de bombeo neumático de 8"" x 12 km de Mulach-A a Tlacame-A."
-62123,Campo Tlacame,,XANAB,campo_en_texto," un oleogasoducto de 20"" x 12.4 km hacia Xanab-C, construir e instalar un gasoducto p"
-62130,Campo Tetl,,TLACAME,campo_en_texto,"gasoducto de 20"" x 22 Km de Tetl-A hacia Tlacame-A y construir e instalar un gasoducto "
 62130,Campo Tetl,,TETL,campo_en_texto,Campo Tetl · Perforar y terminar tres pozos de des
-62135,Campo Koban,,TSIMIN,campo_en_texto, de Koban-A hacia la plataforma existente Tsimin-A.
 62135,Campo Koban,,KOBAN,campo_en_texto,Campo Koban · Perforar y terminar 4 pozos de desarr
-62140,Campo Suuk,,XIKIN,campo_en_texto," un oleogasoducto de 20"""" x 7.9 km hacia Xikin-B."
 62140,Campo Suuk,,Suuk,campo_en_texto,Campo Suuk · Perforar y terminar 6 pozos de desarr
 62335,Proyecto Coyula,,COYULA,campo_en_texto,Proyecto Coyula · El alcance para el periodo 2019-2022 
 62568,A-0057-M - Campo Cactus,A-0057-4M - Campo Cactus,CACTUS,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
@@ -199,7 +180,7 @@ clave,proyecto,asignacion,campo,metodo,evidencia
 54094,A-0233-M - Campo Navegante,A-0233,Navegante,asignacion_en_nombre,campo en el nombre de la asignación
 58267,CEE Miquetla,,MIQUETLA,campo_en_texto,CEE Miquetla · Asociarse para acelerar el desarrollo
 65447,A-0096-M - Campo Cobra,A-0096-2M - Campo Cobra,Cobra,asignacion_en_nombre,campo en el nombre de la asignación
-65910,Campo Teca,,RABASA,campo_en_texto,"la adecuación de infraestructura en B.S. Rabasa para el proceso de separación, deshidr"
+65910,Campo Teca,,RABASA,campo_en_texto,"a adecuación de infraestructura en B.S. Rabasa para el proceso de separación, deshidra"
 65910,Campo Teca,,TECA,campo_en_texto,Campo Teca · Construir e instalar una plataforma E
 69823,Campo Pokche,,POKCHE,campo_en_texto,Campo Pokche · Explotación marina somera para la rec
 69897,Campo Kayab,,Kayab,campo_en_texto,Campo Kayab · Explotación marina somera para la rec
