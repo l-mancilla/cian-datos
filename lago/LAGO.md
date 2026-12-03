@@ -23,9 +23,9 @@ Generado con `scripts/construir_lago.py` desde `tablas/` y `catalogos/sener/`. N
 | `inversion/proyecto_campo.parquet` | 238 | 13 | Liga proyecto → título → campo, con método y evidencia. |
 | `inversion/pozo_estimada.parquet` | 4,641 | 162 | ESTIMACIÓN: pagado 2025 por proyecto repartido entre sus pozos según producción (ver tablas/INVERSION_POZO.md). |
 | `contratos/contratos.parquet` | 1,931 | 32 | Contratos vigentes de Pemex con liga al PDF público (sin RFC ni montos). |
-| `contratos/entidades.parquet` | 518 | 10 | Entidades (pozos, plataformas, campos…) mencionadas en los contratos. |
-| `contratos/contrato_entidad.parquet` | 525 | 24 | Menciones de cada entidad en cada contrato. |
-| `contratos/partidas.parquet` | 811 | 26 | Partidas de precios unitarios extraídas de los anexos. |
+| `contratos/entidades.parquet` | 3,384 | 43 | Entidades (pozos, plataformas, campos…) mencionadas en los contratos. |
+| `contratos/contrato_entidad.parquet` | 5,851 | 196 | Menciones de cada entidad en cada contrato. |
+| `contratos/partidas.parquet` | 189,320 | 3,524 | Partidas de precios unitarios extraídas de los anexos. |
 | `dim/campos.parquet` | 717 | 18 | Campos: id, nombre más frecuente y en qué fuentes aparecen. |
 | `dim/pozos.parquet` | 7,773 | 139 | Pozos con producción reportada: campo, títulos y meses con dato. |
 | `dim/titulos.parquet` | 447 | 19 | Títulos (asignaciones y contratos) con producción o en el catálogo de asignaciones de SENER. |
@@ -44,9 +44,9 @@ Generada con `scripts/extraer_coordenadas.py` (ver `tablas/COORDENADAS.md`). Geo
 
 ## Textos de contratos
 
-Generados con `scripts/construir_lago_textos.py`. 1,921 contratos, 527,428 páginas (37,218 con OCR, 15,999 pendientes).
+Generados con `scripts/construir_lago_textos.py`. 1,927 contratos, 533,665 páginas (55,448 con OCR, 2 pendientes).
 
-- **Páginas:** 19 partes `paginas-NNN.parquet` (208 MB) en el [release `lago-textos`](https://github.com/l-mancilla/cian-datos/releases/tag/lago-textos), no en git. Cada parte tiene contratos completos en orden de número.
+- **Páginas:** 19 partes `paginas-NNN.parquet` (215 MB) en el [release `lago-textos`](https://github.com/l-mancilla/cian-datos/releases/tag/lago-textos), no en git. Cada parte tiene contratos completos en orden de número.
 - **Índice:** `lago/textos/contratos.parquet` dice en qué parte está cada contrato; `lago/textos/_manifiesto.json` guarda el rango de contratos, filas y sha256 de cada parte.
 - **Consulta de un contrato:** buscar su `archivo` en el índice y leer solo esa parte.
 - **Búsqueda de texto:** recorrer todas las partes (`paginas-*.parquet`) tarda unos 2 s en local.

@@ -42,10 +42,10 @@ Generado con `scripts/extraer_coordenadas.py` desde `textos/`. Son coordenadas q
 | 424104805 | 29 | 29 | WGS84, WGS84 (contrato) | 14 | 24 | 5 | 5 |
 | 424104804 | 18 | 18 | WGS84, WGS84 (contrato) | 14 | 9 | 9 | 0 |
 | 424104803 | 16 | 16 | WGS84 | 14 | 16 | 0 | 6 |
-| 648812826 | 12 | 0 | WGS84 (supuesto) | — | 0 | 12 | 0 |
 | 658226801 | 12 | 0 | WGS84 (supuesto) | 14 | 0 | 8 | 0 |
-| 648812825 | 7 | 0 | WGS84 (supuesto) | — | 0 | 7 | 0 |
+| 648812826 | 12 | 0 | WGS84 (supuesto) | — | 0 | 12 | 0 |
 | 648812827 | 7 | 0 | WGS84 (supuesto) | — | 0 | 7 | 0 |
+| 648812825 | 7 | 0 | WGS84 (supuesto) | — | 0 | 7 | 0 |
 | 4600007529 | 4 | 0 | WGS84 (supuesto) | — | 0 | 4 | 0 |
 | 640852827 | 1 | 0 | WGS84 (supuesto) | — | 0 | 1 | 0 |
 | 655025800 | 1 | 0 | WGS84 (supuesto) | — | 0 | 1 | 0 |

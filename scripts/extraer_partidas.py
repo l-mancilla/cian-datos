@@ -2,7 +2,7 @@
 
 Uso: python scripts/extraer_partidas.py
 Entrada: textos/*.jsonl.gz (texto con columnas separadas por espacios, de la capa de texto o del OCR)
-Salida: tablas/partidas.csv
+Salida: tablas/partidas.csv.gz
 Regla: una línea es partida si tiene (1) clave de partida al inicio, (2) una descripción y
 (3) una columna de unidad reconocida; los números que siguen a la unidad se leen como
 cantidad, precio unitario e importe, según cuántos haya. Las líneas siguientes sin clave
@@ -53,7 +53,7 @@ for f in sorted(glob.glob("textos/*.jsonl.gz")):
 
 Path("tablas").mkdir(exist_ok=True)
 campos = ["contrato", "pagina", "metodo", "clave", "concepto", "unidad", "cantidad", "precio_unitario", "importe"]
-with open("tablas/partidas.csv", "w", newline="", encoding="utf-8") as fh:
+with gzip.open("tablas/partidas.csv.gz", "wt", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, campos); w.writeheader(); w.writerows(filas)
 from collections import Counter
 print("partidas:", len(filas)); print(Counter(r["contrato"] for r in filas).most_common())

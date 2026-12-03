@@ -111,7 +111,7 @@ TABLAS = {
     "contratos/partidas": (f"""
         select contrato, cast(pagina as INTEGER) pagina, metodo, clave, concepto, unidad, num(cantidad) cantidad,
                num(precio_unitario) precio_unitario, num(importe) importe
-        from {csv(f'{T}/partidas.csv')} order by contrato, pagina""",
+        from {csv(f'{T}/partidas.csv.gz')} order by contrato, pagina""",
         "Partidas de precios unitarios extraídas de los anexos."),
     # ── dimensiones (al final: se arman de lo anterior) ───────────────────────────
     "dim/campos": ("""

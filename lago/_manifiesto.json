@@ -189,9 +189,9 @@
   },
   "contratos/entidades": {
    "archivo": "lago/contratos/entidades.parquet",
-   "filas": 518,
-   "bytes": 9729,
-   "sha256": "c0d2d0a8d0af3e403fe81e27a3f146ccca7c8d22937a868c3bce7a470d9f9122",
+   "filas": 3384,
+   "bytes": 44505,
+   "sha256": "4f5330ecb77182339573da7d82a26b2432c160c730f834aabd92c43ce4ad3e20",
    "descripcion": "Entidades (pozos, plataformas, campos…) mencionadas en los contratos.",
    "columnas": {
     "entidad_id": "VARCHAR",
@@ -210,9 +210,9 @@
   },
   "contratos/contrato_entidad": {
    "archivo": "lago/contratos/contrato_entidad.parquet",
-   "filas": 525,
-   "bytes": 24551,
-   "sha256": "024b1371bba7f618a5613b6677010b95e7f933fcb16558dbf08be97567457a0d",
+   "filas": 5851,
+   "bytes": 201118,
+   "sha256": "a8a06198c765ce76becdd25019478598e3dc53e31fc866013024af15bcafbcff",
    "descripcion": "Menciones de cada entidad en cada contrato.",
    "columnas": {
     "contrato": "VARCHAR",
@@ -225,9 +225,9 @@
   },
   "contratos/partidas": {
    "archivo": "lago/contratos/partidas.parquet",
-   "filas": 811,
-   "bytes": 26990,
-   "sha256": "1d9e0af1e8aa1dc2e24f2169d67c0122409774a73d8af4f919a40a30445d5063",
+   "filas": 189320,
+   "bytes": 3608447,
+   "sha256": "f0f628efb5618904da68ba45398684e076572d6c9dad8e8cbd9eb3078780966b",
    "descripcion": "Partidas de precios unitarios extraídas de los anexos.",
    "columnas": {
     "contrato": "VARCHAR",
