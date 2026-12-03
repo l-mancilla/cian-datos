@@ -1,0 +1,258 @@
+clave,proyecto,asignacion,campo,metodo,evidencia
+001 02 001,Proyecto Aceite Terciario del Golfo,,AGUA NACIDA,campo_en_texto,"man-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,COAPECHACA,campo_en_texto,"ocho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero"
+001 02 001,Proyecto Aceite Terciario del Golfo,,CORRALILLO,campo_en_texto,"edad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila"
+001 02 001,Proyecto Aceite Terciario del Golfo,,Tenexcuila,campo_en_texto,"n-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y"
+001 02 001,Proyecto Aceite Terciario del Golfo,,AMATITLAN,campo_en_texto,", Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-M"
+001 02 001,Proyecto Aceite Terciario del Golfo,,MIAHUAPAN,campo_en_texto,"lán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,MIQUETLA,campo_en_texto,"a, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,FURBERO,campo_en_texto,"oapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Naci"
+001 02 001,Proyecto Aceite Terciario del Golfo,,COYOTES,campo_en_texto,"ado. Se divide en ocho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo"
+001 02 001,Proyecto Aceite Terciario del Golfo,,SOLEDAD,campo_en_texto,"as asociado. Se divide en ocho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Co"
+001 02 001,Proyecto Aceite Terciario del Golfo,,HUMAPA,campo_en_texto,"Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,TAJIN,campo_en_texto,"s: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio"
+001 02 001,Proyecto Aceite Terciario del Golfo,,COYOL,campo_en_texto,"Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan."
+001 02 001,Proyecto Aceite Terciario del Golfo,,Sitio,campo_en_texto,", Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coy"
+018 01 016,Integral Jujo-Tecominoacán,,JUJO-TECOMINOACAN,campo_en_texto,Integral Jujo-Tecominoacán · Se localiza en los municipios de Card
+018 01 016,Integral Jujo-Tecominoacán,,JACINTO,campo_en_texto," etapa de explotación Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
+018 01 016,Integral Jujo-Tecominoacán,,Paredón,campo_en_texto," explotación Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
+018 01 016,Integral Jujo-Tecominoacán,,Tepeyil,campo_en_texto,"ión Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
+018 01 016,Integral Jujo-Tecominoacán,,Fénix,campo_en_texto,"ecominoacan, Jacinto, Paredón, Tepeyil y Fénix."
+0218T4L0039,Proyecto Tamaulipas Constituciones,,TAMAULIPAS CONSTITUCIONES,campo_en_texto,Proyecto Tamaulipas Constituciones · Se localiza en los estados de Tamauli
+0218T4L0039,Proyecto Tamaulipas Constituciones,,ALTAMIRA,campo_en_texto,"En 2012 se licitaron los bloques Pánuco, Altamira y Ébano para ejecutarlos a través de C"
+0218T4L0039,Proyecto Tamaulipas Constituciones,,PANUCO,campo_en_texto,"tentes. En 2012 se licitaron los bloques Pánuco, Altamira y Ébano para ejecutarlos a t"
+0218T4L0039,Proyecto Tamaulipas Constituciones,,EBANO,campo_en_texto,"licitaron los bloques Pánuco, Altamira y Ébano para ejecutarlos a través de CIEP."
+039 98 039,Integral Ku-Maloob-Zaap,,AYATSIL,campo_en_texto,"los campos Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mantenimiento "
+039 98 039,Integral Ku-Maloob-Zaap,,MALOOB,campo_en_texto,Integral Ku-Maloob-Zaap · Se ubica frente a los estados de
+039 98 039,Integral Ku-Maloob-Zaap,,BACAB,campo_en_texto,"co. Incluye los campos Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla "
+039 98 039,Integral Ku-Maloob-Zaap,,TEKEL,campo_en_texto,"s Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mantenimiento de pres"
+039 98 039,Integral Ku-Maloob-Zaap,,ZAAP,campo_en_texto,Integral Ku-Maloob-Zaap · Se ubica frente a los estados de Camp
+039 98 039,Integral Ku-Maloob-Zaap,,LUM,campo_en_texto,"luye los campos Ku, Maloob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mante"
+039 98 039,Integral Ku-Maloob-Zaap,,Pit,campo_en_texto,"loob, Zaap, Bacab, Lum, Ayatsil, Tekel y Pit. Contempla mantenimiento de presión, d"
+039 98 039,Integral Ku-Maloob-Zaap,,KU,campo_en_texto,Integral Ku-Maloob-Zaap · Se ubica frente a los est
+069 98 069,Integral Complejo Antonio J. Bermudez,,CUNDUACAN,campo_en_texto,"nio J. Bermudez · Lo integran los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y"
+069 98 069,Integral Complejo Antonio J. Bermudez,,OXIACAQUE,campo_en_texto,"Lo integran los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estra"
+069 98 069,Integral Complejo Antonio J. Bermudez,,PLATANAL,campo_en_texto," los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrategia incl"
+069 98 069,Integral Complejo Antonio J. Bermudez,,SAMARIA,campo_en_texto,"s Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrategia incluye recup"
+069 98 069,Integral Complejo Antonio J. Bermudez,,Carrizo,campo_en_texto,"n, Íride, Oxiacaque, Platanal, Samaria y Carrizo. La estrategia incluye recuperación se"
+069 98 069,Integral Complejo Antonio J. Bermudez,,IRIDE,campo_en_texto,"udez · Lo integran los campos Cunduacán, Íride, Oxiacaque, Platanal, Samaria y Carriz"
+0718TZZ0001,Integral Lakach,,Lakach,campo_en_texto,Integral Lakach · Proyecto marino en aguas profundas. L
+093 98 093,Integral Poza Rica,,TRES HERMANOS,campo_en_texto," de los campos integrados en tres áreas (Tres Hermanos, Poza Rica y Faja de Oro Terrestre), a"
+093 98 093,Integral Poza Rica,,POZA RICA,campo_en_texto,Integral Poza Rica · Se localiza al Norte del Estado de Ve
+094 01 092,Integral Arenque,,Mejillón,campo_en_texto,"e, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla la perforación y terminació"
+094 01 092,Integral Arenque,,ARENQUE,campo_en_texto,"Integral Arenque · Los campos incluidos son: Arenque, Lo"
+094 01 092,Integral Arenque,,Marsopa,campo_en_texto,"on: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla la perforación y"
+094 01 092,Integral Arenque,,Lobina,campo_en_texto,"que · Los campos incluidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejilló"
+094 01 092,Integral Arenque,,Bagre,campo_en_texto,"os incluidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla "
+094 01 092,Integral Arenque,,Carpa,campo_en_texto,"uidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Contempla la perf"
+094 01 092,Integral Arenque,,Atún,campo_en_texto,"s campos incluidos son: Arenque, Lobina, Atún, Bagre, Carpa, Marsopa y Mejillón. Con"
+095 01 093,Integral Ayin-Alux,,Alux,campo_en_texto,Integral Ayin-Alux · El Proyecto de Explotación Ayin-Alux 
+095 01 093,Integral Ayin-Alux,,Ayín,campo_en_texto,Integral Ayin-Alux · El Proyecto de Explotación Ayin-
+098 01 096,Integral Cactus Sitio-Grande,,ARROYO ZANAPA,campo_en_texto,"n y mantenimiento de pozos en los campos Arroyo Zanapa, Cactus, Cacho López, Juspí, Níspero, "
+098 01 096,Integral Cactus Sitio-Grande,,SITIO GRANDE,campo_en_texto,Integral Cactus Sitio-Grande · Está integrado por los proyectos Cact
+098 01 096,Integral Cactus Sitio-Grande,,Cacho López,campo_en_texto,"zos en los campos Arroyo Zanapa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Gra"
+098 01 096,Integral Cactus Sitio-Grande,,RIO NUEVO,campo_en_texto,"pa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Grande; así como optimizar las"
+098 01 096,Integral Cactus Sitio-Grande,,NISPERO,campo_en_texto,"royo Zanapa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Grande; así como op"
+098 01 096,Integral Cactus Sitio-Grande,,CARMITO,campo_en_texto,"o por los proyectos Cactus-Sitio Grande, Carmito-Artesa y San Manuel. Incluye actividad"
+098 01 096,Integral Cactus Sitio-Grande,,ARTESA,campo_en_texto,"s proyectos Cactus-Sitio Grande, Carmito-Artesa y San Manuel. Incluye actividades de p"
+098 01 096,Integral Cactus Sitio-Grande,,CACTUS,campo_en_texto,Integral Cactus Sitio-Grande · Está integrado por los p
+098 01 096,Integral Cactus Sitio-Grande,,JUSPI,campo_en_texto,"mpos Arroyo Zanapa, Cactus, Cacho López, Juspí, Níspero, Río Nuevo y Sitio Grande; as"
+101 01 099,Integral Chuc,,ABKATUN,campo_en_texto,"Integral Chuc · Lo integran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut"
+101 01 099,Integral Chuc,,POKOCH,campo_en_texto,", Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye explotación y "
+101 01 099,Integral Chuc,,CHUHUK,campo_en_texto," Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wa"
+101 01 099,Integral Chuc,,Kanaab,campo_en_texto,"ran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etk"
+101 01 099,Integral Chuc,,BATAB,campo_en_texto,"campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kui"
+101 01 099,Integral Chuc,,ETKAL,campo_en_texto,"anaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. In"
+101 01 099,Integral Chuc,,HOMOL,campo_en_texto,", Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoc"
+101 01 099,Integral Chuc,,Tumut,campo_en_texto,"Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel"
+101 01 099,Integral Chuc,,Wayil,campo_en_texto,"uhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye explotación y mantenimiento d"
+101 01 099,Integral Chuc,,CAAN,campo_en_texto," integran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chu"
+101 01 099,Integral Chuc,,CHUC,campo_en_texto,"Integral Chuc · Lo integran los campos Abkatún, Chuc,"
+101 01 099,Integral Chuc,,KUIL,campo_en_texto,"Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye "
+101 01 099,Integral Chuc,,ONEL,campo_en_texto," Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uchak y Wayil. Incluye explot"
+101 01 099,Integral Chuc,,CHE,campo_en_texto," Pol, Caan, Kanaab, Batab, Tumut, Homol, Che, Chuhuk, Etkal, Kuil, Onel, Pokoch, Uc"
+101 01 099,Integral Chuc,,POL,campo_en_texto," · Lo integran los campos Abkatún, Chuc, Pol, Caan, Kanaab, Batab, Tumut, Homol, Ch"
+109 01 107,Integral Yaxche,,YAXCHE,campo_en_texto,Integral Yaxche · Se localiza a 20 kilómetros al Noroes
+109 01 107,Integral Yaxche,,XANAB,campo_en_texto,". Está integrado por los campos Yaxche y Xanab, requiere de inversiones adicionales p"
+1218T4L0001,Adquisición de 2 Equipos Modulares de Perforación,,AYATSIL,campo_en_texto,para cubrir requerimientos en los campos Ayatsil-Tekel.
+1218T4L0001,Adquisición de 2 Equipos Modulares de Perforación,,TEKEL,campo_en_texto,rir requerimientos en los campos Ayatsil-Tekel.
+1218T4L0017,Proyecto Tsimin Xux,,TSIMIN,campo_en_texto,Proyecto Tsimin Xux · Contribuir con el cumplimiento de
+1218T4L0017,Proyecto Tsimin Xux,,XUX,campo_en_texto,Proyecto Tsimin Xux · Contribuir con el cumplimiento de la 
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,CINCO PRESIDENTES,campo_en_texto,": de los principales Ogarrio, San Ramón, Cinco Presidentes, Rodador, Blasillo, Magallanes, Rabasa"
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,LOS SOLDADOS,campo_en_texto,"Blasillo, Magallanes, Rabasa, Guaricho y los Soldados. Los hidrocarburos que se producen son"
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,SAN RAMON,campo_en_texto,"n 44 campos: de los principales Ogarrio, San Ramón, Cinco Presidentes, Rodador, Blasillo,"
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,BLASILLO,campo_en_texto,", San Ramón, Cinco Presidentes, Rodador, Blasillo, Magallanes, Rabasa, Guaricho y los So"
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,GUARICHO,campo_en_texto,", Rodador, Blasillo, Magallanes, Rabasa, Guaricho y los Soldados. Los hidrocarburos que "
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,OGARRIO,campo_en_texto,Proyecto Ogarrio - Sánchez Magallanes · Lo integran 44 c
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,RODADOR,campo_en_texto,"s Ogarrio, San Ramón, Cinco Presidentes, Rodador, Blasillo, Magallanes, Rabasa, Guarich"
+1218T4L0018,Proyecto Ogarrio - Sánchez Magallanes,,RABASA,campo_en_texto,"sidentes, Rodador, Blasillo, Magallanes, Rabasa, Guaricho y los Soldados. Los hidrocar"
+1218T4L0021,Proyecto Crudo Ligero Marino,,ICHALKIL,campo_en_texto," Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,SINAN,campo_en_texto,"a desarrollo y explotación de 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Miso"
+1218T4L0021,Proyecto Crudo Ligero Marino,,Citam,campo_en_texto,"campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax"
+1218T4L0021,Proyecto Crudo Ligero Marino,,Mison,campo_en_texto," Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,UECH,campo_en_texto,", Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,KAB,campo_en_texto,"ión de 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och"
+1218T4L0021,Proyecto Crudo Ligero Marino,,KAX,campo_en_texto,"Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,MAY,campo_en_texto,"rollo y explotación de 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Na"
+1218T4L0021,Proyecto Crudo Ligero Marino,,OCH,campo_en_texto,", Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uech y Kax."
+1218T4L0021,Proyecto Crudo Ligero Marino,,YUM,campo_en_texto,"e 12 campos: Sinan, May, Bolontoku, Kab, Yum, Citam, Mison, Nal, Ichalkil, Och, Uec"
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,JOSE COLOMO,campo_en_texto,"ceite ligero, siendo los más importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán."
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Hormiguero,campo_en_texto," importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su mayoría son campos e"
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Macuspana,campo_en_texto,"Proyecto Integral Cuenca de Macuspana · Campos de gas seco, gas asociado y ac"
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Tepetitán,campo_en_texto," José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su mayoría son campos en avanzado "
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,Narváez,campo_en_texto,"o los más importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su mayoría "
+1218T4L0022,Proyecto Integral Cuenca de Macuspana,,COBO,campo_en_texto," siendo los más importantes José Colomo, Cobo, Narváez, Hormiguero, Tepetitán. En su"
+1218T4L0024,Proyecto Lankahuasa,,Lankahuasa,campo_en_texto,Proyecto Lankahuasa · Proyecto marino. Se localiza al norte
+1218T4L0026,Proyecto Ixtal-Manik,,IXTAL,campo_en_texto,Proyecto Ixtal-Manik · Está en la plataforma continent
+1218T4L0026,Proyecto Ixtal-Manik,,MANIK,campo_en_texto,Proyecto Ixtal-Manik · Está en la plataforma continental del
+1218T4L0027,Proyecto Costero Terrestre,,Ribereño,campo_en_texto,"oico, conformado por 2 campos: Costero y Ribereño."
+1218T4L0027,Proyecto Costero Terrestre,,COSTERO,campo_en_texto,Proyecto Costero Terrestre · Se ubica en los municipios 
+51294,A-0338-M-Campo Tintal,A-0338-5M - Campo Tintal,TINTAL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+51303,A-0282-M-Campo Puerto Ceiba,A-0282-4M - Campo Puerto Ceiba,PUERTO CEIBA,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+51311,A-0067-M-Campo Castarrical,A-0067-2M - Campo Castarrical,CASTARRICAL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+51316,A-0264-M-Campo Pareto,A-0264-4M - Campo Pareto,PARETO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+51318,A-0356-M-Campo Tupilco,A-0356,TUPILCO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+51321,A-0342 - Campo Tokal,A-0342-4M - Campo Tokal,TOKAL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+52526,Uchukil Fase II,,Petrolero,campo_en_texto,lays establecidos y evaluar el potencial petrolero asociado a los plays Mesozoicos y Terc
+52717,CE Ek-Balam,,BALAM,campo_en_texto,CE Ek-Balam · Desarrollo y explotación de las reser
+52717,CE Ek-Balam,,EK,campo_en_texto,CE Ek-Balam · Desarrollo y explotación de las
+54090,A-0061 - Campo Caparroso-Pijije-Escuintle,A-0061,CAPARROSO-PIJIJE-ESCUINTLE,asignacion_en_nombre,campo en el nombre de la asignación
+54091,A-0108-M - Campo Cráter,A-0108-2M - Campo Cráter,Cráter,asignacion_en_nombre,campo en el nombre de la asignación
+54092,A-0127-M - Campo Escarbado,A-0127-2M - Campo Escarbado,ESCARBADO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+54093,A-0197 - Campo Luna-Palapa,A-0197-M - Campo Luna-Palapa,LUNA-PALAPA,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+54095,A-0305-M - Campo Sen,A-0305-3M - Campo Sen,SEN,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+54096,A-0310-M - Campo Sini,A-0310,SINI,asignacion_en_nombre,campo en el nombre de la asignación
+54097,A-0332-M - Campo Terra,A-0332-5M - Campo Terra,TERRA,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+54098,A-0340-M - Campo Tizón,A-0340-3M - Campo Tizón,TIZON,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+54170,CE Cárdenas-Mora,,CARDENAS,campo_en_texto,CE Cárdenas-Mora · Continuar con la operación y man
+54170,CE Cárdenas-Mora,,MORA,campo_en_texto,CE Cárdenas-Mora · Continuar con la operación y mantenim
+54171,CE Ogarrio,,OGARRIO,campo_en_texto,CE Ogarrio · Continuar con la operación y mantenim
+54400,CE Santuario-El Golpe,,SANTUARIO,campo_en_texto,CE Santuario-El Golpe · Continuar con la operación y
+54400,CE Santuario-El Golpe,,EL GOLPE,campo_en_texto,CE Santuario-El Golpe · Continuar con la operación y mantenim
+54585,CEE Misión,,MISION,campo_en_texto,CEE Misión · Continuar con la operación y mantenim
+54655,Holok Fase II,,Petrolero,campo_en_texto,"Holok Fase II · Evaluar el potencial petrolero de los plays Neógeno y Paleógeno, a tr"
+54780,Chalabil Fase II,,Petrolero,campo_en_texto,"Chalabil Fase II · Evaluar potencial petrolero de los plays Neógeno y Paleógeno, a tr"
+56954,Área Perdido Fase II,,Petrolero,campo_en_texto,o inferior Wilcox y evaluar el potencial petrolero en los plays hipotéticos Neógeno y Mes
+57010,Área Contractual 29 Cuencas del Sureste,,Talud,campo_en_texto,s en un sistema de canales y abanicos de talud y cuenca.
+57741,Campo Xikin,,XIKIN,campo_en_texto,Campo Xikin · Perforación y terminación 10 pozos de
+57870,CEE Ébano,,EBANO,campo_en_texto,CEE Ébano · Asociarse para acelerar el desarrollo
+58187,Campo Esah,,ESAH,campo_en_texto,Campo Esah · Realizar la recuperación del pozo exp
+58232,Campo Chocol,,Chocol,campo_en_texto,Campo Chocol · Realizar la perforación y terminación
+58288,Campo Cheek,,CHEEK,campo_en_texto,Campo Cheek · Recuperación del pozo exploratorio y 
+61550,Campo Cahua,,Cahua,campo_en_texto,Campo Cahua · Perforación y terminación de 3 pozos 
+61607,Campo Ixachi,,IXACHI,campo_en_texto,Campo Ixachi · Continuar explotando tres pozos explo
+61699,Campo Uchbal,,UCHBAL,campo_en_texto,Campo Uchbal · Perforación y terminación de cinco po
+61699,Campo Uchbal,,XIKIN,campo_en_texto,e la estructura ligera marina denominada Xikín-B perteneciente al Campo Xikín.
+61766,Campo Mulach,,YAXCHE,campo_en_texto,"cto de bombeo neumático de 8""""Ø x 10 km de Yaxché-C a Mulach-A."
+61766,Campo Mulach,,MULACH,campo_en_texto,Campo Mulach · Perforar y terminar 6 pozos de desarr
+61766,Campo Mulach,,XANAB,campo_en_texto," un oleogasoducto de 20""""Ø x 4.5 km hacia Xanab-D y construir e instalar un gasoducto"
+61767,Campo Manik NW,,MANIK NW,campo_en_texto,Campo Manik NW · Perforar y terminar 3 pozos de desarr
+61767,Campo Manik NW,,MANIK,campo_en_texto, pozos de desarrollo desde la Plataforma Manik-A.
+61835,Campo Cibix,,CIBIX,campo_en_texto,"Campo Cibix · Operar el pozo descubridor Cibix-1, p"
+61837,Campo Octli,,OCTLI,campo_en_texto,Campo Octli · Perforación y terminación de 5 pozos 
+61837,Campo Octli,,Cahua,campo_en_texto,"eogasoducto de 16"" Ø x 17 km de Octli-A a Cahua-A."
+61839,Campo Hok,,KOBAN,campo_en_texto,"oleogasoducto de 12""Øx 10 Km hacia la ELM Koban-A."
+61839,Campo Hok,,Hok,campo_en_texto,Campo Hok · Perforar y terminar cuatro pozos de d
+61840,Campo Teekit Profundo,,TEEKIT PROFUNDO,campo_en_texto,Campo Teekit Profundo · Perforar y terminar 4 pozos de desarr
+61840,Campo Teekit Profundo,,YAXCHE,campo_en_texto,"ar un gasoducto para BN de 8"" Ø x 23 km de Yaxché-C hacia Teekit-A."
+61840,Campo Teekit Profundo,,Teekit,campo_en_texto,"e instalar una Estructura Ligera Marina, Teekit-A; construir e instalar un oleogasoduc"
+61840,Campo Teekit Profundo,,XIKIN,campo_en_texto,"ucto de 12"" Ø x 26.2 km de Teekit-A hacia Xikín-B y construir e instalar un gasoducto"
+62123,Campo Tlacame,,TLACAME,campo_en_texto,Campo Tlacame · Perforar y terminar 5 pozos de desarr
+62123,Campo Tlacame,,MULACH,campo_en_texto,"gas de bombeo neumático de 8"" x 12 km de Mulach-A a Tlacame-A."
+62123,Campo Tlacame,,XANAB,campo_en_texto," un oleogasoducto de 20"" x 12.4 km hacia Xanab-C, construir e instalar un gasoducto p"
+62130,Campo Tetl,,TLACAME,campo_en_texto,"gasoducto de 20"" x 22 Km de Tetl-A hacia Tlacame-A y construir e instalar un gasoducto "
+62130,Campo Tetl,,TETL,campo_en_texto,Campo Tetl · Perforar y terminar tres pozos de des
+62135,Campo Koban,,TSIMIN,campo_en_texto, de Koban-A hacia la plataforma existente Tsimin-A.
+62135,Campo Koban,,KOBAN,campo_en_texto,Campo Koban · Perforar y terminar 4 pozos de desarr
+62140,Campo Suuk,,XIKIN,campo_en_texto," un oleogasoducto de 20"""" x 7.9 km hacia Xikin-B."
+62140,Campo Suuk,,Suuk,campo_en_texto,Campo Suuk · Perforar y terminar 6 pozos de desarr
+62335,Proyecto Coyula,,COYULA,campo_en_texto,Proyecto Coyula · El alcance para el periodo 2019-2022 
+62568,A-0057-M - Campo Cactus,A-0057-4M - Campo Cactus,CACTUS,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62569,A-0144-M - Campo Giraldas,A-0144-4M - Campo Giraldas,GIRALDAS,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62569,A-0144-M - Campo Giraldas,A-0144-4M - Campo Giraldas,IRIS,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62570,A-0317-M - Campo Sunuapa,A-0317-4M - Campo Sunuapa,SUNUAPA,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62571,A-0329-M - Campo Teotleco,A-0329-4M - Campo Teotleco,TEOTLECO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62625,A-0003-M - Campo Agave,A-0003-3M - Campo Agave,AGAVE,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62626,A-0029-M - Campo Artesa,A-0029-2M - Campo Artesa,ARTESA,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62627,A-0083-M - Campo Chiapas-Copanó,A-0083-3M - Campo Chiapas-Copanó,CHIAPAS-COPANO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62628,A-0099-M - Campo Comoapa,A-0099-4M - Campo Comoapa,COMOAPA,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62629,A-0141-M - Campo Gaucho,A-0141-4M - Campo Gaucho,GAUCHO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62630,A-0169-M - Campo Juspi,A-0169-3M - Campo Juspi,JUSPI,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62631,A-0230-M - Campo Muspac,A-0230-2M - Campo Muspac,MUSPAC,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62632,A-0236-M - Campo Níspero,A-0236-4M - Campo Níspero,NISPERO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+62633,A-0291-M - Campo Río Nuevo,A-0291-2M - Campo Río Nuevo,RIO NUEVO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+65141,A-0312-M - Campo Sitio Grande,A-0312-4M - Campo Sitio Grande,SITIO GRANDE,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+65396,Campo Quesqui,,QUESQUI,campo_en_texto,Campo Quesqui · Perforación y terminación de 19 pozos
+65444,A-0046-M - Campo Bellota,A-0046,BELLOTA,asignacion_en_nombre,campo en el nombre de la asignación
+65445,A-0050-M - Campo Bricol,A-0050-4M - Campo Bricol,BRICOL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+65446,A-0087-M - Campo Chinchorro,A-0087-4M - Campo Chinchorro,CHINCHORRO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+65449,A-0119-M - Campo Edén-Jolote,A-0119-3M - Campo Edén-Jolote,EDEN-JOLOTE,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+65450,A-0201-M - Campo Madrefil,A-0201,MADREFIL,asignacion_en_nombre,campo en el nombre de la asignación
+65452,A-0088-M - Campo Chipilín,A-0088-2M - Campo Chipilín,Chipilín,asignacion_en_nombre,campo en el nombre de la asignación
+65453,A-0115-M - Campo Cupache,A-0115-3M - Campo Cupache,Cupache,asignacion_en_nombre,campo en el nombre de la asignación
+65454,A-0250-M - Campo Paché,A-0250-5M - Campo Paché,PACHE,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+65455,A-0252-M - Campo Palangre,A-0252-2M - Campo Palangre,Palangre,asignacion_en_nombre,campo en el nombre de la asignación
+65456,A-0372-M - Campo Yagual,A-0372-3M - Campo Yagual,YAGUAL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+65476,Campo Itta,,ITTA,campo_en_texto,"Campo Itta · Explotar tres yacimientos (MS-3, MS-2"
+65477,Campo Tlamatini,,TLAMATINI,campo_en_texto,Campo Tlamatini · Explotar el yacimiento MS-1 mediante 
+52808,Área Contractual Trión,,Trion,campo_en_texto,"Área Contractual Trión · El área cubre 1,285.2 km2 con tirante"
+54094,A-0233-M - Campo Navegante,A-0233,Navegante,asignacion_en_nombre,campo en el nombre de la asignación
+58267,CEE Miquetla,,MIQUETLA,campo_en_texto,CEE Miquetla · Asociarse para acelerar el desarrollo
+65447,A-0096-M - Campo Cobra,A-0096-2M - Campo Cobra,Cobra,asignacion_en_nombre,campo en el nombre de la asignación
+65910,Campo Teca,,RABASA,campo_en_texto,"la adecuación de infraestructura en B.S. Rabasa para el proceso de separación, deshidr"
+65910,Campo Teca,,TECA,campo_en_texto,Campo Teca · Construir e instalar una plataforma E
+69823,Campo Pokche,,POKCHE,campo_en_texto,Campo Pokche · Explotación marina somera para la rec
+69897,Campo Kayab,,Kayab,campo_en_texto,Campo Kayab · Explotación marina somera para la rec
+69898,Campo Pit,,Pit,campo_en_texto,Campo Pit · Explotación marina somera para la rec
+70077,A-0369-2M - Campo Xanab,A-0369-4M - Campo Xanab,XANAB,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+70137,Campo Paki,,Paki,campo_en_texto,Campo Paki · Explotación marina aguas someras para
+70138,A-0373-2M - Campo Yaxché,A-0373-4M - Campo Yaxché,YAXCHE,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+70139,Campo Racemosa,,RACEMOSA,campo_en_texto,Campo Racemosa · Explotación terrestre para la recuper
+70145,Campo Tupilco Profundo,,TUPILCO PROFUNDO,campo_en_texto,Campo Tupilco Profundo · Explotación terrestre para la recuper
+70957,A-0196-M - Campo Lum,A-0196-3M - Campo Lum,LUM,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+72747,A-0032-M - Campo Ayatsil,A-0032-3M - Campo Ayatsil,AYATSIL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73552,A-0034-M - Campo Ayocote,A-0034-3M - Campo Ayocote,Ayocote,asignacion_en_nombre,campo en el nombre de la asignación
+73553,A-0027-M - Campo Arroyo Prieto,A-0027-4M - Campo Arroyo Prieto,ARROYO PRIETO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73556,AE-0339-2M - Campo Tiumut,AE-0339-3M - Campo Tiumut,TIUMUT,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73557,AE-0235-2M - Campo Nelash,AE-0235-4M - Campo Nelash,Nelash,asignacion_en_nombre,campo en el nombre de la asignación
+73562,A-0035-M - Campo Bacab,A-0035-4M - Campo Bacab,BACAB,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73593,A-0327-M - Campo Tekel,A-0327-2M - Campo Tekel,TEKEL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73594,A-0361-M - Campo Utsil,A-0361-3M - Campo Utsil,Utsil,asignacion_en_nombre,campo en el nombre de la asignación
+73700,A-0092-M - Campo Cinco Presidentes,A-0092-4M - Campo Cinco Presidentes,CINCO PRESIDENTES,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73701,A-0145-M - Campo Guaricho,A-0145-4M - Campo Guaricho,GUARICHO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73702,A-0195-2M - Campo Los Soldados,A-0195-5M - Campo Los Soldados,LOS SOLDADOS,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73921,A-0284-2M - Campo Rabasa,A-0284,RABASA,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73982,A-0183-3M - Campo Ku,A-0183-5M - Campo Ku,KU,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+73984,A-0375-2M - Campo Zaap,A-0375-4M - Campo Zaap,ZAAP,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+74047,A-0292-M - Campo Rodador,A-0292-4M - Campo Rodador,RODADOR,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+74762,Campo Tlalkivak,,TLALKIVAK,campo_en_texto,Campo Tlalkivak · Explotación de campos marinos para la
+74782,Techiaktli,,Techiaktli,campo_en_texto,Techiaktli · Exploración terrestre para la incorpo
+74852,AE-0036-2M - Campo Bacal,AE-0036-3M - Campo Bacal,BACAL,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+74853,A-0051-M - Campo Brillante,A-0051-4M - Campo Brillante,BRILLANTE,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+74854,AE-0187-2M - Campo Lacamango,AE-0187-2M - LLAVE 4,LACAMANGO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+76388,A-0300-M - Campo San Ramón,A-0300,SAN RAMON,asignacion_en_nombre,campo en el nombre de la asignación
+76389,A-0047-M - Campo Blasillo,A-0047-3M - Campo Blasillo,BLASILLO,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+77617,A-0203-3M - Campo Maloob,A-0203-4M - Campo Maloob,MALOOB,asignacion_en_nombre,campo con producción reportada en la asignación (SENER)
+77880,Campo Camatl,,CAMATL,campo_en_texto,Campo Camatl · Explotación de campos marinos para la
+77882,Campo Pokche NE,,POKCHE-NE,campo_en_texto,Campo Pokche NE · Explotación de campos marinos para la
+77883,Campo Xanab SE,,XANAB-SE,campo_en_texto,Campo Xanab SE · Explotación de campos marinos para la
+77884,Campo Akal NW,,Akal NW,campo_en_texto,Campo Akal NW · Explotación de campos marinos para la
+78000,Campo Tlakati,,TLAKATI,campo_en_texto,Campo Tlakati · Explotación de campos marinos para la
+78002,Campo Xinich,,XINICH,campo_en_texto,Campo Xinich · Explotación de campos terrestres para
+78330,Integral Chuc Fase II,,CHUC,campo_en_texto,Integral Chuc Fase II · Explotación de campos marinos
+78345,Campo Actul,,ACTUL,campo_en_texto,Campo Actul · Explotación de campos terrestres para
+78391,Campo Cibix-401EXP,,CIBIX-401EXP,campo_en_texto,Campo Cibix-401EXP · Explotación de campos terrestres para
+78392,Campo Valeriana,,VALERIANA,campo_en_texto,Campo Valeriana · Explotación de campos terrestres para
+78393,Campo Platao,,PLATAO,campo_en_texto,Campo Platao · Explotación de campos terrestres para
+78460,Campo Zama,,Zama,campo_en_texto,Campo Zama · Explotación de campos marinos para la
+78651,Campo Atoyatl,,ATOYATL,campo_en_texto,Campo Atoyatl · Explotación de campos marinos para la
+78726,Campo Tentok,,TENTOK,campo_en_texto,Campo Tentok · Explotación de campos marinos para la
+78731,Campo Chucox,,CHUCOX,campo_en_texto,Campo Chucox · Explotación de campos terrestres para
+79377,Campo Techiaktli,,Techiaktli,campo_en_texto,Campo Techiaktli · Explotación de campos terrestres para
+80089,Campo Tamaulipas Constituciones,,TAMAULIPAS CONSTITUCIONES,campo_en_texto,Campo Tamaulipas Constituciones · Explotación de áreas terrestres para 
+79376,Campo Bakte,,BAKTE,campo_en_texto,Campo Bakte · Explotación de campos terrestres para
+81955,Campo Etkal NE,,Etkal NE,campo_en_texto,Campo Etkal NE · Explotación de campos marinos para la
+82210,Campo Sejkan,,SEJKAN,campo_en_texto,Campo Sejkan · Explotación de campos marinos para la
+73555,A-0075-M - Campo Cerro Nanchital,A-0075-3M - Campo Cerro Nanchital,Cerro Nanchital,asignacion_en_nombre,campo en el nombre de la asignación
+82802,Campo Shishito,,SHISHITO,campo_en_texto,Campo Shishito · 
+85145,Campo Yawa,,YAWA,campo_en_texto,Campo Yawa · 

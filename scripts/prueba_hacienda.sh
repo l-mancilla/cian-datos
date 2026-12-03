@@ -105,8 +105,8 @@ done
 for f in "$ARCH"/*.pdf; do
   [ -s "$f" ] || continue
   { echo; echo "### $(basename "$f")"; echo; echo "- $(pdfinfo "$f" 2>/dev/null | grep -E '^Pages' || echo '(no es PDF)')"
-    pdftotext -layout "$f" "$OUT/${f##*/}.txt" 2>/dev/null
-    echo "- Texto completo: \`prueba/hacienda/${f##*/}.txt\`"
+    mkdir -p fuentes/hacienda; cp "$f" fuentes/hacienda/; pdftotext -layout "$f" "fuentes/hacienda/${f##*/}.txt" 2>/dev/null
+    echo "- PDF y texto: \`fuentes/hacienda/${f##*/}\`"
     echo; echo '```'; pdftotext -layout -l 2 "$f" - 2>/dev/null | grep -v '^\s*$' | head -40 | cut -c1-220; echo '```'
   } >> "$R"
 done

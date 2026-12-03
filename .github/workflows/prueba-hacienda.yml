@@ -26,6 +26,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add prueba/hacienda/RESULTADO.md prueba/hacienda/*.txt
+          git add prueba/hacienda/RESULTADO.md fuentes/hacienda
           git commit -m "Resultado de la prueba de descarga de Hacienda" || echo "Sin cambios"
           git pull --rebase -q && git push
