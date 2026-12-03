@@ -5,6 +5,8 @@ on:
     inputs:
       lote: { description: "Archivo de lote en lotes/", default: "piloto.csv" }
       trabajos: { description: "Trabajos en paralelo (máx. 20)", default: "13" }
+      max_paginas_ocr: { description: "Tope de páginas con OCR por contrato y corrida", default: "300" }
+      max_min_contrato: { description: "Tope de minutos por contrato", default: "40" }
   push:
     branches: [main]
     paths: ['lotes/ACTUAL']
@@ -45,6 +47,9 @@ jobs:
       - name: Extraer
         # tope del paso menor al del trabajo, para que siempre quede tiempo de guardar lo ya hecho
         timeout-minutes: 285
+        env:
+          MAX_PAGINAS_OCR: ${{ github.event.inputs.max_paginas_ocr || '300' }}
+          MAX_MIN_CONTRATO: ${{ github.event.inputs.max_min_contrato || '40' }}
         run: python3 scripts/extraer_texto.py "lotes/${{ needs.preparar.outputs.lote }}" ${{ matrix.k }} ${{ needs.preparar.outputs.total }}
       - uses: actions/upload-artifact@v7
         if: always()
