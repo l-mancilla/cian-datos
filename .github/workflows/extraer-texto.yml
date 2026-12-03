@@ -20,7 +20,7 @@ jobs:
       total: ${{ steps.m.outputs.total }}
       lote: ${{ steps.m.outputs.lote }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - id: m
         run: |
           N=${{ github.event.inputs.trabajos || '20' }}
@@ -39,14 +39,14 @@ jobs:
       matrix:
         k: ${{ fromJson(needs.preparar.outputs.matriz) }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Instalar poppler y tesseract (español)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-spa >/dev/null
       - name: Extraer
         # tope del paso menor al del trabajo, para que siempre quede tiempo de guardar lo ya hecho
         timeout-minutes: 285
         run: python3 scripts/extraer_texto.py "lotes/${{ needs.preparar.outputs.lote }}" ${{ matrix.k }} ${{ needs.preparar.outputs.total }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with: { name: "salida-${{ matrix.k }}", path: salida, retention-days: 7, if-no-files-found: ignore }
 
@@ -55,8 +55,8 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
         with: { path: partes, pattern: "salida-*" }
       - name: Juntar y guardar en el repo
         run: |
