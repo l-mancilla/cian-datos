@@ -1,0 +1,99 @@
+name: Archivar originales en Google Drive
+
+# Copia a Drive (remoto rclone del secreto RCLONE_CONFIG) los originales que el resto del repo procesa:
+# - fuentes: fuentes/ y catalogos/, en cada push que los cambie (solo sube lo nuevo o modificado);
+# - contratos: los PDF de un lote, a mano (workflow_dispatch); se salta lo que ya está en Drive.
+
+on:
+  push:
+    branches: [main]
+    paths: ['fuentes/**', 'catalogos/**']
+  workflow_dispatch:
+    inputs:
+      lote: { description: "Lote de contratos en lotes/ (vacío: solo fuentes)", default: "vigentes.csv" }
+      trabajos: { description: "Trabajos en paralelo", default: "6" }
+
+permissions:
+  contents: write
+
+concurrency: { group: archivar, cancel-in-progress: false }
+
+env:
+  RAIZ: gdrive:CIAN-fuentes
+
+jobs:
+  fuentes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Instalar y configurar rclone
+        env: { RCLONE_CONFIG_TXT: "${{ secrets.RCLONE_CONFIG }}" }
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          mkdir -p ~/.config/rclone && printf '%s\n' "$RCLONE_CONFIG_TXT" > ~/.config/rclone/rclone.conf
+      - name: Copiar fuentes y catálogos
+        run: |
+          rclone copy fuentes   "$RAIZ/fuentes"   --checksum --stats-one-line -v
+          rclone copy catalogos "$RAIZ/catalogos" --checksum --stats-one-line -v
+
+  preparar:
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.lote != ''
+    runs-on: ubuntu-latest
+    outputs: { matriz: "${{ steps.m.outputs.matriz }}" }
+    steps:
+      - id: m
+        run: echo "matriz=$(python3 -c "import json;print(json.dumps(list(range(${{ github.event.inputs.trabajos }}))))")" >> $GITHUB_OUTPUT
+
+  contratos:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix: { k: "${{ fromJson(needs.preparar.outputs.matriz) }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - name: Instalar y configurar rclone
+        env: { RCLONE_CONFIG_TXT: "${{ secrets.RCLONE_CONFIG }}" }
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash >/dev/null
+          mkdir -p ~/.config/rclone && printf '%s\n' "$RCLONE_CONFIG_TXT" > ~/.config/rclone/rclone.conf
+      - name: Archivar PDF
+        timeout-minutes: 320
+        env: { REMOTO: "gdrive:CIAN-fuentes/contratos" }
+        run: python3 scripts/archivar_contratos.py "lotes/${{ github.event.inputs.lote }}" ${{ matrix.k }} ${{ github.event.inputs.trabajos }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: "archivo-${{ matrix.k }}", path: salida/archivo, retention-days: 7, if-no-files-found: ignore }
+
+  bitacora:
+    needs: contratos
+    if: always() && needs.contratos.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { path: partes, pattern: "archivo-*" }
+      - name: Guardar bitácora de archivo
+        run: |
+          L="${{ github.event.inputs.lote }}"; mkdir -p bitacora
+          python3 - "bitacora/archivo_${L%.csv}.csv" partes/*/*.csv <<'PY'
+          import csv, sys
+          from pathlib import Path
+          dest, nuevas = Path(sys.argv[1]), [f for f in sys.argv[2:] if Path(f).exists()]
+          cab = ["id", "numeroContrato", "bytes", "sha256", "fecha_archivo", "estado"]
+          filas = {}
+          if dest.exists():
+              for r in list(csv.reader(open(dest, encoding="utf-8")))[1:]: filas[r[1]] = r
+          for f in nuevas:
+              for r in csv.reader(open(f, encoding="utf-8")):
+                  if r and (r[5] == "ok" or filas.get(r[1], [""] * 6)[5] != "ok"): filas[r[1]] = r  # un error no pisa un ok
+          with open(dest, "w", newline="", encoding="utf-8") as fh:
+              w = csv.writer(fh); w.writerow(cab); w.writerows(sorted(filas.values(), key=lambda r: r[1]))
+          ok = sum(r[5] == "ok" for r in filas.values()); print(f"{ok} archivados, {len(filas) - ok} con error")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add bitacora
+          git commit -m "Bitácora de archivo en Drive: $L [skip ci]" || echo "Sin cambios"
+          git pull --rebase -q && git push
