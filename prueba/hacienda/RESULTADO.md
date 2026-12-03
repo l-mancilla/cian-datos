@@ -1,6 +1,6 @@
 # Prueba de descarga de Hacienda desde GitHub Actions
 
-- Fecha (UTC): 2026-12-03 16:06
+- Fecha (UTC): 2026-12-03 16:07
 
 ## 1. Descarga normal (verificación TLS estándar)
 
@@ -47,15 +47,38 @@ prueba/hacienda/hoja.pem: OK
 
 ### opa_2021.csv
 
-- Filas: 2561
-- Columnas: `CVE_CARTERA,NOMBRE_PPI,ID_RAMO,DESCRIPCION_RAMO,ID_UR,DESCRIPCION_UR,DESCRIPCION_TIPO_PPI,DESCRIPCION_PPI,LOCALIZACION,ID_ENTIDAD_FEDERATIVA,ENTIDAD_FEDERATIVA,LATITUD,LONGITUD,FECHA_INICIO_CAL_FF,FECHA_FIN_CAL_FF,ANIOS_HE,NOMBRE_ADMIN,APELLIDO_PATERNO_ADMIN,APELLIDO_MATERNO_ADMIN,CARGO_ADMIN,MAIL_ADMIN,MAIL_ALTERNO_ADMIN,TELEFONO_ADMIN,EXTENSION_ADMIN,META_FISICA,BENEFICIOS_ESPERADOS,ID_PPI,PPEF,PEF,APROBADO,MODIFICADO,EJERCIDO,AVANCE_FISICO,MONTO_TOTAL_INVERSION,MONTO_OPERACION_MANTENIMIENTO,OTROS_COSTOS,COSTO_TOTAL_INVERSION,ANIO,FISCAL,PROPIO,ESTATAL,MUNICIPAL,PRIVADA,FIDEICOMISO,OTROS,CICLO,ESTATUS_OPERACION`
-- Filas de Pemex Exploración y Producción: 27
+- Filas: 1,786 · de Pemex Exploración y Producción (UR T9G): 27
+- Columnas (47): `CVE_CARTERA, NOMBRE_PPI, ID_RAMO, DESCRIPCION_RAMO, ID_UR, DESCRIPCION_UR, DESCRIPCION_TIPO_PPI, DESCRIPCION_PPI, LOCALIZACION, ID_ENTIDAD_FEDERATIVA, ENTIDAD_FEDERATIVA, LATITUD, LONGITUD, FECHA_INICIO_CAL_FF, FECHA_FIN_CAL_FF, ANIOS_HE, META_FISICA, BENEFICIOS_ESPERADOS, ID_PPI, PPEF, PEF, APROBADO, MODIFICADO, EJERCIDO, AVANCE_FISICO, MONTO_TOTAL_INVERSION, MONTO_OPERACION_MANTENIMIENTO, OTROS_COSTOS, COSTO_TOTAL_INVERSION, ANIO, FISCAL, PROPIO, ESTATAL, MUNICIPAL, PRIVADA, FIDEICOMISO, OTROS, CICLO, ESTATUS_OPERACION`; se omiten 8 columnas con datos de contacto de servidores públicos
 
-```
-"'001 02 001","Proyecto Aceite Terciario del Golfo",52,"Petróleos Mexicanos","T9G","Pemex Exploración y Producción","Proyecto de Inversión de Infraestructura Económica","Se ubica en los estados de Veracruz y Puebla. Incluye 29 campos productivos de aceite y gas asociado. Se divide en ocho sectores: Soledad-Coyotes, Aguafria Coapechaca, Tajin-Corralillo, Pdte.Aleman-Furbero, Sitio-Tenexcuila, Amatitlán-Agua Nacida, Coyol Humapa y Miquetla-Miahuapan.","Se ubica en 15 municipios de los estados de Puebla y Veracruz","35","NACIONAL",,,"01/12/2002","31/12/2033",60,"Alfredo","Uribe","Rosas","Titular 
-"'018 01 016","Integral Jujo-Tecominoacán",52,"Petróleos Mexicanos","T9G","Pemex Exploración y Producción","Proyecto de Inversión de Infraestructura Económica","Se localiza en los municipios de Cardenas y Huimanguillo en el estado de Tabasco. Esta integrado por 5 campos en avanzada etapa de explotación Jujo-Tecominoacan, Jacinto, Paredón, Tepeyil y Fénix.","Se localiza en los municipios de Cardenas y Huimanguillo en el estado de Tabasco. Esta integrado por campos en avanzada etapa de explotación Jujo-Tecominoacan, Jacinto, Paredón,  siendo el campo Jujo-Tecominoacán el más importante por su ni
-"'020 96 020","Cantarell",52,"Petróleos Mexicanos","T9G","Pemex Exploración y Producción","Proyecto de Inversión de Infraestructura Económica","Contempla actividad de perforación, intervenciones mayores y menores a pozos, mantenimiento de presión por inyección de N2 y gas amargo, construcción de infraestructura de aprovechamiento de gas, deshidratación de crudo.","Se encuentra ubicado en la plataforma continental del Golfo de Mexico frente a las costas de Campeche a una distancia de 80 Km de Ciudad del Carmen, Campeche.","35","NACIONAL",,,"01/01/1997","31/12/2039",84,"Marcos","Torres","Fuentes
-```
+| CVE_CARTERA | NOMBRE_PPI | DESCRIPCION_TIPO_PPI | APROBADO | MODIFICADO | EJERCIDO | AVANCE_FISICO | COSTO_TOTAL_INVERSION | CICLO | ESTATUS_OPERACION |
+|---|---|---|---|---|---|---|---|---|---|
+| '001 02 001 | Proyecto Aceite Terciario del Golfo | Proyecto de Inversión de Infraestructura Económica | 4593403882 | 4234223995 | 1093883578 | 69.09 | 683665947071 | 2020 | Vigente |
+| '018 01 016 | Integral Jujo-Tecominoacán | Proyecto de Inversión de Infraestructura Económica | 1066082167 | 3431207902 | 328444857 | 83.55 | 250540395714 | 2020 | Vigente |
+| '020 96 020 | Cantarell | Proyecto de Inversión de Infraestructura Económica | 15862939949 | 22070812702 | 5147802282 | 82.6 | 2223746370155 | 2020 | Vigente |
+| '021 96 021 | Burgos | Proyecto de Inversión de Infraestructura Económica | 4708958221 | 3705527740 | 941012141 | 91.04 | 803017924361 | 2020 | Vigente |
+| '0218T4L0039 | Proyecto Tamaulipas Constituciones | Proyecto de Inversión de Infraestructura Económica | 2850400440 | 1904121035 | 458311475 | 89.57 | 114937850847 | 2020 | Vigente |
+| '039 98 039 | Integral Ku-Maloob-Zaap | Proyecto de Inversión de Infraestructura Económica | 51363441597 | 55696192491 | 9688567052 | 87.02 | 1527207804238 | 2020 | Vigente |
+| '069 98 069 | Integral Complejo Antonio J. Bermudez | Proyecto de Inversión de Infraestructura Económica | 4634337417 | 4845666413 | 859251046 | 84.08 | 501821612036 | 2020 | Vigente |
+| '0718TZZ0001 | Integral Lakach | Proyecto de Inversión de Infraestructura Económica | 2212386626 | 551920034 | 58766559 | 81.03 | 50723404169 | 2020 | Vigente |
+| '093 98 093 | Integral Poza Rica | Proyecto de Inversión de Infraestructura Económica | 2772720997 | 3600640596 | 940238933 | 86.18 | 154808324165 | 2020 | Vigente |
+| '094 01 092 | Integral Arenque | Proyecto de Inversión de Infraestructura Económica | 295230439 | 105039176 | 20969150 | 84.38 | 80821672572 | 2020 | Vigente |
+| '095 01 093 | Integral  Ayin-Alux | Proyecto de Inversión de Infraestructura Económica | 1968169669 | 0 | 0 | 30.45 | 23733739996 | 2020 | Vigente |
+| '097 01 095 | Integral Bellota-Chinchorro | Proyecto de Inversión de Infraestructura Económica | 0 | 184444849 | 129601699 | 98.74 | 182350929782 | 2020 | Vigente |
+| '098 01 096 | Integral Cactus Sitio-Grande | Proyecto de Inversión de Infraestructura Económica | 7934848 | 0 | 17019450 | 97.55 | 128058684395 | 2020 | Vigente |
+| '101 01 099 | Integral Chuc | Proyecto de Inversión de Infraestructura Económica | 12968402649 | 16834805513 | 4442980099 | 87.56 | 545657136741 | 2020 | Vigente |
+| '109 01 107 | Integral Yaxche | Proyecto de Inversión de Infraestructura Económica | 11626591460 | 14015131658 | 3241675477 | 89.25 | 164290102081 | 2020 | Vigente |
+| '1118T4L0006 | Proyecto de adquisición de 2 plataformas autoelevables | Proyecto de Inversión de Infraestructura Económica | 953850771 | 766946645 | 209705719 | 66.59 | 26737187872 | 2020 | Vigente |
+| '1218T4L0001 | Adquisición de 2 Equipos Modulares de Perforación | Proyecto de Inversión de Infraestructura Económica | 9500000 | 20290685 | 2449995 | 23.28 | 8324390256 | 2020 | Vigente |
+| '1218T4L0017 | Proyecto Tsimin Xux | Proyecto de Inversión de Infraestructura Económica | 3870314643 | 3140187166 | 671175876 | 69.95 | 199428214613 | 2020 | Vigente |
+| '1218T4L0018 | Proyecto Ogarrio - Sánchez Magallanes | Proyecto de Inversión de Infraestructura Económica | 7520772821 | 5964814276 | 1093933576 | 73.77 | 130657609260 | 2020 | Vigente |
+| '1218T4L0021 | Proyecto Crudo Ligero Marino | Proyecto de Inversión de Infraestructura Económica | 8559941973 | 4717613789 | 1279734560 | 61.99 | 223643589235 | 2020 | Vigente |
+| '1218T4L0022 | Proyecto Integral Cuenca de Macuspana | Proyecto de Inversión de Infraestructura Económica | 262501042 | 298020512 | 88962053 | 71.08 | 23885222622 | 2020 | Vigente |
+| '1218T4L0024 | Proyecto Lankahuasa | Proyecto de Inversión de Infraestructura Económica | 7896927 | 7712940 | 7556043 | 17.2 | 9458947636 | 2020 | Vigente |
+| '1218T4L0025 | Proyecto Integral Veracruz | Proyecto de Inversión de Infraestructura Económica | 7182560658 | 7532013301 | 1688023517 | 41.18 | 122719693306 | 2020 | Vigente |
+| '1218T4L0026 | Proyecto Ixtal-Manik | Proyecto de Inversión de Infraestructura Económica | 2066548384 | 3895737055 | 800504016 | 69.17 | 64283635712 | 2020 | Vigente |
+| '1218T4L0027 | Proyecto Costero Terrestre | Proyecto de Inversión de Infraestructura Económica | 666647364 | 191732280 | 30250571 | 39.01 | 23750527425 | 2020 | Vigente |
+| '1218T4L0028 | Proyecto Aceite y Gas en Lutitas | Proyecto de Inversión de Infraestructura Económica | 2399928 | 67101199 | 12694124 | 25.49 | 19370068422 | 2020 | Vigente |
+| '1318T4L0011 | Adquisición de nueve equipos de perforación terrestres | Proyecto de Inversión de Infraestructura Económica | 419335749 | 328671092 | 92211212 | 68.84 | 10434776398 | 2020 | Vigente |
 
 ### cp2022_ppi_pep.pdf
 
