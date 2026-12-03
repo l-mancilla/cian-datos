@@ -18,7 +18,7 @@
 | Repartido a pozos | 134.3 | 77% |
 | No asignado a pozos | 40.6 | 23% |
 
-- **Pozos con inversión estimada:** 3,582 · proyectos repartidos: 117
+- **Pozos con inversión estimada:** 3,493 · proyectos repartidos: 117
 
 ### Lo no asignado, por motivo
 

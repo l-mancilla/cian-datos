@@ -43,6 +43,7 @@ def main():
             origen[mes] = a.name
         for f in filas:
             f["tipo_contractual"] = f["tipo_contractual"].replace("Asignacion", "Asignación")
+            f["nombre_pozo"] = f["nombre_pozo"].upper()   # SENER escribe "Ogarrio-1411" unos meses y "OGARRIO-1411" otros
             k = (f["fecha"][:7], f["nombre_pozo"], f["denominacion"])
             if k in serie:
                 previo = serie[k]

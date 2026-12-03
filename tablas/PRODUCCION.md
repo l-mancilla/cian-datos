@@ -3,7 +3,7 @@
 Generado con `scripts/serie_produccion_pozo.py` a partir de 9 archivo(s) de `catalogos/sener/produccion_pozo/`.
 
 - **Meses:** 2026-01 a 2026-10 (10 meses)
-- **Pozos distintos:** 7,863 · con dato en todos los meses: 4,852
+- **Pozos distintos:** 7,773 · con dato en todos los meses: 4,910
 - **Filas:** 64,606 en `tablas/produccion_pozo_mensual.csv.gz` (pozo, mes y título; un pozo puede reportar bajo dos títulos en el mismo mes)
 
 | Mes | Pozos | Petróleo (bls) | Condensado (bls) | Agua (bls) | Gas asociado (MMpc) | Gas no asociado (MMpc) | Archivo |

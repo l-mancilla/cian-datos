@@ -7,6 +7,7 @@ Procesamiento de información **pública** de Pemex para la bóveda CIAN (el an�
 - `textos/`: texto por contrato, una línea JSON por página (`.jsonl.gz`).
 - `bitacora/`: tiempo, páginas y páginas con OCR por contrato.
 - `fuentes/hacienda/`: Cuenta Pública y PEF (PDF y texto) con la inversión por proyecto de Pemex Exploración y Producción.
-- `tablas/`: entidades y partidas de los contratos, inversión por proyecto y su liga con campos (`tablas/INVERSION.md`).
+- `tablas/`: entidades y partidas de los contratos, producción mensual por pozo (`tablas/PRODUCCION.md`), inversión por proyecto y su liga con campos (`tablas/INVERSION.md`) e inversión estimada por pozo (`tablas/INVERSION_POZO.md`).
+- `lago/`: las mismas tablas en Parquet, con ids estables por pozo, campo, título y proyecto, y agregados por campo. Se reconstruye con `scripts/construir_lago.py` (requiere `duckdb`). Ver `lago/LAGO.md`.
 
 Fuente: https://aplicaciones.pemex.com/pemexpass/ppc/ — documentos públicos publicados por Pemex.

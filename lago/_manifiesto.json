@@ -1,0 +1,311 @@
+{
+ "esquema_version": 1,
+ "generado": "2026-12-03",
+ "tablas": {
+  "produccion/pozos": {
+   "archivo": "lago/produccion/pozos.parquet",
+   "filas": 64606,
+   "bytes": 1246896,
+   "sha256": "e46add907abce1fbb2827afeb083e720f5c60e7db0896ae7f3cd50cbb93a4190",
+   "descripcion": "Producción mensual por pozo y título (SENER). Un pozo puede reportar bajo dos títulos en el mismo mes.",
+   "columnas": {
+    "pozo_id": "BIGINT",
+    "campo_id": "BIGINT",
+    "titulo_id": "BIGINT",
+    "pozo": "VARCHAR",
+    "campo": "VARCHAR",
+    "denominacion": "VARCHAR",
+    "tipo_contractual": "VARCHAR",
+    "fecha": "DATE",
+    "petroleo_bls": "DOUBLE",
+    "condensado_bls": "DOUBLE",
+    "agua_bls": "DOUBLE",
+    "gas_asociado_mmpc": "DOUBLE",
+    "gas_no_asociado_mmpc": "DOUBLE"
+   }
+  },
+  "produccion/campos": {
+   "archivo": "lago/produccion/campos.parquet",
+   "filas": 3528,
+   "bytes": 78089,
+   "sha256": "80c75b40c9b62daea2763a16a09eb8ee3d692f648fc9cafd1fbeaab2f6b29c75",
+   "descripcion": "Agregado mensual por campo, calculado de produccion/pozos.",
+   "columnas": {
+    "campo_id": "BIGINT",
+    "campo": "VARCHAR",
+    "fecha": "DATE",
+    "pozos": "BIGINT",
+    "petroleo_bls": "DOUBLE",
+    "condensado_bls": "DOUBLE",
+    "agua_bls": "DOUBLE",
+    "gas_asociado_mmpc": "DOUBLE",
+    "gas_no_asociado_mmpc": "DOUBLE"
+   }
+  },
+  "produccion/titulos": {
+   "archivo": "lago/produccion/titulos.parquet",
+   "filas": 2718,
+   "bytes": 62153,
+   "sha256": "0a6135061b57d680603a04d5afe1d9d0f9185405d1265b9d5aaa63c0bc058040",
+   "descripcion": "Agregado mensual por título (asignación o contrato).",
+   "columnas": {
+    "titulo_id": "BIGINT",
+    "titulo": "VARCHAR",
+    "fecha": "DATE",
+    "pozos": "BIGINT",
+    "petroleo_bls": "DOUBLE",
+    "condensado_bls": "DOUBLE",
+    "agua_bls": "DOUBLE",
+    "gas_asociado_mmpc": "DOUBLE",
+    "gas_no_asociado_mmpc": "DOUBLE"
+   }
+  },
+  "reservas/campos": {
+   "archivo": "lago/reservas/campos.parquet",
+   "filas": 2127,
+   "bytes": 40616,
+   "sha256": "7bbf3fba227128676bf585c5b81c0fb5727762463576b4b794bca7bac19a01e4",
+   "descripcion": "Reservas por campo y categoría (SENER, evaluación al 1 de enero de 2024).",
+   "columnas": {
+    "campo_id": "BIGINT",
+    "campo": "VARCHAR",
+    "operador": "VARCHAR",
+    "categoria": "VARCHAR",
+    "aceite_mmb": "DOUBLE",
+    "gas_mmmpc": "DOUBLE",
+    "condensado_mmb": "DOUBLE",
+    "pce_mmbpce": "DOUBLE"
+   }
+  },
+  "inversion/cuenta_publica": {
+   "archivo": "lago/inversion/cuenta_publica.parquet",
+   "filas": 491,
+   "bytes": 25784,
+   "sha256": "8bb55e33d5de05a8cebb0f368b1a2d21d5a99223ebfcac06e241896eefbd905f",
+   "descripcion": "Inversión por proyecto y año de Cuenta Pública (pesos corrientes).",
+   "columnas": {
+    "proyecto_id": "BIGINT",
+    "anio": "INTEGER",
+    "clave": "VARCHAR",
+    "tipo": "VARCHAR",
+    "nombre": "VARCHAR",
+    "entidad": "VARCHAR",
+    "inicio": "VARCHAR",
+    "fin": "VARCHAR",
+    "inversion_total": "DOUBLE",
+    "aprobado": "DOUBLE",
+    "modificado": "DOUBLE",
+    "pagado": "DOUBLE",
+    "avance_fin_pag_apr": "DOUBLE",
+    "avance_fin_pag_mod": "DOUBLE",
+    "avance_fisico_programado": "DOUBLE",
+    "avance_fisico_real": "DOUBLE",
+    "avance_fisico_acumulado": "DOUBLE",
+    "programa_presupuestario": "VARCHAR"
+   }
+  },
+  "inversion/pef": {
+   "archivo": "lago/inversion/pef.parquet",
+   "filas": 274,
+   "bytes": 28725,
+   "sha256": "823a9a232b2a27e80b2784c78276c5787def8a197f9954fe66800168282ec7ff",
+   "descripcion": "Proyectos del PEF: descripción y flujo estimado por año.",
+   "columnas": {
+    "proyecto_id": "BIGINT",
+    "anio_pef": "INTEGER",
+    "seccion": "VARCHAR",
+    "clave": "VARCHAR",
+    "nombre": "VARCHAR",
+    "descripcion": "VARCHAR",
+    "entidad_federativa": "VARCHAR",
+    "tipo": "VARCHAR",
+    "costo_total": "DOUBLE",
+    "anios_anteriores": "DOUBLE",
+    "flujo_anio": "DOUBLE",
+    "flujo_anio_mas_1": "DOUBLE",
+    "flujo_anio_mas_2": "DOUBLE",
+    "flujo_anio_mas_3_y_despues": "DOUBLE",
+    "monto_asignado": "DOUBLE",
+    "recursos_fiscales": "DOUBLE",
+    "recursos_propios": "DOUBLE"
+   }
+  },
+  "inversion/proyecto_campo": {
+   "archivo": "lago/inversion/proyecto_campo.parquet",
+   "filas": 238,
+   "bytes": 13464,
+   "sha256": "8481d7c8ecf546a0ae50712657914450f386ca0f3b63a393a7e88bf43172cc56",
+   "descripcion": "Liga proyecto → título → campo, con método y evidencia.",
+   "columnas": {
+    "proyecto_id": "BIGINT",
+    "campo_id": "BIGINT",
+    "titulo_id": "BIGINT",
+    "clave": "VARCHAR",
+    "proyecto": "VARCHAR",
+    "asignacion": "VARCHAR",
+    "campo": "VARCHAR",
+    "metodo": "VARCHAR",
+    "evidencia": "VARCHAR"
+   }
+  },
+  "inversion/pozo_estimada": {
+   "archivo": "lago/inversion/pozo_estimada.parquet",
+   "filas": 4641,
+   "bytes": 165912,
+   "sha256": "950cdf09a06ed9c53d33cc38c02af3ba6fc7dbd460dd7e75d22a898e71b1eeef",
+   "descripcion": "ESTIMACIÓN: pagado 2025 por proyecto repartido entre sus pozos según producción (ver tablas/INVERSION_POZO.md).",
+   "columnas": {
+    "pozo_id": "BIGINT",
+    "campo_id": "BIGINT",
+    "titulo_id": "BIGINT",
+    "proyecto_id": "BIGINT",
+    "anio_inversion": "INTEGER",
+    "pozo": "VARCHAR",
+    "campo": "VARCHAR",
+    "denominacion": "VARCHAR",
+    "clave_proyecto": "VARCHAR",
+    "proyecto": "VARCHAR",
+    "pagado_proyecto": "DOUBLE",
+    "metodo_liga": "VARCHAR",
+    "produccion_bpce": "DOUBLE",
+    "participacion": "DOUBLE",
+    "inversion_estimada": "DOUBLE"
+   }
+  },
+  "contratos/contratos": {
+   "archivo": "lago/contratos/contratos.parquet",
+   "filas": 1931,
+   "bytes": 33221,
+   "sha256": "6c2446dc4301c43d21803193cca71b497a850de062281cd6079b8926121f9533",
+   "descripcion": "Contratos vigentes de Pemex con liga al PDF público (sin RFC ni montos).",
+   "columnas": {
+    "id": "VARCHAR",
+    "contrato": "VARCHAR",
+    "tipo_abastecimiento": "VARCHAR",
+    "eps": "VARCHAR",
+    "mb_pdf": "DOUBLE",
+    "url_pdf": "VARCHAR"
+   }
+  },
+  "contratos/entidades": {
+   "archivo": "lago/contratos/entidades.parquet",
+   "filas": 518,
+   "bytes": 9729,
+   "sha256": "c0d2d0a8d0af3e403fe81e27a3f146ccca7c8d22937a868c3bce7a470d9f9122",
+   "descripcion": "Entidades (pozos, plataformas, campos…) mencionadas en los contratos.",
+   "columnas": {
+    "entidad_id": "VARCHAR",
+    "tipo": "VARCHAR",
+    "nombre": "VARCHAR",
+    "campo_id": "BIGINT",
+    "campo": "VARCHAR",
+    "asignacion_o_contrato": "VARCHAR",
+    "clase": "VARCHAR",
+    "estado": "VARCHAR",
+    "utm_x": "DOUBLE",
+    "utm_y": "DOUBLE",
+    "fuente_coordenadas": "VARCHAR",
+    "validacion": "VARCHAR"
+   }
+  },
+  "contratos/contrato_entidad": {
+   "archivo": "lago/contratos/contrato_entidad.parquet",
+   "filas": 525,
+   "bytes": 24551,
+   "sha256": "024b1371bba7f618a5613b6677010b95e7f933fcb16558dbf08be97567457a0d",
+   "descripcion": "Menciones de cada entidad en cada contrato.",
+   "columnas": {
+    "contrato": "VARCHAR",
+    "entidad_id": "VARCHAR",
+    "tipo": "VARCHAR",
+    "menciones": "INTEGER",
+    "paginas": "VARCHAR",
+    "contexto": "VARCHAR"
+   }
+  },
+  "contratos/partidas": {
+   "archivo": "lago/contratos/partidas.parquet",
+   "filas": 811,
+   "bytes": 26990,
+   "sha256": "1d9e0af1e8aa1dc2e24f2169d67c0122409774a73d8af4f919a40a30445d5063",
+   "descripcion": "Partidas de precios unitarios extraídas de los anexos.",
+   "columnas": {
+    "contrato": "VARCHAR",
+    "pagina": "INTEGER",
+    "metodo": "VARCHAR",
+    "clave": "VARCHAR",
+    "concepto": "VARCHAR",
+    "unidad": "VARCHAR",
+    "cantidad": "DOUBLE",
+    "precio_unitario": "DOUBLE",
+    "importe": "DOUBLE"
+   }
+  },
+  "dim/campos": {
+   "archivo": "lago/dim/campos.parquet",
+   "filas": 717,
+   "bytes": 18757,
+   "sha256": "1d23da153395a728c6a969b4593604c4512a27c56425bd071b3e607512de8994",
+   "descripcion": "Campos: id, nombre más frecuente y en qué fuentes aparecen.",
+   "columnas": {
+    "campo_id": "BIGINT",
+    "campo": "VARCHAR",
+    "nombres_fuente": "VARCHAR[]",
+    "en_produccion": "BOOLEAN",
+    "en_reservas": "BOOLEAN",
+    "en_inversion": "BOOLEAN"
+   }
+  },
+  "dim/pozos": {
+   "archivo": "lago/dim/pozos.parquet",
+   "filas": 7773,
+   "bytes": 141938,
+   "sha256": "5822942f8b6d1a4fe32f90d12ca7f51bf8adf0d8ef1d1c047e77b29f2a170274",
+   "descripcion": "Pozos con producción reportada: campo, títulos y meses con dato.",
+   "columnas": {
+    "pozo_id": "BIGINT",
+    "pozo": "VARCHAR",
+    "campo_id": "BIGINT",
+    "campo": "VARCHAR",
+    "titulos": "VARCHAR[]",
+    "primer_mes": "DATE",
+    "ultimo_mes": "DATE",
+    "meses_con_dato": "BIGINT"
+   }
+  },
+  "dim/titulos": {
+   "archivo": "lago/dim/titulos.parquet",
+   "filas": 955,
+   "bytes": 17628,
+   "sha256": "f08ed73daf591669d62f1fe9345cc861a728cb8d988645eb22ab92b1741f0bad",
+   "descripcion": "Títulos (asignaciones y contratos) con producción o en el catálogo de asignaciones de SENER.",
+   "columnas": {
+    "titulo_id": "BIGINT",
+    "titulo": "VARCHAR",
+    "nombre": "VARCHAR",
+    "tipo_contractual": "VARCHAR",
+    "tipo_asignacion": "VARCHAR",
+    "actividad_derecho": "VARCHAR",
+    "clase": "VARCHAR",
+    "estado": "VARCHAR",
+    "fecha_otorgamiento": "VARCHAR",
+    "vigencia": "VARCHAR",
+    "vencimiento_vigencia": "VARCHAR",
+    "con_produccion": "BOOLEAN"
+   }
+  },
+  "dim/proyectos": {
+   "archivo": "lago/dim/proyectos.parquet",
+   "filas": 179,
+   "bytes": 5064,
+   "sha256": "36a06b5b427e5c55c2bf1d00042c4b8e51d5bc5fed9ff5d5f122588f7ba4a225",
+   "descripcion": "Proyectos de inversión (clave de cartera de Hacienda).",
+   "columnas": {
+    "proyecto_id": "BIGINT",
+    "clave": "VARCHAR",
+    "nombre": "VARCHAR",
+    "anios_cuenta_publica": "INTEGER[]"
+   }
+  }
+ }
+}
