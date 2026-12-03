@@ -31,6 +31,17 @@ Generado con `scripts/construir_lago.py` desde `tablas/` y `catalogos/sener/`. N
 | `dim/titulos.parquet` | 447 | 19 | Títulos (asignaciones y contratos) con producción o en el catálogo de asignaciones de SENER. |
 | `dim/proyectos.parquet` | 179 | 5 | Proyectos de inversión (clave de cartera de Hacienda). |
 
+## Geografía (de los contratos)
+
+Generada con `scripts/extraer_coordenadas.py` (ver `tablas/COORDENADAS.md`). Geometría en WGS84 (EPSG:4326).
+
+| Archivo | Filas | KB |
+|---|---:|---:|
+| `geo/areas_contractuales.geojson` | 10 | 4 |
+| `geo/areas_contractuales.parquet` | 10 | 2 |
+| `geo/puntos_contratos.geojson` | 4,775 | 1,823 |
+| `geo/puntos_contratos.parquet` | 4,824 | 244 |
+
 ## Textos de contratos
 
 Generados con `scripts/construir_lago_textos.py`. 1,921 contratos, 527,428 páginas (37,218 con OCR, 15,999 pendientes).

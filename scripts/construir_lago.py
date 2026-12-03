@@ -198,6 +198,14 @@ def main():
           "- **Versiones:** cada commit es una versión; `_manifiesto.json` guarda filas, bytes, sha256 y esquema de cada tabla.", "",
           "## Tablas", "", "| Tabla | Filas | KB | Contenido |", "|---|---:|---:|---|"]
     md += [f"| `{k}.parquet` | {v['filas']:,} | {v['bytes'] / 1024:,.0f} | {v['descripcion']} |" for k, v in man["tablas"].items()]
+    if (LAGO / "geo").exists():
+        md += ["", "## Geografía (de los contratos)", "",
+               "Generada con `scripts/extraer_coordenadas.py` (ver `tablas/COORDENADAS.md`). Geometría en WGS84 (EPSG:4326).", "",
+               "| Archivo | Filas | KB |", "|---|---:|---:|"]
+        for f in sorted((LAGO / "geo").glob("*")):
+            filas = con.execute(f"select count(*) from '{f}'").fetchone()[0] if f.suffix == ".parquet" else \
+                    len(json.loads(f.read_text(encoding="utf-8"))["features"])
+            md.append(f"| `geo/{f.name}` | {filas:,} | {f.stat().st_size / 1024:,.0f} |")
     mt = LAGO / "textos" / "_manifiesto.json"
     if mt.exists():
         t = json.loads(mt.read_text(encoding="utf-8"))
