@@ -15,14 +15,18 @@ SISTEMA=/etc/ssl/certs/ca-certificates.crt
 PAQUETE=$OUT/paquete.pem
 R=$OUT/RESULTADO.md
 
+# etiqueta|URL. Las de años recientes siguen el patrón de las que sí existen (pueden no estar).
 URLS=(
-  "https://www.transparenciapresupuestaria.gob.mx/Datos-Abiertos"
-  "https://www.transparenciapresupuestaria.gob.mx/Obra-Publica-Abierta"
-  "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/OPA/2021/proyectos_opa.csv"
-  "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/OPA/2025/proyectos_opa.csv"
-  "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/OPA/2026/proyectos_opa.csv"
-  "https://www.ppef.hacienda.gob.mx/work/models/GYPPF25Q/PPEF2025/lurbgnma/docs/52/r52_t9g_pie.pdf"
-  "https://www.cuentapublica.hacienda.gob.mx/work/models/CP/2022/tomo/VIII/Print.52T9G.04.INVAPECD.pdf"
+  "datos_abiertos.html|https://www.transparenciapresupuestaria.gob.mx/Datos-Abiertos"
+  "obra_publica_abierta.html|https://www.transparenciapresupuestaria.gob.mx/Obra-Publica-Abierta"
+  "opa_2021.csv|https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/OPA/2021/proyectos_opa.csv"
+  "opa_2025.csv|https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/OPA/2025/proyectos_opa.csv"
+  "pie_ppef2025_pep.pdf|https://www.ppef.hacienda.gob.mx/work/models/GYPPF25Q/PPEF2025/lurbgnma/docs/52/r52_t9g_pie.pdf"
+  "pie_pef2021_pep.pdf|https://www.pef.hacienda.gob.mx/work/models/PEF2021/docs/52/r52_t9g_pie.pdf"
+  "pie_pef2026_pep.pdf|https://www.pef.hacienda.gob.mx/work/models/PEF2026/docs/52/r52_t9g_pie.pdf"
+  "cp2022_ppi_pep.pdf|https://www.cuentapublica.hacienda.gob.mx/work/models/CP/2022/tomo/VIII/Print.52T9G.04.INVAPECD.pdf"
+  "cp2024_ppi_pep.pdf|https://www.cuentapublica.hacienda.gob.mx/work/models/CP/2024/tomo/VIII/Print.52T9G.04.INVAPECD.pdf"
+  "cp2025_ppi_pep.pdf|https://www.cuentapublica.hacienda.gob.mx/work/models/CP/2025/tomo/VIII/Print.52T9G.04.INVAPECD.pdf"
 )
 
 intermedios() {  # baja la cadena de CA Issuers del certificado de $1 hasta 3 niveles, en PEM
@@ -50,7 +54,8 @@ intermedios() {  # baja la cadena de CA Issuers del certificado de $1 hasta 3 ni
   echo '| URL | Resultado |'; echo '|---|---|'
 } > "$R"
 FALLA=0
-for u in "${URLS[@]}"; do
+for e in "${URLS[@]}"; do
+  u=${e#*|}
   res=$(curl -sS -o /dev/null -m 60 -A "$UA" -w 'HTTP %{http_code}' "$u" 2>&1 | tail -1)
   echo "| $u | $res |" >> "$R"
   case "$res" in "HTTP 2"*) ;; *) FALLA=1 ;; esac
@@ -69,10 +74,10 @@ else
 fi
 
 { echo; echo "## 3. Descargas"; echo; echo '| URL | Resultado | Archivo |'; echo '|---|---|---|'; } >> "$R"
-for u in "${URLS[@]}"; do
-  f="$ARCH/$(basename "${u%%\?*}")"
-  case "$u" in */Datos-Abiertos|*/Obra-Publica-Abierta) f="$f.html" ;; esac
+for e in "${URLS[@]}"; do
+  u=${e#*|}; f="$ARCH/${e%%|*}"
   res=$(curl -sS -L -m 300 -A "$UA" "${CURL_CA[@]}" -o "$f" -w 'HTTP %{http_code} · %{size_download} B · %{content_type}' "$u" 2>&1 | tail -1)
+  case "$res" in "HTTP 200"*) ;; *) rm -f "$f" ;; esac   # no guardar páginas de error
   echo "| $u | $res | \`$(basename "$f")\` |" >> "$R"
 done
 
@@ -88,6 +93,8 @@ done
 for f in "$ARCH"/*.pdf; do
   [ -s "$f" ] || continue
   { echo; echo "### $(basename "$f")"; echo; echo "- $(pdfinfo "$f" 2>/dev/null | grep -E '^Pages' || echo '(no es PDF)')"
+    pdftotext -layout "$f" "$OUT/${f##*/}.txt" 2>/dev/null
+    echo "- Texto completo: \`prueba/hacienda/${f##*/}.txt\`"
     echo; echo '```'; pdftotext -layout -l 2 "$f" - 2>/dev/null | grep -v '^\s*$' | head -40 | cut -c1-220; echo '```'
   } >> "$R"
 done
