@@ -84,11 +84,23 @@ done
 { echo; echo "## 4. Contenido"; } >> "$R"
 for f in "$ARCH"/*.csv; do
   [ -s "$f" ] || continue
-  { echo; echo "### $(basename "$f")"; echo; echo "- Filas: $(wc -l < "$f")"
-    echo "- Columnas: \`$(head -1 "$f" | iconv -f latin1 -t utf-8 2>/dev/null | head -c 1500)\`"
-    echo "- Filas de Pemex Exploración y Producción: $(iconv -f latin1 -t utf-8 "$f" 2>/dev/null | grep -ciE 'Pemex Exploraci|T9G')"
-    echo; echo '```'; iconv -f latin1 -t utf-8 "$f" 2>/dev/null | grep -iE 'Pemex Exploraci|T9G' | head -3 | cut -c1-600; echo '```'
-  } >> "$R"
+  # resumen sin las columnas de datos personales (nombre, correo y teléfono de quien administra el proyecto)
+  python3 -I - "$f" >> "$R" <<'PY'
+import csv, io, sys
+from pathlib import Path
+f = Path(sys.argv[1]); b = f.read_bytes()
+try: t = b.decode("utf-8-sig")
+except UnicodeDecodeError: t = b.decode("latin-1")
+filas = list(csv.DictReader(io.StringIO(t)))
+cols = list(filas[0].keys()) if filas else []
+pers = [c for c in cols if c.endswith("_ADMIN")]
+pep = [r for r in filas if r.get("ID_UR") == "T9G"]
+mostrar = ["CVE_CARTERA", "NOMBRE_PPI", "DESCRIPCION_TIPO_PPI", "APROBADO", "MODIFICADO", "EJERCIDO", "AVANCE_FISICO", "COSTO_TOTAL_INVERSION", "CICLO", "ESTATUS_OPERACION"]
+print(f"\n### {f.name}\n\n- Filas: {len(filas):,} · de Pemex Exploración y Producción (UR T9G): {len(pep)}")
+print(f"- Columnas ({len(cols)}): `{', '.join(c for c in cols if c not in pers)}`; se omiten {len(pers)} columnas con datos de contacto de servidores públicos")
+print("\n| " + " | ".join(mostrar) + " |\n|" + "---|" * len(mostrar))
+for r in pep[:30]: print("| " + " | ".join((r.get(c) or "").replace("|", "/")[:60] for c in mostrar) + " |")
+PY
 done
 for f in "$ARCH"/*.pdf; do
   [ -s "$f" ] || continue
