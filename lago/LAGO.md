@@ -28,8 +28,17 @@ Generado con `scripts/construir_lago.py` desde `tablas/` y `catalogos/sener/`. N
 | `contratos/partidas.parquet` | 811 | 26 | Partidas de precios unitarios extraídas de los anexos. |
 | `dim/campos.parquet` | 717 | 18 | Campos: id, nombre más frecuente y en qué fuentes aparecen. |
 | `dim/pozos.parquet` | 7,773 | 139 | Pozos con producción reportada: campo, títulos y meses con dato. |
-| `dim/titulos.parquet` | 955 | 17 | Títulos (asignaciones y contratos) con producción o en el catálogo de asignaciones de SENER. |
+| `dim/titulos.parquet` | 447 | 19 | Títulos (asignaciones y contratos) con producción o en el catálogo de asignaciones de SENER. |
 | `dim/proyectos.parquet` | 179 | 5 | Proyectos de inversión (clave de cartera de Hacienda). |
+
+## Textos de contratos
+
+Generados con `scripts/construir_lago_textos.py`. 1,921 contratos, 527,428 páginas (37,218 con OCR, 15,999 pendientes).
+
+- **Páginas:** 19 partes `paginas-NNN.parquet` (208 MB) en el [release `lago-textos`](https://github.com/l-mancilla/cian-datos/releases/tag/lago-textos), no en git. Cada parte tiene contratos completos en orden de número.
+- **Índice:** `lago/textos/contratos.parquet` dice en qué parte está cada contrato; `lago/textos/_manifiesto.json` guarda el rango de contratos, filas y sha256 de cada parte.
+- **Consulta de un contrato:** buscar su `archivo` en el índice y leer solo esa parte.
+- **Búsqueda de texto:** recorrer todas las partes (`paginas-*.parquet`) tarda unos 2 s en local.
 
 ## Consulta
 

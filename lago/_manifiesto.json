@@ -244,8 +244,8 @@
   "dim/campos": {
    "archivo": "lago/dim/campos.parquet",
    "filas": 717,
-   "bytes": 18757,
-   "sha256": "1d23da153395a728c6a969b4593604c4512a27c56425bd071b3e607512de8994",
+   "bytes": 18755,
+   "sha256": "716c22949ea14f74757a79a4cb66938d669c4754a25ca13818ef83b097081fc5",
    "descripcion": "Campos: id, nombre más frecuente y en qué fuentes aparecen.",
    "columnas": {
     "campo_id": "BIGINT",
@@ -275,9 +275,9 @@
   },
   "dim/titulos": {
    "archivo": "lago/dim/titulos.parquet",
-   "filas": 955,
-   "bytes": 17628,
-   "sha256": "f08ed73daf591669d62f1fe9345cc861a728cb8d988645eb22ab92b1741f0bad",
+   "filas": 447,
+   "bytes": 19476,
+   "sha256": "8c20f9c086b0e737be4b420c11487724b424fd0ed0e2dfd533fe40b4b92c5e6f",
    "descripcion": "Títulos (asignaciones y contratos) con producción o en el catálogo de asignaciones de SENER.",
    "columnas": {
     "titulo_id": "BIGINT",
@@ -288,10 +288,12 @@
     "actividad_derecho": "VARCHAR",
     "clase": "VARCHAR",
     "estado": "VARCHAR",
+    "municipios": "VARCHAR[]",
     "fecha_otorgamiento": "VARCHAR",
     "vigencia": "VARCHAR",
     "vencimiento_vigencia": "VARCHAR",
-    "con_produccion": "BOOLEAN"
+    "con_produccion": "BOOLEAN",
+    "aviso": "VARCHAR"
    }
   },
   "dim/proyectos": {

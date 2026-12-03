@@ -119,29 +119,39 @@ TABLAS = {
             select campo_id, campo, 'produccion' fuente from 'lago/produccion/pozos.parquet'
             union all select campo_id, campo, 'reservas' from 'lago/reservas/campos.parquet'
             union all select campo_id, campo, 'inversion' from 'lago/inversion/proyecto_campo.parquet' where campo_id is not null)
-        select campo_id, mode(campo) campo, list(distinct campo order by campo) nombres_fuente,
+        select campo_id, first(campo order by (fuente = 'produccion') desc, campo) campo, list(distinct campo order by campo) nombres_fuente,
                bool_or(fuente = 'produccion') en_produccion, bool_or(fuente = 'reservas') en_reservas,
                bool_or(fuente = 'inversion') en_inversion
         from n group by campo_id order by campo_id""",
         "Campos: id, nombre más frecuente y en qué fuentes aparecen."),
     "dim/pozos": ("""
-        select pozo_id, any_value(pozo) pozo, mode(campo_id) campo_id, mode(campo) campo,
+        select pozo_id, any_value(pozo) pozo, first(campo_id order by fecha desc, campo) campo_id, first(campo order by fecha desc, campo) campo,
                list(distinct denominacion order by denominacion) titulos, min(fecha) primer_mes, max(fecha) ultimo_mes,
                count(distinct fecha) meses_con_dato
         from 'lago/produccion/pozos.parquet' group by pozo_id order by pozo_id""",
         "Pozos con producción reportada: campo, títulos y meses con dato."),
     "dim/titulos": (f"""
-        with p as (select titulo_id, clave_titulo(denominacion) titulo, mode(denominacion) denominacion,
-                          mode(tipo_contractual) tipo_contractual
+        with p as (select titulo_id, clave_titulo(denominacion) titulo, first(denominacion order by fecha desc, denominacion) denominacion,
+                          first(tipo_contractual order by fecha desc, tipo_contractual) tipo_contractual
                    from 'lago/produccion/pozos.parquet' group by all),
-             a as (select eid('titulo', clave_titulo(ultimo_nombre_asignacion)) titulo_id,
-                          clave_titulo(ultimo_nombre_asignacion) titulo, ultimo_nombre_asignacion, tipo, actividad_derecho,
-                          clase, estado, fecha_otorgamiento, vigencia, vencimiento_vigencia
-                   from {csv(f'{C}/titulos_asignacion_desarrollo_propio_oct26.csv')})
+             -- el catálogo trae una fila por asignación, estado y municipio: se junta en una por asignación
+             a0 as (select eid('titulo', clave_titulo(ultimo_nombre_asignacion)) titulo_id,
+                          clave_titulo(ultimo_nombre_asignacion) titulo, ultimo_nombre_asignacion,
+                          min(tipo) tipo, min(actividad_derecho) actividad_derecho, min(clase) clase,
+                          string_agg(distinct estado, ' | ' order by estado) estado,
+                          list(distinct municipios order by municipios) filter (municipios <> 'No aplica') municipios,
+                          min(fecha_otorgamiento) fecha_otorgamiento, min(vigencia) vigencia, min(vencimiento_vigencia) vencimiento_vigencia
+                   from {csv(f'{C}/titulos_asignacion_desarrollo_propio_oct26.csv')} group by all),
+             -- una misma clave con dos asignaciones distintas (p. ej. AE-0187: Campo Lacamango y LLAVE 4) es un error
+             -- de la fuente: no se juntan; cada una toma un id de su nombre completo y queda el aviso
+             a as (select * exclude (n) replace (
+                          case when n > 1 then eid('titulo', clave(ultimo_nombre_asignacion)) else titulo_id end as titulo_id),
+                          case when n > 1 then 'clave repetida en el catálogo de SENER: no se liga con producción por clave' end aviso
+                   from (select *, count(*) over (partition by titulo_id) n from a0))
         select coalesce(p.titulo_id, a.titulo_id) titulo_id, coalesce(p.titulo, a.titulo) titulo,
                coalesce(a.ultimo_nombre_asignacion, p.denominacion) nombre, p.tipo_contractual, a.tipo tipo_asignacion,
-               a.actividad_derecho, a.clase, a.estado, a.fecha_otorgamiento, a.vigencia, a.vencimiento_vigencia,
-               p.titulo_id is not null con_produccion
+               a.actividad_derecho, a.clase, a.estado, a.municipios, a.fecha_otorgamiento, a.vigencia, a.vencimiento_vigencia,
+               p.titulo_id is not null con_produccion, a.aviso
         from p full join a using (titulo_id) order by titulo_id""",
         "Títulos (asignaciones y contratos) con producción o en el catálogo de asignaciones de SENER."),
     "dim/proyectos": ("""
@@ -166,7 +176,8 @@ def main():
 
     # comprobaciones: ids sin colisión y totales que cuadran con las fuentes
     errores = []
-    for tabla, col, nom in [("dim/pozos", "pozo_id", "pozo"), ("dim/campos", "campo_id", "campo")]:
+    for tabla, col, nom in [("dim/pozos", "pozo_id", "pozo"), ("dim/campos", "campo_id", "campo"),
+                            ("dim/titulos", "titulo_id", "titulo"), ("dim/proyectos", "proyecto_id", "clave")]:
         n = con.execute(f"select count(*) - count(distinct {col}) from 'lago/{tabla}.parquet'").fetchone()[0]
         if n: errores.append(f"{tabla}: {n} ids repetidos")
     a, b = con.execute("""select (select sum(petroleo_bls) from 'lago/produccion/pozos.parquet'),
@@ -187,6 +198,17 @@ def main():
           "- **Versiones:** cada commit es una versión; `_manifiesto.json` guarda filas, bytes, sha256 y esquema de cada tabla.", "",
           "## Tablas", "", "| Tabla | Filas | KB | Contenido |", "|---|---:|---:|---|"]
     md += [f"| `{k}.parquet` | {v['filas']:,} | {v['bytes'] / 1024:,.0f} | {v['descripcion']} |" for k, v in man["tablas"].items()]
+    mt = LAGO / "textos" / "_manifiesto.json"
+    if mt.exists():
+        t = json.loads(mt.read_text(encoding="utf-8"))
+        md += ["", "## Textos de contratos", "",
+               f"Generados con `scripts/construir_lago_textos.py`. {t['totales']['contratos']:,} contratos, {t['totales']['paginas']:,} páginas "
+               f"({t['totales']['paginas_ocr']:,} con OCR, {t['totales']['paginas_pendientes']:,} pendientes).", "",
+               f"- **Páginas:** {len(t['partes'])} partes `paginas-NNN.parquet` ({sum(x['bytes'] for x in t['partes']) / 1e6:,.0f} MB) en el "
+               f"[release `lago-textos`]({t['release']}), no en git. Cada parte tiene contratos completos en orden de número.",
+               "- **Índice:** `lago/textos/contratos.parquet` dice en qué parte está cada contrato; `lago/textos/_manifiesto.json` guarda el rango de contratos, filas y sha256 de cada parte.",
+               "- **Consulta de un contrato:** buscar su `archivo` en el índice y leer solo esa parte.",
+               "- **Búsqueda de texto:** recorrer todas las partes (`paginas-*.parquet`) tarda unos 2 s en local."]
     md += ["", "## Consulta", "", "```sql",
            "-- DuckDB, local o directo desde GitHub (lee por rangos HTTP, sin bajar el archivo completo)",
            "select fecha, petroleo_bls from 'https://raw.githubusercontent.com/l-mancilla/cian-datos/main/lago/produccion/campos.parquet'",

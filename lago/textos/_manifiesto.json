@@ -1,0 +1,191 @@
+{
+ "esquema_version": 1,
+ "generado": "2026-12-03",
+ "release": "https://github.com/l-mancilla/cian-datos/releases/tag/lago-textos",
+ "columnas": {
+  "contrato": "VARCHAR",
+  "pagina": "INTEGER",
+  "metodo": "VARCHAR (capa | ocr | pendiente)",
+  "texto": "VARCHAR (nulo si la página no tiene texto)",
+  "caracteres": "INTEGER"
+ },
+ "partes": [
+  {
+   "archivo": "paginas-000.parquet",
+   "contrato_min": "412604853",
+   "contrato_max": "4600007543",
+   "filas": 25039,
+   "bytes": 13586300,
+   "sha256": "df09698208f1544ec241be17f5890c89f39972cd960a7aef7756834286db1533",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-000.parquet"
+  },
+  {
+   "archivo": "paginas-001.parquet",
+   "contrato_min": "4600007544",
+   "contrato_max": "4600007586",
+   "filas": 28378,
+   "bytes": 14183685,
+   "sha256": "c86379e9e71ac2ba1269525e1a988c6f71f75b249677c70d1bfc7c5fbbcb70fc",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-001.parquet"
+  },
+  {
+   "archivo": "paginas-002.parquet",
+   "contrato_min": "4600007587",
+   "contrato_max": "4600007615",
+   "filas": 21205,
+   "bytes": 10684528,
+   "sha256": "d6c2ffea94a178b11949f90883cae809656f6551cea7077b86ccb098c9434d09",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-002.parquet"
+  },
+  {
+   "archivo": "paginas-003.parquet",
+   "contrato_min": "4600007616",
+   "contrato_max": "4600007799",
+   "filas": 20663,
+   "bytes": 8613513,
+   "sha256": "491ba4577579d6da061b079d48fdd3c6135d1be3ace3bce7b15f9a6c3fbe6891",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-003.parquet"
+  },
+  {
+   "archivo": "paginas-004.parquet",
+   "contrato_min": "4600007800",
+   "contrato_max": "4600008049",
+   "filas": 21145,
+   "bytes": 9487139,
+   "sha256": "40682ab0ce3e2518ab7e1eac088a0fdc1c621556da929c0832ea7cc388b80e49",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-004.parquet"
+  },
+  {
+   "archivo": "paginas-005.parquet",
+   "contrato_min": "4600008050",
+   "contrato_max": "4700016157",
+   "filas": 23978,
+   "bytes": 7878154,
+   "sha256": "3ea9f3dbd3f1e218ffc3716469e9d553d3e92410ec1536635532549089f4276b",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-005.parquet"
+  },
+  {
+   "archivo": "paginas-006.parquet",
+   "contrato_min": "4700016158",
+   "contrato_max": "4700016322",
+   "filas": 31568,
+   "bytes": 9044954,
+   "sha256": "b326cbf09952aa38607dac616231cc56dc783f3b396e4d2f4573bc2eb643a903",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-006.parquet"
+  },
+  {
+   "archivo": "paginas-007.parquet",
+   "contrato_min": "4700016324",
+   "contrato_max": "4700016353",
+   "filas": 17936,
+   "bytes": 9757511,
+   "sha256": "2f09eb852571d3f18f5ad4b7f9a5cc9c7a063dfe2e0ae5907a2ac486de2b913b",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-007.parquet"
+  },
+  {
+   "archivo": "paginas-008.parquet",
+   "contrato_min": "4700016354",
+   "contrato_max": "5400036575",
+   "filas": 32631,
+   "bytes": 9176881,
+   "sha256": "a8d58a5b941fb7541fe972b9a56ababe0b556b3e65ed58b7f3d135e2f4e8646c",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-008.parquet"
+  },
+  {
+   "archivo": "paginas-009.parquet",
+   "contrato_min": "5400036576",
+   "contrato_max": "644014606",
+   "filas": 38899,
+   "bytes": 14223688,
+   "sha256": "b39e1940551c74e52db30faff74c3f874c76fe5606e2596addfef63d4eab844e",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-009.parquet"
+  },
+  {
+   "archivo": "paginas-010.parquet",
+   "contrato_min": "644014804",
+   "contrato_max": "648224855",
+   "filas": 35864,
+   "bytes": 10932003,
+   "sha256": "3ef90316ffdbc7f15b5c6a24ebedb3cda358e04e07f59ffa833cbadb7b192cb0",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-010.parquet"
+  },
+  {
+   "archivo": "paginas-011.parquet",
+   "contrato_min": "648224858",
+   "contrato_max": "650855803",
+   "filas": 40829,
+   "bytes": 13770283,
+   "sha256": "85ed0684fdb55f5946d63eaa39240d1878f5fcd7962445831b959977578bb767",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-011.parquet"
+  },
+  {
+   "archivo": "paginas-012.parquet",
+   "contrato_min": "650855804",
+   "contrato_max": "653025600",
+   "filas": 33411,
+   "bytes": 13250375,
+   "sha256": "d0031847ad057d3f833aa7b2c288817c7381ab615de08ac2f54ecb1aa39c6314",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-012.parquet"
+  },
+  {
+   "archivo": "paginas-013.parquet",
+   "contrato_min": "653025601",
+   "contrato_max": "654016808",
+   "filas": 27855,
+   "bytes": 12335283,
+   "sha256": "f89c4f448b39e9b28b74cb41125b6ec29e9ba5ff997f8fb997ef95dce359908b",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-013.parquet"
+  },
+  {
+   "archivo": "paginas-014.parquet",
+   "contrato_min": "654016809",
+   "contrato_max": "655006814",
+   "filas": 30457,
+   "bytes": 11910008,
+   "sha256": "3246a0729445529e1f1eafa2767061038b6669b5ca732e7e57a7ac10a08af81f",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-014.parquet"
+  },
+  {
+   "archivo": "paginas-015.parquet",
+   "contrato_min": "655006815",
+   "contrato_max": "658025609",
+   "filas": 30826,
+   "bytes": 11098162,
+   "sha256": "850416c85d671d3aa91d3ecbaeca4f3a2031e6d7fd2e3ad98ea1cd446cb3f4e0",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-015.parquet"
+  },
+  {
+   "archivo": "paginas-016.parquet",
+   "contrato_min": "658025610",
+   "contrato_max": "658225816",
+   "filas": 28227,
+   "bytes": 11410639,
+   "sha256": "1aaf9d552e91f82d0587ed07c13d17b97ec3d060492a06a32e51473803930639",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-016.parquet"
+  },
+  {
+   "archivo": "paginas-017.parquet",
+   "contrato_min": "658225817",
+   "contrato_max": "658815802",
+   "filas": 25589,
+   "bytes": 12490612,
+   "sha256": "4ba6b8753a83c5235dce8e459fed8d1c3eaa60070ee172a6c772be4c85508df3",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-017.parquet"
+  },
+  {
+   "archivo": "paginas-018.parquet",
+   "contrato_min": "658815803",
+   "contrato_max": "PMX20251984",
+   "filas": 12928,
+   "bytes": 4664224,
+   "sha256": "e79aa616c4b61a54ae847dae222286e435885554aa795ab70ae1841c9f6ce158",
+   "url": "https://github.com/l-mancilla/cian-datos/releases/download/lago-textos/paginas-018.parquet"
+  }
+ ],
+ "totales": {
+  "contratos": 1921,
+  "paginas": 527428,
+  "paginas_ocr": 37218,
+  "paginas_pendientes": 15999
+ }
+}
