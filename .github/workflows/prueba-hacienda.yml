@@ -1,0 +1,31 @@
+name: Prueba de descarga de Hacienda
+
+# Solo manual. Prueba si se pueden bajar datos de inversión de Transparencia Presupuestaria,
+# PEF y Cuenta Pública desde Actions (ver scripts/prueba_hacienda.sh).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Instalar poppler
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Probar descargas
+        run: bash scripts/prueba_hacienda.sh
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: hacienda, path: prueba/hacienda/archivos, retention-days: 7, if-no-files-found: ignore }
+      - name: Guardar el resultado en el repo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add prueba/hacienda/RESULTADO.md
+          git commit -m "Resultado de la prueba de descarga de Hacienda" || echo "Sin cambios"
+          git pull --rebase -q && git push
