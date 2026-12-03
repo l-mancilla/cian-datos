@@ -176,7 +176,7 @@ def catalogo(patron):
 def clave_txt(s): return re.sub(r"[^A-Z0-9]", "", sin_acentos(s).upper())
 
 def ligar(proyectos):
-    prod = catalogo("dgmpb_produccion_nacional_*.csv"); res = catalogo("3_DGRH_reservas_campo*.csv")
+    prod = catalogo("produccion_pozo/dgmpb_produccion_nacional_sep.csv"); res = catalogo("3_DGRH_reservas_campo*.csv")  # producción de referencia: septiembre de 2026
     asig = catalogo("titulos_asignacion_desarrollo_propio*.csv")
     ASIG = {}
     for a in asig:

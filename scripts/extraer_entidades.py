@@ -30,7 +30,7 @@ def catalogo(patron):
     print("catálogo:", hallados[0].name)
     return list(csv.DictReader(open(hallados[0], encoding="utf-8-sig")))
 
-prod = catalogo("dgmpb_produccion_nacional_*.csv")
+prod = catalogo("produccion_pozo/dgmpb_produccion_nacional_sep.csv")  # referencia: septiembre de 2026
 res = catalogo("3_DGRH_reservas_campo*.csv")
 asig = catalogo("titulos_asignacion_desarrollo_propio*.csv")
 
